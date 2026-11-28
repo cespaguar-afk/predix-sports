@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-28T19:00:29.930Z",
+  "fetchedAt": "2026-11-28T19:15:35.357Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -104575,7 +104575,10 @@
           "over": 0.6862608598015119
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-1",
+      "brier": 1.022184,
+      "gradedAt": "2026-11-28T19:15:35.357Z"
     },
     "laliga:2026-11-28:Málaga CF:Athletic Club": {
       "id": "laliga:2026-11-28:Málaga CF:Athletic Club",
@@ -105149,7 +105152,10 @@
           "over": 0.6700607931509017
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "5-0",
+      "brier": 0.400032,
+      "gradedAt": "2026-11-28T19:15:35.357Z"
     },
     "bundesliga:2026-11-28:1. FSV Mainz 05:1. FC Union Berlin": {
       "id": "bundesliga:2026-11-28:1. FSV Mainz 05:1. FC Union Berlin",
@@ -105231,7 +105237,10 @@
           "over": 0.5916633914946706
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-1",
+      "brier": 0.17801599999999998,
+      "gradedAt": "2026-11-28T19:15:35.357Z"
     },
     "bundesliga:2026-11-28:Hamburger SV:FC Bayern München": {
       "id": "bundesliga:2026-11-28:Hamburger SV:FC Bayern München",
@@ -105313,7 +105322,10 @@
           "over": 0.6600360314682436
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "0-0",
+      "brier": 0.9657860000000001,
+      "gradedAt": "2026-11-28T19:15:35.357Z"
     },
     "bundesliga:2026-11-28:SC Paderborn 07:FC Schalke 04": {
       "id": "bundesliga:2026-11-28:SC Paderborn 07:FC Schalke 04",
@@ -105395,7 +105407,10 @@
           "over": 0.6033782046473009
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "8-1",
+      "brier": 0.31899799999999995,
+      "gradedAt": "2026-11-28T19:15:35.357Z"
     },
     "bundesliga:2026-11-28:VfB Stuttgart:Eintracht Frankfurt": {
       "id": "bundesliga:2026-11-28:VfB Stuttgart:Eintracht Frankfurt",
@@ -106245,7 +106260,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "4-1",
+      "brier": 0.275641,
+      "gradedAt": "2026-11-28T19:15:35.357Z"
     },
     "hypermotion:2026-11-28:Albacete:Tenerife": {
       "id": "hypermotion:2026-11-28:Albacete:Tenerife",
