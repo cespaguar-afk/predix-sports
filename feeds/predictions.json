@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-29T01:22:21.065Z",
+  "fetchedAt": "2026-11-29T01:35:51.253Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -106199,7 +106199,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "91-116",
+      "brier": 0.47045,
+      "gradedAt": "2026-11-29T01:35:51.253Z"
     },
     "nba:espn:401910047": {
       "id": "nba:espn:401910047",
