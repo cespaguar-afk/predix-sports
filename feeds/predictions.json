@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-30T07:46:15.436Z",
+  "fetchedAt": "2026-11-30T07:58:59.117Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -89224,6 +89224,95 @@
       "markets": [],
       "outcome": null
     },
+    "laliga:2026-12-14:RCD Espanyol de Barcelona:Celta": {
+      "id": "laliga:2026-12-14:RCD Espanyol de Barcelona:Celta",
+      "league": "laliga",
+      "sport": "soccer",
+      "date": "2026-12-14",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "Celta",
+      "isoTime": null,
+      "predictedAt": "2026-11-30T07:58:59.117Z",
+      "probabilities": {
+        "H": 0.41,
+        "D": 0.333,
+        "A": 0.257
+      },
+      "expectedHome": 1,
+      "expectedAway": 0.72,
+      "over25": 0.24947616019089025,
+      "btts": 0.3259887879668761,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.1782366152304684
+        },
+        {
+          "home": 0,
+          "away": 0,
+          "p": 0.17811538040815136
+        },
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.12915793013224436
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 9.3,
+          "threshold": 8.5,
+          "over": 0.5773652119125738
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.7,
+          "threshold": 3.5,
+          "over": 0.687962639815618
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 24.8,
+          "threshold": 23.5,
+          "over": 0.5883125129145556
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 8.6,
+          "threshold": 7.5,
+          "over": 0.6252547970961118
+        },
+        {
+          "label": "Remates totales",
+          "expected": 26.2,
+          "threshold": 22.5,
+          "over": 0.7578782288769699
+        },
+        {
+          "label": "Córners en primera parte",
+          "expected": 4.1,
+          "threshold": 4.5,
+          "over": 0.39903407176423256
+        },
+        {
+          "label": "Córners en segunda parte",
+          "expected": 5.1,
+          "threshold": 4.5,
+          "over": 0.5788731607508908
+        }
+      ],
+      "outcome": null
+    },
     "laliga:2026-12-13:Atlético de Madrid:Valencia CF": {
       "id": "laliga:2026-12-13:Atlético de Madrid:Valencia CF",
       "league": "laliga",
@@ -92971,6 +93060,362 @@
       "markets": [],
       "outcome": null
     },
+    "laliga:2026-12-12:Levante UD:Deportivo Alavés": {
+      "id": "laliga:2026-12-12:Levante UD:Deportivo Alavés",
+      "league": "laliga",
+      "sport": "soccer",
+      "date": "2026-12-12",
+      "home": "Levante UD",
+      "away": "Deportivo Alavés",
+      "isoTime": null,
+      "predictedAt": "2026-11-30T07:58:59.117Z",
+      "probabilities": {
+        "H": 0.356,
+        "D": 0.254,
+        "A": 0.39
+      },
+      "expectedHome": 1.35,
+      "expectedAway": 1.43,
+      "over25": 0.526450106182825,
+      "btts": 0.5640841107637415,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.1196843188653731
+        },
+        {
+          "home": 0,
+          "away": 1,
+          "p": 0.08835646010076299
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.08547231218819104
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 9.2,
+          "threshold": 8.5,
+          "over": 0.575218629448119
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.2,
+          "threshold": 3.5,
+          "over": 0.5978492174000476
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 25.4,
+          "threshold": 23.5,
+          "over": 0.6372970672198341
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 8.6,
+          "threshold": 7.5,
+          "over": 0.6299309587788682
+        },
+        {
+          "label": "Remates totales",
+          "expected": 26.6,
+          "threshold": 22.5,
+          "over": 0.7832763534152757
+        },
+        {
+          "label": "Córners en primera parte",
+          "expected": 4.2,
+          "threshold": 4.5,
+          "over": 0.41635374918872636
+        },
+        {
+          "label": "Córners en segunda parte",
+          "expected": 5,
+          "threshold": 4.5,
+          "over": 0.5605263698931422
+        }
+      ],
+      "outcome": null
+    },
+    "laliga:2026-12-12:Villarreal CF:Rayo Vallecano": {
+      "id": "laliga:2026-12-12:Villarreal CF:Rayo Vallecano",
+      "league": "laliga",
+      "sport": "soccer",
+      "date": "2026-12-12",
+      "home": "Villarreal CF",
+      "away": "Rayo Vallecano",
+      "isoTime": null,
+      "predictedAt": "2026-11-30T07:58:59.117Z",
+      "probabilities": {
+        "H": 0.461,
+        "D": 0.278,
+        "A": 0.26
+      },
+      "expectedHome": 1.34,
+      "expectedAway": 0.93,
+      "over25": 0.3958250667514379,
+      "btts": 0.44693482124767375,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.13836588621554116
+        },
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.12880643038820752
+        },
+        {
+          "home": 0,
+          "away": 0,
+          "p": 0.10337640658332096
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.5,
+          "threshold": 8.5,
+          "over": 0.7167789528711377
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.8,
+          "threshold": 3.5,
+          "over": 0.7080010388901323
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 24.7,
+          "threshold": 23.5,
+          "over": 0.5811980926340863
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9.1,
+          "threshold": 7.5,
+          "over": 0.6835389076704815
+        },
+        {
+          "label": "Remates totales",
+          "expected": 28.7,
+          "threshold": 22.5,
+          "over": 0.8801278816340599
+        },
+        {
+          "label": "Córners en primera parte",
+          "expected": 4.9,
+          "threshold": 4.5,
+          "over": 0.5465714867310145
+        },
+        {
+          "label": "Córners en segunda parte",
+          "expected": 5.5,
+          "threshold": 4.5,
+          "over": 0.6480051670339748
+        }
+      ],
+      "outcome": null
+    },
+    "laliga:2026-12-12:Málaga CF:FC Barcelona": {
+      "id": "laliga:2026-12-12:Málaga CF:FC Barcelona",
+      "league": "laliga",
+      "sport": "soccer",
+      "date": "2026-12-12",
+      "home": "Málaga CF",
+      "away": "FC Barcelona",
+      "isoTime": null,
+      "predictedAt": "2026-11-30T07:58:59.117Z",
+      "probabilities": {
+        "H": 0.098,
+        "D": 0.114,
+        "A": 0.788
+      },
+      "expectedHome": 1.36,
+      "expectedAway": 3.62,
+      "over25": 0.8733443266480897,
+      "btts": 0.7223619258934255,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 3,
+          "p": 0.07401103111390475
+        },
+        {
+          "home": 1,
+          "away": 4,
+          "p": 0.06700399867154316
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.061313124982976745
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 9.8,
+          "threshold": 8.5,
+          "over": 0.6413166713689884
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.8,
+          "threshold": 3.5,
+          "over": 0.7113120519552837
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 24.3,
+          "threshold": 23.5,
+          "over": 0.5514248128338046
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9.8,
+          "threshold": 7.5,
+          "over": 0.7572108971875533
+        },
+        {
+          "label": "Remates totales",
+          "expected": 27.8,
+          "threshold": 22.5,
+          "over": 0.8418140913077107
+        },
+        {
+          "label": "Córners en primera parte",
+          "expected": 4.9,
+          "threshold": 4.5,
+          "over": 0.538120114237677
+        },
+        {
+          "label": "Córners en segunda parte",
+          "expected": 4.9,
+          "threshold": 4.5,
+          "over": 0.5410259246618926
+        }
+      ],
+      "outcome": null
+    },
+    "laliga:2026-12-12:Real Betis:R. Racing Club": {
+      "id": "laliga:2026-12-12:Real Betis:R. Racing Club",
+      "league": "laliga",
+      "sport": "soccer",
+      "date": "2026-12-12",
+      "home": "Real Betis",
+      "away": "R. Racing Club",
+      "isoTime": null,
+      "predictedAt": "2026-11-30T07:58:59.117Z",
+      "probabilities": {
+        "H": 0.497,
+        "D": 0.226,
+        "A": 0.277
+      },
+      "expectedHome": 1.87,
+      "expectedAway": 1.35,
+      "over25": 0.6224803877335333,
+      "btts": 0.625193553262373,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.10118479466085509
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.09437689446856878
+        },
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.07517370618102076
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 11.3,
+          "threshold": 8.5,
+          "over": 0.7966282814784067
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.8,
+          "threshold": 3.5,
+          "over": 0.711249574037165
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 23.9,
+          "threshold": 23.5,
+          "over": 0.5188241378672556
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 10.6,
+          "threshold": 7.5,
+          "over": 0.8324036716652307
+        },
+        {
+          "label": "Remates totales",
+          "expected": 30.6,
+          "threshold": 22.5,
+          "over": 0.9349176592309322
+        },
+        {
+          "label": "Córners en primera parte",
+          "expected": 5.3,
+          "threshold": 4.5,
+          "over": 0.6106448974087089
+        },
+        {
+          "label": "Córners en segunda parte",
+          "expected": 6,
+          "threshold": 4.5,
+          "over": 0.7198296200578259
+        }
+      ],
+      "outcome": null
+    },
     "bundesliga:2026-12-11:Hamburger SV:FC Schalke 04": {
       "id": "bundesliga:2026-12-11:Hamburger SV:FC Schalke 04",
       "league": "bundesliga",
@@ -93583,6 +94028,95 @@
       },
       "scorelines": [],
       "markets": [],
+      "outcome": null
+    },
+    "laliga:2026-12-11:Elche CF:Sevilla FC": {
+      "id": "laliga:2026-12-11:Elche CF:Sevilla FC",
+      "league": "laliga",
+      "sport": "soccer",
+      "date": "2026-12-11",
+      "home": "Elche CF",
+      "away": "Sevilla FC",
+      "isoTime": null,
+      "predictedAt": "2026-11-30T07:58:59.117Z",
+      "probabilities": {
+        "H": 0.375,
+        "D": 0.25,
+        "A": 0.375
+      },
+      "expectedHome": 1.43,
+      "expectedAway": 1.43,
+      "over25": 0.5435274277069316,
+      "btts": 0.5777201700790817,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.117288537883336
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.08372954887772052
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.08369349466725712
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 8.5,
+          "threshold": 8.5,
+          "over": 0.47228409824789064
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.9,
+          "threshold": 3.5,
+          "over": 0.7233955391556346
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 26.1,
+          "threshold": 23.5,
+          "over": 0.6832580310948908
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 8.5,
+          "threshold": 7.5,
+          "over": 0.616952649317954
+        },
+        {
+          "label": "Remates totales",
+          "expected": 26.6,
+          "threshold": 22.5,
+          "over": 0.785215861913798
+        },
+        {
+          "label": "Córners en primera parte",
+          "expected": 3.5,
+          "threshold": 4.5,
+          "over": 0.28091758380383036
+        },
+        {
+          "label": "Córners en segunda parte",
+          "expected": 4.9,
+          "threshold": 4.5,
+          "over": 0.5476517123012694
+        }
+      ],
       "outcome": null
     },
     "laliga:2026-12-09:Rayo Vallecano:Athletic Club": {
@@ -102449,7 +102983,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "105-103",
+      "brier": 0.20865799999999995,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "nba:espn:401910060": {
       "id": "nba:espn:401910060",
@@ -102471,7 +103008,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "98-116",
+      "brier": 0.32320800000000005,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "hypermotion:2026-11-30:Real Oviedo:RC Celta Fortuna": {
       "id": "hypermotion:2026-11-30:Real Oviedo:RC Celta Fortuna",
@@ -102592,7 +103132,10 @@
           "over": 0.5839393066813554
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "1-1",
+      "brier": 0.819744,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "laliga:2026-11-29:RC Deportivo:FC Barcelona": {
       "id": "laliga:2026-11-29:RC Deportivo:FC Barcelona",
@@ -102674,7 +103217,10 @@
           "over": 0.6080011005287106
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-5",
+      "brier": 0.26843400000000006,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "laliga:2026-11-29:Celta:Villarreal CF": {
       "id": "laliga:2026-11-29:Celta:Villarreal CF",
@@ -102756,7 +103302,10 @@
           "over": 0.5820008450189363
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-2",
+      "brier": 0.6674460000000001,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "laliga:2026-11-29:Real Sociedad:Sevilla FC": {
       "id": "laliga:2026-11-29:Real Sociedad:Sevilla FC",
@@ -102838,7 +103387,10 @@
           "over": 0.5609443110712473
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "2-4",
+      "brier": 1.094762,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "hypermotion:2026-11-29:Albacete:Tenerife": {
       "id": "hypermotion:2026-11-29:Albacete:Tenerife",
@@ -102916,7 +103468,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "1-0",
+      "brier": 0.166904,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "hypermotion:2026-11-29:Cádiz:Córdoba": {
       "id": "hypermotion:2026-11-29:Cádiz:Córdoba",
@@ -102955,7 +103510,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-3",
+      "brier": 0.5015360000000001,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "hypermotion:2026-11-29:Eibar:Burgos": {
       "id": "hypermotion:2026-11-29:Eibar:Burgos",
@@ -103072,7 +103630,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "3-1",
+      "brier": 0.07392599999999999,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "hypermotion:2026-11-29:Las Palmas:FC Andorra": {
       "id": "hypermotion:2026-11-29:Las Palmas:FC Andorra",
@@ -103189,7 +103750,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "D",
+      "actual": "0-0",
+      "brier": 0.730674,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "hypermotion:2026-11-29:Real Oviedo:RC Celta Fortuna": {
       "id": "hypermotion:2026-11-29:Real Oviedo:RC Celta Fortuna",
@@ -103349,7 +103913,10 @@
           "over": 0.4668183493912986
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "1-1",
+      "brier": 0.7630910000000001,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "premier:2026-11-29:Brighton:Newcastle": {
       "id": "premier:2026-11-29:Brighton:Newcastle",
@@ -103431,7 +103998,10 @@
           "over": 0.6054397610992215
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-1",
+      "brier": 1.385822,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "premier:2026-11-29:Crystal Palace:Hull": {
       "id": "premier:2026-11-29:Crystal Palace:Hull",
@@ -103513,7 +104083,10 @@
           "over": 0.6379483273031343
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "2-3",
+      "brier": 0.43604599999999993,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "premier:2026-11-29:Fulham:Bournemouth": {
       "id": "premier:2026-11-29:Fulham:Bournemouth",
@@ -103595,7 +104168,10 @@
           "over": 0.5089704979202523
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-2",
+      "brier": 0.597398,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "premier:2026-11-29:Sunderland:Spurs": {
       "id": "premier:2026-11-29:Sunderland:Spurs",
@@ -103677,7 +104253,10 @@
           "over": 0.6108272964725825
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-2",
+      "brier": 0.45455,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "premier:2026-11-29:Arsenal:Man City": {
       "id": "premier:2026-11-29:Arsenal:Man City",
@@ -103759,7 +104338,10 @@
           "over": 0.5502267733618829
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "2-2",
+      "brier": 0.9477620000000001,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "bundesliga:2026-11-29:SC Freiburg:RB Leipzig": {
       "id": "bundesliga:2026-11-29:SC Freiburg:RB Leipzig",
@@ -103841,7 +104423,10 @@
           "over": 0.5584169828098661
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "2-2",
+      "brier": 0.952712,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "bundesliga:2026-11-29:TSG Hoffenheim:FC Augsburg": {
       "id": "bundesliga:2026-11-29:TSG Hoffenheim:FC Augsburg",
@@ -103923,7 +104508,10 @@
           "over": 0.6468229202594317
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-4",
+      "brier": 1.141478,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "bundesliga:2026-11-29:Borussia Dortmund:Bayer 04 Leverkusen": {
       "id": "bundesliga:2026-11-29:Borussia Dortmund:Bayer 04 Leverkusen",
@@ -104005,7 +104593,10 @@
           "over": 0.700024820988543
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-2",
+      "brier": 1.1608429999999998,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "ligue1:2026-11-29:AJ Auxerre:Olympique de Marseille": {
       "id": "ligue1:2026-11-29:AJ Auxerre:Olympique de Marseille",
@@ -104087,7 +104678,10 @@
           "over": 0.5459277746692448
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-2",
+      "brier": 0.22123400000000001,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "ligue1:2026-11-29:Toulouse FC:Stade Rennais FC": {
       "id": "ligue1:2026-11-29:Toulouse FC:Stade Rennais FC",
@@ -104169,7 +104763,10 @@
           "over": 0.5241206573494686
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "3-2",
+      "brier": 0.28834099999999996,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "ligue1:2026-11-29:Olympique Lyonnais:AS Monaco": {
       "id": "ligue1:2026-11-29:Olympique Lyonnais:AS Monaco",
@@ -104251,7 +104848,10 @@
           "over": 0.5416097978530839
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-3",
+      "brier": 0.851653,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "nba:espn:401910048": {
       "id": "nba:espn:401910048",
@@ -104523,7 +105123,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "112-109",
+      "brier": 0.19468800000000003,
+      "gradedAt": "2026-11-30T07:58:59.117Z"
     },
     "laliga:2026-11-28:Real Betis:Rayo Vallecano": {
       "id": "laliga:2026-11-28:Real Betis:Rayo Vallecano",
