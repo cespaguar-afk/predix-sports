@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-11-30T01:29:05.491Z",
+  "fetchedAt": "2026-11-30T01:45:07.166Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -104348,7 +104348,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "95-103",
+      "brier": 0.522242,
+      "gradedAt": "2026-11-30T01:45:07.166Z"
     },
     "nba:espn:401910052": {
       "id": "nba:espn:401910052",
@@ -104370,7 +104373,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "126-105",
+      "brier": 0.40320199999999995,
+      "gradedAt": "2026-11-30T01:45:07.166Z"
     },
     "nba:espn:401910053": {
       "id": "nba:espn:401910053",
@@ -104392,7 +104398,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "112-105",
+      "brier": 0.544968,
+      "gradedAt": "2026-11-30T01:45:07.166Z"
     },
     "nba:espn:401910054": {
       "id": "nba:espn:401910054",
@@ -104414,7 +104423,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "119-124",
+      "brier": 0.6704819999999999,
+      "gradedAt": "2026-11-30T01:45:07.166Z"
     },
     "nba:espn:401910055": {
       "id": "nba:espn:401910055",
@@ -104436,7 +104448,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "101-108",
+      "brier": 0.7515379999999999,
+      "gradedAt": "2026-11-30T01:45:07.166Z"
     },
     "nba:espn:401910056": {
       "id": "nba:espn:401910056",
@@ -104458,7 +104473,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "108-132",
+      "brier": 0.75645,
+      "gradedAt": "2026-11-30T01:45:07.166Z"
     },
     "nba:espn:401910057": {
       "id": "nba:espn:401910057",
@@ -104480,7 +104498,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "118-105",
+      "brier": 0.46272199999999997,
+      "gradedAt": "2026-11-30T01:45:07.166Z"
     },
     "nba:espn:401910058": {
       "id": "nba:espn:401910058",
