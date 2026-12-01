@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-01T01:56:10.880Z",
+  "fetchedAt": "2026-12-01T02:17:11.593Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -42436,6 +42436,167 @@
       ],
       "outcome": null
     },
+    "nba:espn:401910627": {
+      "id": "nba:espn:401910627",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-03-01",
+      "home": "Charlotte Hornets",
+      "away": "Sacramento Kings",
+      "isoTime": "2027-03-01T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.596,
+        "A": 0.404
+      },
+      "expectedHome": 113.5,
+      "expectedAway": 108.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910628": {
+      "id": "nba:espn:401910628",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-03-01",
+      "home": "Minnesota Timberwolves",
+      "away": "Boston Celtics",
+      "isoTime": "2027-03-01T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.603,
+        "A": 0.397
+      },
+      "expectedHome": 111.2,
+      "expectedAway": 106.2,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910629": {
+      "id": "nba:espn:401910629",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-03-01",
+      "home": "New York Knicks",
+      "away": "Milwaukee Bucks",
+      "isoTime": "2027-03-01T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.606,
+        "A": 0.394
+      },
+      "expectedHome": 113.8,
+      "expectedAway": 108.7,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-11",
+            "home": "New York Knicks",
+            "away": "Milwaukee Bucks",
+            "homeScore": 117,
+            "awayScore": 85
+          }
+        ],
+        "adjustmentHome": 0.08,
+        "adjustmentAway": -0.61
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910630": {
+      "id": "nba:espn:401910630",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-03-01",
+      "home": "Houston Rockets",
+      "away": "Miami Heat",
+      "isoTime": "2027-03-01T02:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.585,
+        "A": 0.415
+      },
+      "expectedHome": 117.4,
+      "expectedAway": 113.3,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-17",
+            "home": "Miami Heat",
+            "away": "Houston Rockets",
+            "homeScore": 128,
+            "awayScore": 110
+          }
+        ],
+        "adjustmentHome": -0.19,
+        "adjustmentAway": 0.38
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910631": {
+      "id": "nba:espn:401910631",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-03-01",
+      "home": "LA Clippers",
+      "away": "Portland Trail Blazers",
+      "isoTime": "2027-03-01T03:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.439,
+        "A": 0.561
+      },
+      "expectedHome": 109.4,
+      "expectedAway": 112.3,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
     "laliga:2027-02-28:Athletic Club:FC Barcelona": {
       "id": "laliga:2027-02-28:Athletic Club:FC Barcelona",
       "league": "laliga",
@@ -43682,6 +43843,299 @@
           "p": 0.0668478298038114
         }
       ],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910619": {
+      "id": "nba:espn:401910619",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-28",
+      "home": "Chicago Bulls",
+      "away": "Brooklyn Nets",
+      "isoTime": "2027-02-28T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.65,
+        "A": 0.35
+      },
+      "expectedHome": 119.1,
+      "expectedAway": 111.7,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-19",
+            "home": "Brooklyn Nets",
+            "away": "Chicago Bulls",
+            "homeScore": 107,
+            "awayScore": 137
+          }
+        ],
+        "adjustmentHome": 0.46,
+        "adjustmentAway": -0.12
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910620": {
+      "id": "nba:espn:401910620",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-28",
+      "home": "Memphis Grizzlies",
+      "away": "Sacramento Kings",
+      "isoTime": "2027-02-28T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.699,
+        "A": 0.301
+      },
+      "expectedHome": 116.7,
+      "expectedAway": 106.6,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-01",
+            "home": "Memphis Grizzlies",
+            "away": "Sacramento Kings",
+            "homeScore": 136,
+            "awayScore": 105
+          },
+          {
+            "date": "2026-10-26",
+            "home": "Sacramento Kings",
+            "away": "Memphis Grizzlies",
+            "homeScore": 112,
+            "awayScore": 123
+          }
+        ],
+        "adjustmentHome": 0.61,
+        "adjustmentAway": 0.07
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910621": {
+      "id": "nba:espn:401910621",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-28",
+      "home": "New York Knicks",
+      "away": "Philadelphia 76ers",
+      "isoTime": "2027-02-28T01:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.56,
+        "A": 0.44
+      },
+      "expectedHome": 113,
+      "expectedAway": 110.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 3,
+        "weight": 5.6,
+        "games": [
+          {
+            "date": "2026-10-30",
+            "home": "Philadelphia 76ers",
+            "away": "New York Knicks",
+            "homeScore": 98,
+            "awayScore": 93
+          },
+          {
+            "date": "2026-10-20",
+            "home": "New York Knicks",
+            "away": "Philadelphia 76ers",
+            "homeScore": 100,
+            "awayScore": 106
+          },
+          {
+            "date": "2026-10-05",
+            "home": "Philadelphia 76ers",
+            "away": "New York Knicks",
+            "homeScore": 120,
+            "awayScore": 97
+          }
+        ],
+        "adjustmentHome": -0.99,
+        "adjustmentAway": -0.23
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910622": {
+      "id": "nba:espn:401910622",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-28",
+      "home": "Phoenix Suns",
+      "away": "New Orleans Pelicans",
+      "isoTime": "2027-02-28T02:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.613,
+        "A": 0.387
+      },
+      "expectedHome": 115.7,
+      "expectedAway": 110.2,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-24",
+            "home": "New Orleans Pelicans",
+            "away": "Phoenix Suns",
+            "homeScore": 119,
+            "awayScore": 123
+          }
+        ],
+        "adjustmentHome": 0.19,
+        "adjustmentAway": 0.23
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910623": {
+      "id": "nba:espn:401910623",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-28",
+      "home": "San Antonio Spurs",
+      "away": "Denver Nuggets",
+      "isoTime": "2027-02-28T18:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.635,
+        "A": 0.365
+      },
+      "expectedHome": 116.4,
+      "expectedAway": 109.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910624": {
+      "id": "nba:espn:401910624",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-28",
+      "home": "Dallas Mavericks",
+      "away": "Los Angeles Lakers",
+      "isoTime": "2027-02-28T20:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.542,
+        "A": 0.458
+      },
+      "expectedHome": 111.5,
+      "expectedAway": 109.4,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910625": {
+      "id": "nba:espn:401910625",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-28",
+      "home": "Indiana Pacers",
+      "away": "Toronto Raptors",
+      "isoTime": "2027-02-28T21:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.484,
+        "A": 0.516
+      },
+      "expectedHome": 111,
+      "expectedAway": 111.7,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910626": {
+      "id": "nba:espn:401910626",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-28",
+      "home": "Orlando Magic",
+      "away": "Atlanta Hawks",
+      "isoTime": "2027-02-28T21:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.499,
+        "A": 0.501
+      },
+      "expectedHome": 110,
+      "expectedAway": 110.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-21",
+            "home": "Orlando Magic",
+            "away": "Atlanta Hawks",
+            "homeScore": 125,
+            "awayScore": 132
+          }
+        ],
+        "adjustmentHome": 0.38,
+        "adjustmentAway": 0.56
+      },
+      "scorelines": [],
       "markets": [],
       "outcome": null
     },
@@ -45243,6 +45697,291 @@
       ],
       "outcome": null
     },
+    "nba:espn:401910610": {
+      "id": "nba:espn:401910610",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-27",
+      "home": "Boston Celtics",
+      "away": "Cleveland Cavaliers",
+      "isoTime": "2027-02-27T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.593,
+        "A": 0.407
+      },
+      "expectedHome": 114.1,
+      "expectedAway": 109.6,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-08",
+            "home": "Cleveland Cavaliers",
+            "away": "Boston Celtics",
+            "homeScore": 113,
+            "awayScore": 124
+          }
+        ],
+        "adjustmentHome": 0.25,
+        "adjustmentAway": 0.09
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910611": {
+      "id": "nba:espn:401910611",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-27",
+      "home": "Toronto Raptors",
+      "away": "Atlanta Hawks",
+      "isoTime": "2027-02-27T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.511,
+        "A": 0.489
+      },
+      "expectedHome": 110.8,
+      "expectedAway": 110.3,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910612": {
+      "id": "nba:espn:401910612",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-27",
+      "home": "Minnesota Timberwolves",
+      "away": "Indiana Pacers",
+      "isoTime": "2027-02-27T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.646,
+        "A": 0.354
+      },
+      "expectedHome": 115.2,
+      "expectedAway": 107.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-07",
+            "home": "Indiana Pacers",
+            "away": "Minnesota Timberwolves",
+            "homeScore": 123,
+            "awayScore": 112
+          }
+        ],
+        "adjustmentHome": -0.08,
+        "adjustmentAway": 0.39
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910613": {
+      "id": "nba:espn:401910613",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-27",
+      "home": "San Antonio Spurs",
+      "away": "Memphis Grizzlies",
+      "isoTime": "2027-02-27T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.582,
+        "A": 0.418
+      },
+      "expectedHome": 112.9,
+      "expectedAway": 108.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910614": {
+      "id": "nba:espn:401910614",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-27",
+      "home": "Houston Rockets",
+      "away": "Charlotte Hornets",
+      "isoTime": "2027-02-27T01:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.68,
+        "A": 0.32
+      },
+      "expectedHome": 117.2,
+      "expectedAway": 108.2,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910615": {
+      "id": "nba:espn:401910615",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-27",
+      "home": "Denver Nuggets",
+      "away": "Los Angeles Lakers",
+      "isoTime": "2027-02-27T03:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.519,
+        "A": 0.481
+      },
+      "expectedHome": 112.7,
+      "expectedAway": 111.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-17",
+            "home": "Los Angeles Lakers",
+            "away": "Denver Nuggets",
+            "homeScore": 106,
+            "awayScore": 121
+          }
+        ],
+        "adjustmentHome": 0.21,
+        "adjustmentAway": -0.15
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910616": {
+      "id": "nba:espn:401910616",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-27",
+      "home": "Portland Trail Blazers",
+      "away": "Dallas Mavericks",
+      "isoTime": "2027-02-27T03:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.578,
+        "A": 0.422
+      },
+      "expectedHome": 113.5,
+      "expectedAway": 109.7,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910617": {
+      "id": "nba:espn:401910617",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-27",
+      "home": "Utah Jazz",
+      "away": "Washington Wizards",
+      "isoTime": "2027-02-27T20:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.593,
+        "A": 0.407
+      },
+      "expectedHome": 114.2,
+      "expectedAway": 109.7,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910618": {
+      "id": "nba:espn:401910618",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-27",
+      "home": "Detroit Pistons",
+      "away": "Oklahoma City Thunder",
+      "isoTime": "2027-02-27T22:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.585,
+        "A": 0.415
+      },
+      "expectedHome": 113.9,
+      "expectedAway": 109.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
     "ligue1:2027-02-26:AJ Auxerre:LOSC Lille": {
       "id": "ligue1:2027-02-26:AJ Auxerre:LOSC Lille",
       "league": "ligue1",
@@ -45979,6 +46718,366 @@
           "over": 0.5457384000605252
         }
       ],
+      "outcome": null
+    },
+    "nba:espn:401910600": {
+      "id": "nba:espn:401910600",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-26",
+      "home": "Cleveland Cavaliers",
+      "away": "Sacramento Kings",
+      "isoTime": "2027-02-26T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.618,
+        "A": 0.382
+      },
+      "expectedHome": 116.9,
+      "expectedAway": 111.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910601": {
+      "id": "nba:espn:401910601",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-26",
+      "home": "Detroit Pistons",
+      "away": "Miami Heat",
+      "isoTime": "2027-02-26T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.527,
+        "A": 0.473
+      },
+      "expectedHome": 113.7,
+      "expectedAway": 112.4,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-15",
+            "home": "Miami Heat",
+            "away": "Detroit Pistons",
+            "homeScore": 137,
+            "awayScore": 117
+          },
+          {
+            "date": "2026-10-24",
+            "home": "Miami Heat",
+            "away": "Detroit Pistons",
+            "homeScore": 111,
+            "awayScore": 128
+          }
+        ],
+        "adjustmentHome": 0.36,
+        "adjustmentAway": 0.59
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910602": {
+      "id": "nba:espn:401910602",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-26",
+      "home": "Orlando Magic",
+      "away": "Charlotte Hornets",
+      "isoTime": "2027-02-26T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.613,
+        "A": 0.387
+      },
+      "expectedHome": 112.5,
+      "expectedAway": 106.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910603": {
+      "id": "nba:espn:401910603",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-26",
+      "home": "Brooklyn Nets",
+      "away": "Philadelphia 76ers",
+      "isoTime": "2027-02-26T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.497,
+        "A": 0.503
+      },
+      "expectedHome": 115.1,
+      "expectedAway": 115.2,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-17",
+            "home": "Brooklyn Nets",
+            "away": "Philadelphia 76ers",
+            "homeScore": 123,
+            "awayScore": 135
+          },
+          {
+            "date": "2026-10-08",
+            "home": "Brooklyn Nets",
+            "away": "Philadelphia 76ers",
+            "homeScore": 114,
+            "awayScore": 108
+          }
+        ],
+        "adjustmentHome": 0.18,
+        "adjustmentAway": 0.36
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910604": {
+      "id": "nba:espn:401910604",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-26",
+      "home": "New York Knicks",
+      "away": "Oklahoma City Thunder",
+      "isoTime": "2027-02-26T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.567,
+        "A": 0.433
+      },
+      "expectedHome": 113.8,
+      "expectedAway": 110.6,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910605": {
+      "id": "nba:espn:401910605",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-26",
+      "home": "Chicago Bulls",
+      "away": "Atlanta Hawks",
+      "isoTime": "2027-02-26T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.513,
+        "A": 0.487
+      },
+      "expectedHome": 113.3,
+      "expectedAway": 112.7,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-14",
+            "home": "Chicago Bulls",
+            "away": "Atlanta Hawks",
+            "homeScore": 125,
+            "awayScore": 117
+          }
+        ],
+        "adjustmentHome": 0.3,
+        "adjustmentAway": 0.11
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910606": {
+      "id": "nba:espn:401910606",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-26",
+      "home": "Milwaukee Bucks",
+      "away": "Washington Wizards",
+      "isoTime": "2027-02-26T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.569,
+        "A": 0.431
+      },
+      "expectedHome": 114.9,
+      "expectedAway": 111.6,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-21",
+            "home": "Washington Wizards",
+            "away": "Milwaukee Bucks",
+            "homeScore": 128,
+            "awayScore": 116
+          }
+        ],
+        "adjustmentHome": 0.03,
+        "adjustmentAway": 0.42
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910607": {
+      "id": "nba:espn:401910607",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-26",
+      "home": "New Orleans Pelicans",
+      "away": "Phoenix Suns",
+      "isoTime": "2027-02-26T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.482,
+        "A": 0.518
+      },
+      "expectedHome": 112.5,
+      "expectedAway": 113.4,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-24",
+            "home": "New Orleans Pelicans",
+            "away": "Phoenix Suns",
+            "homeScore": 119,
+            "awayScore": 123
+          }
+        ],
+        "adjustmentHome": 0.17,
+        "adjustmentAway": 0.25
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910608": {
+      "id": "nba:espn:401910608",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-26",
+      "home": "Golden State Warriors",
+      "away": "Dallas Mavericks",
+      "isoTime": "2027-02-26T03:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.47,
+        "A": 0.53
+      },
+      "expectedHome": 109.5,
+      "expectedAway": 110.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-19",
+            "home": "Dallas Mavericks",
+            "away": "Golden State Warriors",
+            "homeScore": 116,
+            "awayScore": 94
+          }
+        ],
+        "adjustmentHome": -0.4,
+        "adjustmentAway": 0.13
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910609": {
+      "id": "nba:espn:401910609",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-26",
+      "home": "LA Clippers",
+      "away": "Utah Jazz",
+      "isoTime": "2027-02-26T03:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.505,
+        "A": 0.495
+      },
+      "expectedHome": 111.1,
+      "expectedAway": 110.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-18",
+            "home": "LA Clippers",
+            "away": "Utah Jazz",
+            "homeScore": 107,
+            "awayScore": 132
+          }
+        ],
+        "adjustmentHome": -0.11,
+        "adjustmentAway": 0.54
+      },
+      "scorelines": [],
+      "markets": [],
       "outcome": null
     },
     "laliga:2027-02-21:Athletic Club:Celta": {
@@ -49526,6 +50625,969 @@
       ],
       "outcome": null
     },
+    "nba:espn:401910596": {
+      "id": "nba:espn:401910596",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-19",
+      "home": "Minnesota Timberwolves",
+      "away": "San Antonio Spurs",
+      "isoTime": "2027-02-19T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.526,
+        "A": 0.474
+      },
+      "expectedHome": 111.3,
+      "expectedAway": 110,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-01",
+            "home": "San Antonio Spurs",
+            "away": "Minnesota Timberwolves",
+            "homeScore": 121,
+            "awayScore": 111
+          }
+        ],
+        "adjustmentHome": -0.01,
+        "adjustmentAway": 0.28
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910597": {
+      "id": "nba:espn:401910597",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-19",
+      "home": "Memphis Grizzlies",
+      "away": "Boston Celtics",
+      "isoTime": "2027-02-19T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.589,
+        "A": 0.411
+      },
+      "expectedHome": 111.2,
+      "expectedAway": 106.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910598": {
+      "id": "nba:espn:401910598",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-19",
+      "home": "Los Angeles Lakers",
+      "away": "Houston Rockets",
+      "isoTime": "2027-02-19T03:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.497,
+        "A": 0.503
+      },
+      "expectedHome": 111.5,
+      "expectedAway": 111.6,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910599": {
+      "id": "nba:espn:401910599",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-19",
+      "home": "Portland Trail Blazers",
+      "away": "Indiana Pacers",
+      "isoTime": "2027-02-19T03:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.646,
+        "A": 0.354
+      },
+      "expectedHome": 115.2,
+      "expectedAway": 108,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910583": {
+      "id": "nba:espn:401910583",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-18",
+      "home": "Charlotte Hornets",
+      "away": "Toronto Raptors",
+      "isoTime": "2027-02-18T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.477,
+        "A": 0.523
+      },
+      "expectedHome": 110.2,
+      "expectedAway": 111.3,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910584": {
+      "id": "nba:espn:401910584",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-18",
+      "home": "Cleveland Cavaliers",
+      "away": "Milwaukee Bucks",
+      "isoTime": "2027-02-18T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.572,
+        "A": 0.428
+      },
+      "expectedHome": 116.8,
+      "expectedAway": 113.3,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-01",
+            "home": "Milwaukee Bucks",
+            "away": "Cleveland Cavaliers",
+            "homeScore": 111,
+            "awayScore": 136
+          }
+        ],
+        "adjustmentHome": 0.49,
+        "adjustmentAway": -0.06
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910585": {
+      "id": "nba:espn:401910585",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-18",
+      "home": "Detroit Pistons",
+      "away": "New York Knicks",
+      "isoTime": "2027-02-18T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.559,
+        "A": 0.441
+      },
+      "expectedHome": 110.8,
+      "expectedAway": 108,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-28",
+            "home": "New York Knicks",
+            "away": "Detroit Pistons",
+            "homeScore": 111,
+            "awayScore": 97
+          }
+        ],
+        "adjustmentHome": -0.35,
+        "adjustmentAway": 0.08
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910586": {
+      "id": "nba:espn:401910586",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-18",
+      "home": "Orlando Magic",
+      "away": "Dallas Mavericks",
+      "isoTime": "2027-02-18T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.537,
+        "A": 0.463
+      },
+      "expectedHome": 111.2,
+      "expectedAway": 109.4,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910587": {
+      "id": "nba:espn:401910587",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-18",
+      "home": "Philadelphia 76ers",
+      "away": "Phoenix Suns",
+      "isoTime": "2027-02-18T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.525,
+        "A": 0.475
+      },
+      "expectedHome": 113.9,
+      "expectedAway": 112.7,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910588": {
+      "id": "nba:espn:401910588",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-18",
+      "home": "Washington Wizards",
+      "away": "Miami Heat",
+      "isoTime": "2027-02-18T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.443,
+        "A": 0.557
+      },
+      "expectedHome": 113.2,
+      "expectedAway": 115.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910589": {
+      "id": "nba:espn:401910589",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-18",
+      "home": "Brooklyn Nets",
+      "away": "Atlanta Hawks",
+      "isoTime": "2027-02-18T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.417,
+        "A": 0.583
+      },
+      "expectedHome": 111.3,
+      "expectedAway": 115.3,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-08",
+            "home": "Atlanta Hawks",
+            "away": "Brooklyn Nets",
+            "homeScore": 124,
+            "awayScore": 121
+          }
+        ],
+        "adjustmentHome": 0.25,
+        "adjustmentAway": 0.22
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910590": {
+      "id": "nba:espn:401910590",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-18",
+      "home": "Memphis Grizzlies",
+      "away": "San Antonio Spurs",
+      "isoTime": "2027-02-18T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.517,
+        "A": 0.483
+      },
+      "expectedHome": 111.3,
+      "expectedAway": 110.5,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910591": {
+      "id": "nba:espn:401910591",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-18",
+      "home": "Denver Nuggets",
+      "away": "Utah Jazz",
+      "isoTime": "2027-02-18T02:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.571,
+        "A": 0.429
+      },
+      "expectedHome": 114.8,
+      "expectedAway": 111.4,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 3,
+        "weight": 5.6,
+        "games": [
+          {
+            "date": "2026-11-28",
+            "home": "Utah Jazz",
+            "away": "Denver Nuggets",
+            "homeScore": 107,
+            "awayScore": 120
+          },
+          {
+            "date": "2026-10-07",
+            "home": "Utah Jazz",
+            "away": "Denver Nuggets",
+            "homeScore": 106,
+            "awayScore": 117
+          },
+          {
+            "date": "2026-10-04",
+            "home": "Denver Nuggets",
+            "away": "Utah Jazz",
+            "homeScore": 97,
+            "awayScore": 109
+          }
+        ],
+        "adjustmentHome": -0.1,
+        "adjustmentAway": -0.25
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910592": {
+      "id": "nba:espn:401910592",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-18",
+      "home": "Oklahoma City Thunder",
+      "away": "Boston Celtics",
+      "isoTime": "2027-02-18T02:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.525,
+        "A": 0.475
+      },
+      "expectedHome": 111.2,
+      "expectedAway": 110,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910593": {
+      "id": "nba:espn:401910593",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-18",
+      "home": "Golden State Warriors",
+      "away": "New Orleans Pelicans",
+      "isoTime": "2027-02-18T03:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.578,
+        "A": 0.422
+      },
+      "expectedHome": 112.7,
+      "expectedAway": 108.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-17",
+            "home": "New Orleans Pelicans",
+            "away": "Golden State Warriors",
+            "homeScore": 115,
+            "awayScore": 94
+          },
+          {
+            "date": "2026-11-10",
+            "home": "Golden State Warriors",
+            "away": "New Orleans Pelicans",
+            "homeScore": 138,
+            "awayScore": 87
+          }
+        ],
+        "adjustmentHome": 0.03,
+        "adjustmentAway": -0.28
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910594": {
+      "id": "nba:espn:401910594",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-18",
+      "home": "Sacramento Kings",
+      "away": "Indiana Pacers",
+      "isoTime": "2027-02-18T03:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.496,
+        "A": 0.504
+      },
+      "expectedHome": 111.7,
+      "expectedAway": 111.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910595": {
+      "id": "nba:espn:401910595",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-18",
+      "home": "LA Clippers",
+      "away": "Chicago Bulls",
+      "isoTime": "2027-02-18T03:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.476,
+        "A": 0.524
+      },
+      "expectedHome": 112.3,
+      "expectedAway": 113.4,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910578": {
+      "id": "nba:espn:401910578",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-17",
+      "home": "Cleveland Cavaliers",
+      "away": "Milwaukee Bucks",
+      "isoTime": "2027-02-17T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.572,
+        "A": 0.428
+      },
+      "expectedHome": 116.8,
+      "expectedAway": 113.3,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-01",
+            "home": "Milwaukee Bucks",
+            "away": "Cleveland Cavaliers",
+            "homeScore": 111,
+            "awayScore": 136
+          }
+        ],
+        "adjustmentHome": 0.49,
+        "adjustmentAway": -0.06
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910579": {
+      "id": "nba:espn:401910579",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-17",
+      "home": "Atlanta Hawks",
+      "away": "Toronto Raptors",
+      "isoTime": "2027-02-17T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.588,
+        "A": 0.412
+      },
+      "expectedHome": 112.7,
+      "expectedAway": 108.4,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910580": {
+      "id": "nba:espn:401910580",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-17",
+      "home": "Los Angeles Lakers",
+      "away": "Chicago Bulls",
+      "isoTime": "2027-02-17T03:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.564,
+        "A": 0.436
+      },
+      "expectedHome": 113.4,
+      "expectedAway": 110.3,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910581": {
+      "id": "nba:espn:401910581",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-17",
+      "home": "Portland Trail Blazers",
+      "away": "New Orleans Pelicans",
+      "isoTime": "2027-02-17T03:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.662,
+        "A": 0.338
+      },
+      "expectedHome": 116.1,
+      "expectedAway": 108,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-29",
+            "home": "Portland Trail Blazers",
+            "away": "New Orleans Pelicans",
+            "homeScore": 112,
+            "awayScore": 109
+          }
+        ],
+        "adjustmentHome": -0.1,
+        "adjustmentAway": 0.02
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910582": {
+      "id": "nba:espn:401910582",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-17",
+      "home": "LA Clippers",
+      "away": "Houston Rockets",
+      "isoTime": "2027-02-17T04:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.405,
+        "A": 0.595
+      },
+      "expectedHome": 110.2,
+      "expectedAway": 114.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-24",
+            "home": "Houston Rockets",
+            "away": "LA Clippers",
+            "homeScore": 116,
+            "awayScore": 104
+          }
+        ],
+        "adjustmentHome": -0.16,
+        "adjustmentAway": 0.03
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910574": {
+      "id": "nba:espn:401910574",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-16",
+      "home": "Washington Wizards",
+      "away": "Phoenix Suns",
+      "isoTime": "2027-02-16T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.481,
+        "A": 0.519
+      },
+      "expectedHome": 112.2,
+      "expectedAway": 113.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401909480": {
+      "id": "nba:espn:401909480",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-16",
+      "home": "Golden State Warriors",
+      "away": "Indiana Pacers",
+      "isoTime": "2027-02-16T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.553,
+        "A": 0.447
+      },
+      "expectedHome": 111.6,
+      "expectedAway": 109.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910575": {
+      "id": "nba:espn:401910575",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-16",
+      "home": "Memphis Grizzlies",
+      "away": "New York Knicks",
+      "isoTime": "2027-02-16T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.597,
+        "A": 0.403
+      },
+      "expectedHome": 113,
+      "expectedAway": 108.3,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910576": {
+      "id": "nba:espn:401910576",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-16",
+      "home": "Oklahoma City Thunder",
+      "away": "Orlando Magic",
+      "isoTime": "2027-02-16T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.522,
+        "A": 0.478
+      },
+      "expectedHome": 112,
+      "expectedAway": 110.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910577": {
+      "id": "nba:espn:401910577",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-16",
+      "home": "Utah Jazz",
+      "away": "Detroit Pistons",
+      "isoTime": "2027-02-16T02:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.505,
+        "A": 0.495
+      },
+      "expectedHome": 110.1,
+      "expectedAway": 109.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401909477": {
+      "id": "nba:espn:401909477",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-15",
+      "home": "Charlotte Hornets",
+      "away": "Minnesota Timberwolves",
+      "isoTime": "2027-02-15T17:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.434,
+        "A": 0.566
+      },
+      "expectedHome": 109.1,
+      "expectedAway": 112.3,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401909478": {
+      "id": "nba:espn:401909478",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-15",
+      "home": "Dallas Mavericks",
+      "away": "Philadelphia 76ers",
+      "isoTime": "2027-02-15T19:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.599,
+        "A": 0.401
+      },
+      "expectedHome": 115.7,
+      "expectedAway": 110.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401909479": {
+      "id": "nba:espn:401909479",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-15",
+      "home": "Miami Heat",
+      "away": "San Antonio Spurs",
+      "isoTime": "2027-02-15T22:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.506,
+        "A": 0.494
+      },
+      "expectedHome": 113.4,
+      "expectedAway": 113.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
     "laliga:2027-02-14:CA Osasuna:Atlético de Madrid": {
       "id": "laliga:2027-02-14:CA Osasuna:Atlético de Madrid",
       "league": "laliga",
@@ -50775,6 +52837,350 @@
       "markets": [],
       "outcome": null
     },
+    "nba:espn:401910564": {
+      "id": "nba:espn:401910564",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-14",
+      "home": "Orlando Magic",
+      "away": "San Antonio Spurs",
+      "isoTime": "2027-02-14T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.48,
+        "A": 0.52
+      },
+      "expectedHome": 109,
+      "expectedAway": 109.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910565": {
+      "id": "nba:espn:401910565",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-14",
+      "home": "Washington Wizards",
+      "away": "Milwaukee Bucks",
+      "isoTime": "2027-02-14T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.528,
+        "A": 0.472
+      },
+      "expectedHome": 113.9,
+      "expectedAway": 112.6,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-21",
+            "home": "Washington Wizards",
+            "away": "Milwaukee Bucks",
+            "homeScore": 128,
+            "awayScore": 116
+          }
+        ],
+        "adjustmentHome": 0.36,
+        "adjustmentAway": 0.09
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910566": {
+      "id": "nba:espn:401910566",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-14",
+      "home": "New York Knicks",
+      "away": "Golden State Warriors",
+      "isoTime": "2027-02-14T01:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.594,
+        "A": 0.406
+      },
+      "expectedHome": 111.5,
+      "expectedAway": 107,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910567": {
+      "id": "nba:espn:401910567",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-14",
+      "home": "Atlanta Hawks",
+      "away": "Sacramento Kings",
+      "isoTime": "2027-02-14T18:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.698,
+        "A": 0.302
+      },
+      "expectedHome": 116,
+      "expectedAway": 106,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910568": {
+      "id": "nba:espn:401910568",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-14",
+      "home": "Boston Celtics",
+      "away": "Toronto Raptors",
+      "isoTime": "2027-02-14T18:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.541,
+        "A": 0.459
+      },
+      "expectedHome": 109.3,
+      "expectedAway": 107.3,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-12",
+            "home": "Toronto Raptors",
+            "away": "Boston Celtics",
+            "homeScore": 93,
+            "awayScore": 98
+          }
+        ],
+        "adjustmentHome": -0.29,
+        "adjustmentAway": -0.37
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910569": {
+      "id": "nba:espn:401910569",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-14",
+      "home": "Cleveland Cavaliers",
+      "away": "Phoenix Suns",
+      "isoTime": "2027-02-14T18:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.52,
+        "A": 0.48
+      },
+      "expectedHome": 114.9,
+      "expectedAway": 114,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910570": {
+      "id": "nba:espn:401910570",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-14",
+      "home": "Miami Heat",
+      "away": "Brooklyn Nets",
+      "isoTime": "2027-02-14T18:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.661,
+        "A": 0.339
+      },
+      "expectedHome": 120.2,
+      "expectedAway": 112.2,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-14",
+            "home": "Miami Heat",
+            "away": "Brooklyn Nets",
+            "homeScore": 144,
+            "awayScore": 128
+          }
+        ],
+        "adjustmentHome": 0.61,
+        "adjustmentAway": 0.4
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910571": {
+      "id": "nba:espn:401910571",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-14",
+      "home": "Houston Rockets",
+      "away": "Denver Nuggets",
+      "isoTime": "2027-02-14T19:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.632,
+        "A": 0.368
+      },
+      "expectedHome": 118.4,
+      "expectedAway": 111.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-21",
+            "home": "Denver Nuggets",
+            "away": "Houston Rockets",
+            "homeScore": 133,
+            "awayScore": 124
+          },
+          {
+            "date": "2026-11-10",
+            "home": "Houston Rockets",
+            "away": "Denver Nuggets",
+            "homeScore": 110,
+            "awayScore": 100
+          }
+        ],
+        "adjustmentHome": -0.03,
+        "adjustmentAway": 0.3
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910572": {
+      "id": "nba:espn:401910572",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-14",
+      "home": "New Orleans Pelicans",
+      "away": "LA Clippers",
+      "isoTime": "2027-02-14T19:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.533,
+        "A": 0.467
+      },
+      "expectedHome": 112.9,
+      "expectedAway": 111.4,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-28",
+            "home": "LA Clippers",
+            "away": "New Orleans Pelicans",
+            "homeScore": 104,
+            "awayScore": 105
+          },
+          {
+            "date": "2026-11-09",
+            "home": "LA Clippers",
+            "away": "New Orleans Pelicans",
+            "homeScore": 139,
+            "awayScore": 123
+          }
+        ],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0.36
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910573": {
+      "id": "nba:espn:401910573",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-14",
+      "home": "Portland Trail Blazers",
+      "away": "Chicago Bulls",
+      "isoTime": "2027-02-14T20:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.586,
+        "A": 0.414
+      },
+      "expectedHome": 115,
+      "expectedAway": 110.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
     "bundesliga:2027-02-13:1. FC Köln:Hamburger SV": {
       "id": "bundesliga:2027-02-13:1. FC Köln:Hamburger SV",
       "league": "bundesliga",
@@ -51513,6 +53919,386 @@
       ],
       "outcome": null
     },
+    "nba:espn:401910552": {
+      "id": "nba:espn:401910552",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-13",
+      "home": "Atlanta Hawks",
+      "away": "Phoenix Suns",
+      "isoTime": "2027-02-13T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.608,
+        "A": 0.392
+      },
+      "expectedHome": 114.1,
+      "expectedAway": 108.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910553": {
+      "id": "nba:espn:401910553",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-13",
+      "home": "Orlando Magic",
+      "away": "Miami Heat",
+      "isoTime": "2027-02-13T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.534,
+        "A": 0.466
+      },
+      "expectedHome": 113.4,
+      "expectedAway": 111.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-16",
+            "home": "Orlando Magic",
+            "away": "Miami Heat",
+            "homeScore": 136,
+            "awayScore": 115
+          }
+        ],
+        "adjustmentHome": 0.58,
+        "adjustmentAway": 0.08
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910554": {
+      "id": "nba:espn:401910554",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-13",
+      "home": "Washington Wizards",
+      "away": "Brooklyn Nets",
+      "isoTime": "2027-02-13T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.55,
+        "A": 0.45
+      },
+      "expectedHome": 115.7,
+      "expectedAway": 113.3,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-12",
+            "home": "Washington Wizards",
+            "away": "Brooklyn Nets",
+            "homeScore": 122,
+            "awayScore": 131
+          }
+        ],
+        "adjustmentHome": 0.16,
+        "adjustmentAway": 0.45
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910555": {
+      "id": "nba:espn:401910555",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-13",
+      "home": "Toronto Raptors",
+      "away": "Cleveland Cavaliers",
+      "isoTime": "2027-02-13T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.599,
+        "A": 0.401
+      },
+      "expectedHome": 116,
+      "expectedAway": 111.2,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910556": {
+      "id": "nba:espn:401910556",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-13",
+      "home": "Boston Celtics",
+      "away": "Minnesota Timberwolves",
+      "isoTime": "2027-02-13T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.496,
+        "A": 0.504
+      },
+      "expectedHome": 108.6,
+      "expectedAway": 108.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910557": {
+      "id": "nba:espn:401910557",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-13",
+      "home": "Memphis Grizzlies",
+      "away": "LA Clippers",
+      "isoTime": "2027-02-13T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.656,
+        "A": 0.344
+      },
+      "expectedHome": 114.7,
+      "expectedAway": 107,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-26",
+            "home": "Memphis Grizzlies",
+            "away": "LA Clippers",
+            "homeScore": 115,
+            "awayScore": 97
+          }
+        ],
+        "adjustmentHome": 0.01,
+        "adjustmentAway": -0.26
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910558": {
+      "id": "nba:espn:401910558",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-13",
+      "home": "New Orleans Pelicans",
+      "away": "Houston Rockets",
+      "isoTime": "2027-02-13T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.4,
+        "A": 0.6
+      },
+      "expectedHome": 111.4,
+      "expectedAway": 116.3,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910559": {
+      "id": "nba:espn:401910559",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-13",
+      "home": "Los Angeles Lakers",
+      "away": "Denver Nuggets",
+      "isoTime": "2027-02-13T03:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.578,
+        "A": 0.422
+      },
+      "expectedHome": 114.1,
+      "expectedAway": 110.3,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-17",
+            "home": "Los Angeles Lakers",
+            "away": "Denver Nuggets",
+            "homeScore": 106,
+            "awayScore": 121
+          }
+        ],
+        "adjustmentHome": -0.21,
+        "adjustmentAway": 0.27
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910560": {
+      "id": "nba:espn:401910560",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-13",
+      "home": "Indiana Pacers",
+      "away": "Sacramento Kings",
+      "isoTime": "2027-02-13T19:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.602,
+        "A": 0.398
+      },
+      "expectedHome": 114.3,
+      "expectedAway": 109.3,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910561": {
+      "id": "nba:espn:401910561",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-13",
+      "home": "Charlotte Hornets",
+      "away": "Dallas Mavericks",
+      "isoTime": "2027-02-13T20:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.472,
+        "A": 0.528
+      },
+      "expectedHome": 110.9,
+      "expectedAway": 112.2,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910562": {
+      "id": "nba:espn:401910562",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-13",
+      "home": "Portland Trail Blazers",
+      "away": "Detroit Pistons",
+      "isoTime": "2027-02-13T20:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.583,
+        "A": 0.417
+      },
+      "expectedHome": 112.1,
+      "expectedAway": 108,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910563": {
+      "id": "nba:espn:401910563",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-13",
+      "home": "Oklahoma City Thunder",
+      "away": "Philadelphia 76ers",
+      "isoTime": "2027-02-13T22:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.559,
+        "A": 0.441
+      },
+      "expectedHome": 115.9,
+      "expectedAway": 113,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
     "ligue1:2027-02-12:AJ Auxerre:RC Strasbourg Alsace": {
       "id": "ligue1:2027-02-12:AJ Auxerre:RC Strasbourg Alsace",
       "league": "ligue1",
@@ -52249,6 +55035,520 @@
           "over": 0.5122188162281149
         }
       ],
+      "outcome": null
+    },
+    "nba:espn:401910545": {
+      "id": "nba:espn:401910545",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-12",
+      "home": "Charlotte Hornets",
+      "away": "Milwaukee Bucks",
+      "isoTime": "2027-02-12T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.545,
+        "A": 0.455
+      },
+      "expectedHome": 112.7,
+      "expectedAway": 110.5,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-11",
+            "home": "Charlotte Hornets",
+            "away": "Milwaukee Bucks",
+            "homeScore": 105,
+            "awayScore": 90
+          }
+        ],
+        "adjustmentHome": -0.2,
+        "adjustmentAway": -0.53
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910546": {
+      "id": "nba:espn:401910546",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-12",
+      "home": "Indiana Pacers",
+      "away": "Utah Jazz",
+      "isoTime": "2027-02-12T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.529,
+        "A": 0.471
+      },
+      "expectedHome": 112.2,
+      "expectedAway": 110.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910547": {
+      "id": "nba:espn:401910547",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-12",
+      "home": "Philadelphia 76ers",
+      "away": "New York Knicks",
+      "isoTime": "2027-02-12T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.534,
+        "A": 0.466
+      },
+      "expectedHome": 112.3,
+      "expectedAway": 110.7,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 3,
+        "weight": 5.6,
+        "games": [
+          {
+            "date": "2026-10-30",
+            "home": "Philadelphia 76ers",
+            "away": "New York Knicks",
+            "homeScore": 98,
+            "awayScore": 93
+          },
+          {
+            "date": "2026-10-20",
+            "home": "New York Knicks",
+            "away": "Philadelphia 76ers",
+            "homeScore": 100,
+            "awayScore": 106
+          },
+          {
+            "date": "2026-10-05",
+            "home": "Philadelphia 76ers",
+            "away": "New York Knicks",
+            "homeScore": 120,
+            "awayScore": 97
+          }
+        ],
+        "adjustmentHome": -0.37,
+        "adjustmentAway": -0.86
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910548": {
+      "id": "nba:espn:401910548",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-12",
+      "home": "Dallas Mavericks",
+      "away": "Portland Trail Blazers",
+      "isoTime": "2027-02-12T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.521,
+        "A": 0.479
+      },
+      "expectedHome": 112.1,
+      "expectedAway": 111.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910549": {
+      "id": "nba:espn:401910549",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-12",
+      "home": "Houston Rockets",
+      "away": "Sacramento Kings",
+      "isoTime": "2027-02-12T01:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.72,
+        "A": 0.28
+      },
+      "expectedHome": 118.5,
+      "expectedAway": 107.2,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910550": {
+      "id": "nba:espn:401910550",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-12",
+      "home": "Denver Nuggets",
+      "away": "Chicago Bulls",
+      "isoTime": "2027-02-12T02:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.53,
+        "A": 0.47
+      },
+      "expectedHome": 117.1,
+      "expectedAway": 115.7,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-23",
+            "home": "Chicago Bulls",
+            "away": "Denver Nuggets",
+            "homeScore": 145,
+            "awayScore": 151
+          },
+          {
+            "date": "2026-10-12",
+            "home": "Denver Nuggets",
+            "away": "Chicago Bulls",
+            "homeScore": 133,
+            "awayScore": 128
+          }
+        ],
+        "adjustmentHome": 1.16,
+        "adjustmentAway": 0.98
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910551": {
+      "id": "nba:espn:401910551",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-12",
+      "home": "Oklahoma City Thunder",
+      "away": "San Antonio Spurs",
+      "isoTime": "2027-02-12T02:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.46,
+        "A": 0.54
+      },
+      "expectedHome": 111.5,
+      "expectedAway": 113.4,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-21",
+            "home": "San Antonio Spurs",
+            "away": "Oklahoma City Thunder",
+            "homeScore": 104,
+            "awayScore": 116
+          }
+        ],
+        "adjustmentHome": 0.12,
+        "adjustmentAway": -0.24
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910538": {
+      "id": "nba:espn:401910538",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-11",
+      "home": "Atlanta Hawks",
+      "away": "New Orleans Pelicans",
+      "isoTime": "2027-02-11T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.654,
+        "A": 0.346
+      },
+      "expectedHome": 115.7,
+      "expectedAway": 108.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-31",
+            "home": "New Orleans Pelicans",
+            "away": "Atlanta Hawks",
+            "homeScore": 121,
+            "awayScore": 99
+          }
+        ],
+        "adjustmentHome": -0.43,
+        "adjustmentAway": 0.33
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910539": {
+      "id": "nba:espn:401910539",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-11",
+      "home": "Indiana Pacers",
+      "away": "Cleveland Cavaliers",
+      "isoTime": "2027-02-11T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.529,
+        "A": 0.471
+      },
+      "expectedHome": 115.3,
+      "expectedAway": 114,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-21",
+            "home": "Cleveland Cavaliers",
+            "away": "Indiana Pacers",
+            "homeScore": 128,
+            "awayScore": 119
+          }
+        ],
+        "adjustmentHome": 0.09,
+        "adjustmentAway": 0.36
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910540": {
+      "id": "nba:espn:401910540",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-11",
+      "home": "Washington Wizards",
+      "away": "Miami Heat",
+      "isoTime": "2027-02-11T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.443,
+        "A": 0.557
+      },
+      "expectedHome": 113.2,
+      "expectedAway": 115.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910541": {
+      "id": "nba:espn:401910541",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-11",
+      "home": "Boston Celtics",
+      "away": "Golden State Warriors",
+      "isoTime": "2027-02-11T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.599,
+        "A": 0.401
+      },
+      "expectedHome": 109.6,
+      "expectedAway": 104.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-23",
+            "home": "Golden State Warriors",
+            "away": "Boston Celtics",
+            "homeScore": 88,
+            "awayScore": 87
+          }
+        ],
+        "adjustmentHome": -0.58,
+        "adjustmentAway": -0.43
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910542": {
+      "id": "nba:espn:401910542",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-11",
+      "home": "Memphis Grizzlies",
+      "away": "Orlando Magic",
+      "isoTime": "2027-02-11T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.582,
+        "A": 0.418
+      },
+      "expectedHome": 112.1,
+      "expectedAway": 108.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-08",
+            "home": "Memphis Grizzlies",
+            "away": "Orlando Magic",
+            "homeScore": 118,
+            "awayScore": 122
+          }
+        ],
+        "adjustmentHome": 0.15,
+        "adjustmentAway": 0.36
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910543": {
+      "id": "nba:espn:401910543",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-11",
+      "home": "Phoenix Suns",
+      "away": "Detroit Pistons",
+      "isoTime": "2027-02-11T02:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.528,
+        "A": 0.472
+      },
+      "expectedHome": 111.3,
+      "expectedAway": 110,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-05",
+            "home": "Detroit Pistons",
+            "away": "Phoenix Suns",
+            "homeScore": 109,
+            "awayScore": 107
+          }
+        ],
+        "adjustmentHome": -0.11,
+        "adjustmentAway": -0.03
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910544": {
+      "id": "nba:espn:401910544",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-11",
+      "home": "Los Angeles Lakers",
+      "away": "LA Clippers",
+      "isoTime": "2027-02-11T03:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.64,
+        "A": 0.36
+      },
+      "expectedHome": 113,
+      "expectedAway": 106.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-10-29",
+            "home": "LA Clippers",
+            "away": "Los Angeles Lakers",
+            "homeScore": 87,
+            "awayScore": 103
+          },
+          {
+            "date": "2026-10-24",
+            "home": "Los Angeles Lakers",
+            "away": "LA Clippers",
+            "homeScore": 125,
+            "awayScore": 117
+          }
+        ],
+        "adjustmentHome": -0.02,
+        "adjustmentAway": -0.27
+      },
+      "scorelines": [],
+      "markets": [],
       "outcome": null
     },
     "premier:2027-02-10:Aston Villa:Bournemouth": {
@@ -53069,6 +56369,732 @@
           "over": 0.6414927932726535
         }
       ],
+      "outcome": null
+    },
+    "nba:espn:401910528": {
+      "id": "nba:espn:401910528",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-10",
+      "home": "Cleveland Cavaliers",
+      "away": "Toronto Raptors",
+      "isoTime": "2027-02-10T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.5,
+        "A": 0.5
+      },
+      "expectedHome": 113.6,
+      "expectedAway": 113.6,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910529": {
+      "id": "nba:espn:401910529",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-10",
+      "home": "Boston Celtics",
+      "away": "Denver Nuggets",
+      "isoTime": "2027-02-10T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.562,
+        "A": 0.438
+      },
+      "expectedHome": 112.5,
+      "expectedAway": 109.5,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-19",
+            "home": "Denver Nuggets",
+            "away": "Boston Celtics",
+            "homeScore": 105,
+            "awayScore": 101
+          }
+        ],
+        "adjustmentHome": -0.3,
+        "adjustmentAway": -0.12
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910530": {
+      "id": "nba:espn:401910530",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-10",
+      "home": "Brooklyn Nets",
+      "away": "Minnesota Timberwolves",
+      "isoTime": "2027-02-10T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.401,
+        "A": 0.599
+      },
+      "expectedHome": 111,
+      "expectedAway": 115.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-24",
+            "home": "Minnesota Timberwolves",
+            "away": "Brooklyn Nets",
+            "homeScore": 142,
+            "awayScore": 116
+          }
+        ],
+        "adjustmentHome": 0.13,
+        "adjustmentAway": 0.67
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910531": {
+      "id": "nba:espn:401910531",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-10",
+      "home": "New York Knicks",
+      "away": "Charlotte Hornets",
+      "isoTime": "2027-02-10T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.603,
+        "A": 0.397
+      },
+      "expectedHome": 112.9,
+      "expectedAway": 107.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910532": {
+      "id": "nba:espn:401910532",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-10",
+      "home": "Chicago Bulls",
+      "away": "Golden State Warriors",
+      "isoTime": "2027-02-10T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.609,
+        "A": 0.391
+      },
+      "expectedHome": 114.4,
+      "expectedAway": 109.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910533": {
+      "id": "nba:espn:401910533",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-10",
+      "home": "Dallas Mavericks",
+      "away": "San Antonio Spurs",
+      "isoTime": "2027-02-10T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.487,
+        "A": 0.513
+      },
+      "expectedHome": 111.1,
+      "expectedAway": 111.7,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-05",
+            "home": "San Antonio Spurs",
+            "away": "Dallas Mavericks",
+            "homeScore": 112,
+            "awayScore": 111
+          },
+          {
+            "date": "2026-10-25",
+            "home": "Dallas Mavericks",
+            "away": "San Antonio Spurs",
+            "homeScore": 106,
+            "awayScore": 122
+          }
+        ],
+        "adjustmentHome": -0.1,
+        "adjustmentAway": 0.21
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910534": {
+      "id": "nba:espn:401910534",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-10",
+      "home": "Milwaukee Bucks",
+      "away": "Sacramento Kings",
+      "isoTime": "2027-02-10T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.607,
+        "A": 0.393
+      },
+      "expectedHome": 114.8,
+      "expectedAway": 109.6,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910535": {
+      "id": "nba:espn:401910535",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-10",
+      "home": "Oklahoma City Thunder",
+      "away": "Portland Trail Blazers",
+      "isoTime": "2027-02-10T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.468,
+        "A": 0.532
+      },
+      "expectedHome": 112,
+      "expectedAway": 113.5,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-12",
+            "home": "Portland Trail Blazers",
+            "away": "Oklahoma City Thunder",
+            "homeScore": 118,
+            "awayScore": 108
+          },
+          {
+            "date": "2026-11-11",
+            "home": "Portland Trail Blazers",
+            "away": "Oklahoma City Thunder",
+            "homeScore": 123,
+            "awayScore": 103
+          }
+        ],
+        "adjustmentHome": -0.28,
+        "adjustmentAway": 0.3
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910536": {
+      "id": "nba:espn:401910536",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-10",
+      "home": "Utah Jazz",
+      "away": "Houston Rockets",
+      "isoTime": "2027-02-10T03:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.438,
+        "A": 0.562
+      },
+      "expectedHome": 111.4,
+      "expectedAway": 114.4,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-14",
+            "home": "Houston Rockets",
+            "away": "Utah Jazz",
+            "homeScore": 125,
+            "awayScore": 118
+          }
+        ],
+        "adjustmentHome": 0.17,
+        "adjustmentAway": 0.27
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910537": {
+      "id": "nba:espn:401910537",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-10",
+      "home": "LA Clippers",
+      "away": "Detroit Pistons",
+      "isoTime": "2027-02-10T03:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.473,
+        "A": 0.527
+      },
+      "expectedHome": 109.3,
+      "expectedAway": 110.6,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910521": {
+      "id": "nba:espn:401910521",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-09",
+      "home": "Atlanta Hawks",
+      "away": "Miami Heat",
+      "isoTime": "2027-02-09T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.563,
+        "A": 0.437
+      },
+      "expectedHome": 115.1,
+      "expectedAway": 112.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-28",
+            "home": "Atlanta Hawks",
+            "away": "Miami Heat",
+            "homeScore": 117,
+            "awayScore": 129
+          }
+        ],
+        "adjustmentHome": 0.05,
+        "adjustmentAway": 0.43
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910522": {
+      "id": "nba:espn:401910522",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-09",
+      "home": "Indiana Pacers",
+      "away": "New Orleans Pelicans",
+      "isoTime": "2027-02-09T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.569,
+        "A": 0.431
+      },
+      "expectedHome": 114.6,
+      "expectedAway": 111.3,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-22",
+            "home": "New Orleans Pelicans",
+            "away": "Indiana Pacers",
+            "homeScore": 120,
+            "awayScore": 123
+          }
+        ],
+        "adjustmentHome": 0.21,
+        "adjustmentAway": 0.22
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910523": {
+      "id": "nba:espn:401910523",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-09",
+      "home": "Philadelphia 76ers",
+      "away": "Brooklyn Nets",
+      "isoTime": "2027-02-09T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.598,
+        "A": 0.402
+      },
+      "expectedHome": 117.5,
+      "expectedAway": 112.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-17",
+            "home": "Brooklyn Nets",
+            "away": "Philadelphia 76ers",
+            "homeScore": 123,
+            "awayScore": 135
+          },
+          {
+            "date": "2026-10-08",
+            "home": "Brooklyn Nets",
+            "away": "Philadelphia 76ers",
+            "homeScore": 114,
+            "awayScore": 108
+          }
+        ],
+        "adjustmentHome": 0.25,
+        "adjustmentAway": 0.28
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910524": {
+      "id": "nba:espn:401910524",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-09",
+      "home": "Washington Wizards",
+      "away": "Chicago Bulls",
+      "isoTime": "2027-02-09T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.468,
+        "A": 0.532
+      },
+      "expectedHome": 113,
+      "expectedAway": 114.5,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-21",
+            "home": "Chicago Bulls",
+            "away": "Washington Wizards",
+            "homeScore": 94,
+            "awayScore": 98
+          },
+          {
+            "date": "2026-10-25",
+            "home": "Chicago Bulls",
+            "away": "Washington Wizards",
+            "homeScore": 120,
+            "awayScore": 124
+          }
+        ],
+        "adjustmentHome": -0.16,
+        "adjustmentAway": -0.41
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910525": {
+      "id": "nba:espn:401910525",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-09",
+      "home": "Memphis Grizzlies",
+      "away": "Portland Trail Blazers",
+      "isoTime": "2027-02-09T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.555,
+        "A": 0.445
+      },
+      "expectedHome": 112.5,
+      "expectedAway": 109.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-30",
+            "home": "Portland Trail Blazers",
+            "away": "Memphis Grizzlies",
+            "homeScore": 103,
+            "awayScore": 124
+          }
+        ],
+        "adjustmentHome": 0.29,
+        "adjustmentAway": -0.18
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910526": {
+      "id": "nba:espn:401910526",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-09",
+      "home": "Milwaukee Bucks",
+      "away": "Orlando Magic",
+      "isoTime": "2027-02-09T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.492,
+        "A": 0.508
+      },
+      "expectedHome": 110.4,
+      "expectedAway": 110.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-14",
+            "home": "Orlando Magic",
+            "away": "Milwaukee Bucks",
+            "homeScore": 107,
+            "awayScore": 99
+          }
+        ],
+        "adjustmentHome": -0.29,
+        "adjustmentAway": -0.1
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910527": {
+      "id": "nba:espn:401910527",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-09",
+      "home": "Phoenix Suns",
+      "away": "Los Angeles Lakers",
+      "isoTime": "2027-02-09T02:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.513,
+        "A": 0.487
+      },
+      "expectedHome": 111.2,
+      "expectedAway": 110.6,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-15",
+            "home": "Phoenix Suns",
+            "away": "Los Angeles Lakers",
+            "homeScore": 123,
+            "awayScore": 131
+          }
+        ],
+        "adjustmentHome": 0.3,
+        "adjustmentAway": 0.52
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910518": {
+      "id": "nba:espn:401910518",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-08",
+      "home": "Philadelphia 76ers",
+      "away": "Boston Celtics",
+      "isoTime": "2027-02-08T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.49,
+        "A": 0.51
+      },
+      "expectedHome": 110.8,
+      "expectedAway": 111.3,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 3,
+        "weight": 5.6,
+        "games": [
+          {
+            "date": "2026-11-11",
+            "home": "Philadelphia 76ers",
+            "away": "Boston Celtics",
+            "homeScore": 101,
+            "awayScore": 123
+          },
+          {
+            "date": "2026-10-16",
+            "home": "Philadelphia 76ers",
+            "away": "Boston Celtics",
+            "homeScore": 120,
+            "awayScore": 125
+          },
+          {
+            "date": "2026-10-11",
+            "home": "Boston Celtics",
+            "away": "Philadelphia 76ers",
+            "homeScore": 144,
+            "awayScore": 106
+          }
+        ],
+        "adjustmentHome": -0.14,
+        "adjustmentAway": 1.06
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910519": {
+      "id": "nba:espn:401910519",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-08",
+      "home": "Oklahoma City Thunder",
+      "away": "New York Knicks",
+      "isoTime": "2027-02-08T02:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.533,
+        "A": 0.467
+      },
+      "expectedHome": 113,
+      "expectedAway": 111.4,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910520": {
+      "id": "nba:espn:401910520",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-08",
+      "home": "Sacramento Kings",
+      "away": "Houston Rockets",
+      "isoTime": "2027-02-08T03:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.367,
+        "A": 0.633
+      },
+      "expectedHome": 109.6,
+      "expectedAway": 116.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
       "outcome": null
     },
     "laliga:2027-02-07:Athletic Club:CA Osasuna": {
@@ -54153,6 +58179,358 @@
           "p": 0.09223344766163756
         }
       ],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910508": {
+      "id": "nba:espn:401910508",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-07",
+      "home": "Cleveland Cavaliers",
+      "away": "Orlando Magic",
+      "isoTime": "2027-02-07T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.504,
+        "A": 0.496
+      },
+      "expectedHome": 112.9,
+      "expectedAway": 112.7,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-10-13",
+            "home": "Orlando Magic",
+            "away": "Cleveland Cavaliers",
+            "homeScore": 132,
+            "awayScore": 116
+          },
+          {
+            "date": "2026-10-11",
+            "home": "Cleveland Cavaliers",
+            "away": "Orlando Magic",
+            "homeScore": 119,
+            "awayScore": 105
+          }
+        ],
+        "adjustmentHome": 0.2,
+        "adjustmentAway": 0.33
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910509": {
+      "id": "nba:espn:401910509",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-07",
+      "home": "Toronto Raptors",
+      "away": "Milwaukee Bucks",
+      "isoTime": "2027-02-07T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.608,
+        "A": 0.392
+      },
+      "expectedHome": 114.5,
+      "expectedAway": 109.2,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-24",
+            "home": "Toronto Raptors",
+            "away": "Milwaukee Bucks",
+            "homeScore": 111,
+            "awayScore": 116
+          },
+          {
+            "date": "2026-11-07",
+            "home": "Milwaukee Bucks",
+            "away": "Toronto Raptors",
+            "homeScore": 107,
+            "awayScore": 121
+          }
+        ],
+        "adjustmentHome": 0.04,
+        "adjustmentAway": 0.13
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910510": {
+      "id": "nba:espn:401910510",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-07",
+      "home": "Chicago Bulls",
+      "away": "New Orleans Pelicans",
+      "isoTime": "2027-02-07T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.631,
+        "A": 0.369
+      },
+      "expectedHome": 117.3,
+      "expectedAway": 110.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910511": {
+      "id": "nba:espn:401910511",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-07",
+      "home": "San Antonio Spurs",
+      "away": "Los Angeles Lakers",
+      "isoTime": "2027-02-07T01:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.597,
+        "A": 0.403
+      },
+      "expectedHome": 111.6,
+      "expectedAway": 106.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-28",
+            "home": "San Antonio Spurs",
+            "away": "Los Angeles Lakers",
+            "homeScore": 99,
+            "awayScore": 96
+          }
+        ],
+        "adjustmentHome": -0.32,
+        "adjustmentAway": -0.28
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910512": {
+      "id": "nba:espn:401910512",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-07",
+      "home": "Sacramento Kings",
+      "away": "Phoenix Suns",
+      "isoTime": "2027-02-07T03:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.44,
+        "A": 0.56
+      },
+      "expectedHome": 110.5,
+      "expectedAway": 113.4,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-19",
+            "home": "Sacramento Kings",
+            "away": "Phoenix Suns",
+            "homeScore": 107,
+            "awayScore": 128
+          }
+        ],
+        "adjustmentHome": -0.09,
+        "adjustmentAway": 0.37
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910513": {
+      "id": "nba:espn:401910513",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-07",
+      "home": "Atlanta Hawks",
+      "away": "Denver Nuggets",
+      "isoTime": "2027-02-07T20:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.614,
+        "A": 0.386
+      },
+      "expectedHome": 116,
+      "expectedAway": 110.4,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910514": {
+      "id": "nba:espn:401910514",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-07",
+      "home": "Detroit Pistons",
+      "away": "Golden State Warriors",
+      "isoTime": "2027-02-07T20:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.612,
+        "A": 0.388
+      },
+      "expectedHome": 111.6,
+      "expectedAway": 106.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910515": {
+      "id": "nba:espn:401910515",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-07",
+      "home": "Minnesota Timberwolves",
+      "away": "Utah Jazz",
+      "isoTime": "2027-02-07T20:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.64,
+        "A": 0.36
+      },
+      "expectedHome": 114.1,
+      "expectedAway": 107.2,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-09",
+            "home": "Minnesota Timberwolves",
+            "away": "Utah Jazz",
+            "homeScore": 115,
+            "awayScore": 100
+          }
+        ],
+        "adjustmentHome": 0.02,
+        "adjustmentAway": -0.18
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910516": {
+      "id": "nba:espn:401910516",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-07",
+      "home": "Dallas Mavericks",
+      "away": "LA Clippers",
+      "isoTime": "2027-02-07T21:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.631,
+        "A": 0.369
+      },
+      "expectedHome": 114.5,
+      "expectedAway": 108.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-22",
+            "home": "Dallas Mavericks",
+            "away": "LA Clippers",
+            "homeScore": 110,
+            "awayScore": 100
+          }
+        ],
+        "adjustmentHome": -0.11,
+        "adjustmentAway": -0.21
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910517": {
+      "id": "nba:espn:401910517",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-07",
+      "home": "Toronto Raptors",
+      "away": "Charlotte Hornets",
+      "isoTime": "2027-02-07T23:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.62,
+        "A": 0.38
+      },
+      "expectedHome": 113.7,
+      "expectedAway": 107.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
       "markets": [],
       "outcome": null
     },
@@ -55714,6 +60092,403 @@
       ],
       "outcome": null
     },
+    "nba:espn:401910498": {
+      "id": "nba:espn:401910498",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-06",
+      "home": "Atlanta Hawks",
+      "away": "Boston Celtics",
+      "isoTime": "2027-02-06T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.596,
+        "A": 0.404
+      },
+      "expectedHome": 110.5,
+      "expectedAway": 105.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-28",
+            "home": "Boston Celtics",
+            "away": "Atlanta Hawks",
+            "homeScore": 86,
+            "awayScore": 87
+          }
+        ],
+        "adjustmentHome": -0.6,
+        "adjustmentAway": -0.51
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910499": {
+      "id": "nba:espn:401910499",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-06",
+      "home": "Charlotte Hornets",
+      "away": "Golden State Warriors",
+      "isoTime": "2027-02-06T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.541,
+        "A": 0.459
+      },
+      "expectedHome": 110.7,
+      "expectedAway": 108.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910500": {
+      "id": "nba:espn:401910500",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-06",
+      "home": "Philadelphia 76ers",
+      "away": "Detroit Pistons",
+      "isoTime": "2027-02-06T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.503,
+        "A": 0.497
+      },
+      "expectedHome": 111.5,
+      "expectedAway": 111.4,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-05",
+            "home": "Detroit Pistons",
+            "away": "Philadelphia 76ers",
+            "homeScore": 106,
+            "awayScore": 112
+          },
+          {
+            "date": "2026-10-25",
+            "home": "Philadelphia 76ers",
+            "away": "Detroit Pistons",
+            "homeScore": 93,
+            "awayScore": 106
+          }
+        ],
+        "adjustmentHome": -0.35,
+        "adjustmentAway": -0.24
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910501": {
+      "id": "nba:espn:401910501",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-06",
+      "home": "Denver Nuggets",
+      "away": "LA Clippers",
+      "isoTime": "2027-02-06T02:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.59,
+        "A": 0.41
+      },
+      "expectedHome": 115.5,
+      "expectedAway": 111.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-15",
+            "home": "LA Clippers",
+            "away": "Denver Nuggets",
+            "homeScore": 122,
+            "awayScore": 110
+          }
+        ],
+        "adjustmentHome": -0.14,
+        "adjustmentAway": 0.28
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910502": {
+      "id": "nba:espn:401910502",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-06",
+      "home": "Phoenix Suns",
+      "away": "Houston Rockets",
+      "isoTime": "2027-02-06T02:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.461,
+        "A": 0.539
+      },
+      "expectedHome": 112.1,
+      "expectedAway": 113.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-26",
+            "home": "Houston Rockets",
+            "away": "Phoenix Suns",
+            "homeScore": 116,
+            "awayScore": 104
+          },
+          {
+            "date": "2026-11-08",
+            "home": "Phoenix Suns",
+            "away": "Houston Rockets",
+            "homeScore": 102,
+            "awayScore": 99
+          }
+        ],
+        "adjustmentHome": -0.4,
+        "adjustmentAway": -0.24
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910503": {
+      "id": "nba:espn:401910503",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-06",
+      "home": "Oklahoma City Thunder",
+      "away": "Indiana Pacers",
+      "isoTime": "2027-02-06T02:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.575,
+        "A": 0.425
+      },
+      "expectedHome": 115.4,
+      "expectedAway": 111.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-24",
+            "home": "Indiana Pacers",
+            "away": "Oklahoma City Thunder",
+            "homeScore": 125,
+            "awayScore": 120
+          },
+          {
+            "date": "2026-10-14",
+            "home": "Oklahoma City Thunder",
+            "away": "Indiana Pacers",
+            "homeScore": 114,
+            "awayScore": 112
+          }
+        ],
+        "adjustmentHome": 0.09,
+        "adjustmentAway": 0.34
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910504": {
+      "id": "nba:espn:401910504",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-06",
+      "home": "Dallas Mavericks",
+      "away": "Utah Jazz",
+      "isoTime": "2027-02-06T20:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.6,
+        "A": 0.4
+      },
+      "expectedHome": 113.9,
+      "expectedAway": 109.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-23",
+            "home": "Utah Jazz",
+            "away": "Dallas Mavericks",
+            "homeScore": 114,
+            "awayScore": 116
+          },
+          {
+            "date": "2026-11-07",
+            "home": "Dallas Mavericks",
+            "away": "Utah Jazz",
+            "homeScore": 112,
+            "awayScore": 100
+          }
+        ],
+        "adjustmentHome": 0.01,
+        "adjustmentAway": -0.05
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910505": {
+      "id": "nba:espn:401910505",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-06",
+      "home": "Minnesota Timberwolves",
+      "away": "Miami Heat",
+      "isoTime": "2027-02-06T20:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.585,
+        "A": 0.415
+      },
+      "expectedHome": 115.7,
+      "expectedAway": 111.6,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-10-21",
+            "home": "Miami Heat",
+            "away": "Minnesota Timberwolves",
+            "homeScore": 106,
+            "awayScore": 131
+          },
+          {
+            "date": "2026-10-11",
+            "home": "Miami Heat",
+            "away": "Minnesota Timberwolves",
+            "homeScore": 124,
+            "awayScore": 125
+          }
+        ],
+        "adjustmentHome": 0.57,
+        "adjustmentAway": 0.1
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910506": {
+      "id": "nba:espn:401910506",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-06",
+      "home": "Memphis Grizzlies",
+      "away": "Portland Trail Blazers",
+      "isoTime": "2027-02-06T22:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.555,
+        "A": 0.445
+      },
+      "expectedHome": 112.5,
+      "expectedAway": 109.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-30",
+            "home": "Portland Trail Blazers",
+            "away": "Memphis Grizzlies",
+            "homeScore": 103,
+            "awayScore": 124
+          }
+        ],
+        "adjustmentHome": 0.29,
+        "adjustmentAway": -0.18
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910507": {
+      "id": "nba:espn:401910507",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-06",
+      "home": "Brooklyn Nets",
+      "away": "Washington Wizards",
+      "isoTime": "2027-02-06T23:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.548,
+        "A": 0.452
+      },
+      "expectedHome": 115.7,
+      "expectedAway": 113.4,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-12",
+            "home": "Washington Wizards",
+            "away": "Brooklyn Nets",
+            "homeScore": 122,
+            "awayScore": 131
+          }
+        ],
+        "adjustmentHome": 0.39,
+        "adjustmentAway": 0.22
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
     "ligue1:2027-02-05:AJ Auxerre:AS Monaco": {
       "id": "ligue1:2027-02-05:AJ Auxerre:AS Monaco",
       "league": "ligue1",
@@ -56452,6 +61227,599 @@
       ],
       "outcome": null
     },
+    "nba:espn:401910488": {
+      "id": "nba:espn:401910488",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-05",
+      "home": "Washington Wizards",
+      "away": "New Orleans Pelicans",
+      "isoTime": "2027-02-05T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.545,
+        "A": 0.455
+      },
+      "expectedHome": 114.1,
+      "expectedAway": 111.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-17",
+            "home": "New Orleans Pelicans",
+            "away": "Washington Wizards",
+            "homeScore": 107,
+            "awayScore": 106
+          }
+        ],
+        "adjustmentHome": -0.21,
+        "adjustmentAway": -0.12
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910489": {
+      "id": "nba:espn:401910489",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-05",
+      "home": "Brooklyn Nets",
+      "away": "Los Angeles Lakers",
+      "isoTime": "2027-02-05T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.443,
+        "A": 0.557
+      },
+      "expectedHome": 110.7,
+      "expectedAway": 113.4,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910490": {
+      "id": "nba:espn:401910490",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-05",
+      "home": "Charlotte Hornets",
+      "away": "Boston Celtics",
+      "isoTime": "2027-02-05T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.46,
+        "A": 0.54
+      },
+      "expectedHome": 107.6,
+      "expectedAway": 109.5,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-07",
+            "home": "Charlotte Hornets",
+            "away": "Boston Celtics",
+            "homeScore": 80,
+            "awayScore": 119
+          },
+          {
+            "date": "2026-10-14",
+            "home": "Boston Celtics",
+            "away": "Charlotte Hornets",
+            "homeScore": 114,
+            "awayScore": 93
+          }
+        ],
+        "adjustmentHome": -0.98,
+        "adjustmentAway": 0.33
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910491": {
+      "id": "nba:espn:401910491",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-05",
+      "home": "Miami Heat",
+      "away": "Milwaukee Bucks",
+      "isoTime": "2027-02-05T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.627,
+        "A": 0.373
+      },
+      "expectedHome": 118.1,
+      "expectedAway": 111.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-19",
+            "home": "Miami Heat",
+            "away": "Milwaukee Bucks",
+            "homeScore": 137,
+            "awayScore": 130
+          }
+        ],
+        "adjustmentHome": 0.48,
+        "adjustmentAway": 0.46
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910492": {
+      "id": "nba:espn:401910492",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-05",
+      "home": "New York Knicks",
+      "away": "Toronto Raptors",
+      "isoTime": "2027-02-05T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.524,
+        "A": 0.476
+      },
+      "expectedHome": 111,
+      "expectedAway": 109.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 4,
+        "weight": 6.7,
+        "games": [
+          {
+            "date": "2026-11-18",
+            "home": "Toronto Raptors",
+            "away": "New York Knicks",
+            "homeScore": 102,
+            "awayScore": 111
+          },
+          {
+            "date": "2026-11-15",
+            "home": "Toronto Raptors",
+            "away": "New York Knicks",
+            "homeScore": 108,
+            "awayScore": 112
+          },
+          {
+            "date": "2026-10-15",
+            "home": "New York Knicks",
+            "away": "Toronto Raptors",
+            "homeScore": 122,
+            "awayScore": 120
+          },
+          {
+            "date": "2026-10-13",
+            "home": "Toronto Raptors",
+            "away": "New York Knicks",
+            "homeScore": 148,
+            "awayScore": 98
+          }
+        ],
+        "adjustmentHome": 0.03,
+        "adjustmentAway": 0.38
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910493": {
+      "id": "nba:espn:401910493",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-05",
+      "home": "Chicago Bulls",
+      "away": "Oklahoma City Thunder",
+      "isoTime": "2027-02-05T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.582,
+        "A": 0.418
+      },
+      "expectedHome": 116.7,
+      "expectedAway": 112.7,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910494": {
+      "id": "nba:espn:401910494",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-05",
+      "home": "San Antonio Spurs",
+      "away": "Orlando Magic",
+      "isoTime": "2027-02-05T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.618,
+        "A": 0.382
+      },
+      "expectedHome": 112.3,
+      "expectedAway": 106.6,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910495": {
+      "id": "nba:espn:401910495",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-05",
+      "home": "Denver Nuggets",
+      "away": "Dallas Mavericks",
+      "isoTime": "2027-02-05T03:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.508,
+        "A": 0.492
+      },
+      "expectedHome": 114,
+      "expectedAway": 113.7,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-25",
+            "home": "Denver Nuggets",
+            "away": "Dallas Mavericks",
+            "homeScore": 101,
+            "awayScore": 120
+          }
+        ],
+        "adjustmentHome": -0.33,
+        "adjustmentAway": 0.16
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910496": {
+      "id": "nba:espn:401910496",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-05",
+      "home": "Portland Trail Blazers",
+      "away": "Cleveland Cavaliers",
+      "isoTime": "2027-02-05T03:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.632,
+        "A": 0.368
+      },
+      "expectedHome": 117,
+      "expectedAway": 110.6,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910497": {
+      "id": "nba:espn:401910497",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-05",
+      "home": "Sacramento Kings",
+      "away": "Minnesota Timberwolves",
+      "isoTime": "2027-02-05T03:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.381,
+        "A": 0.619
+      },
+      "expectedHome": 107.9,
+      "expectedAway": 113.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-30",
+            "home": "Sacramento Kings",
+            "away": "Minnesota Timberwolves",
+            "homeScore": 98,
+            "awayScore": 116
+          }
+        ],
+        "adjustmentHome": -0.26,
+        "adjustmentAway": 0.06
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910482": {
+      "id": "nba:espn:401910482",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-04",
+      "home": "Detroit Pistons",
+      "away": "New York Knicks",
+      "isoTime": "2027-02-04T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.559,
+        "A": 0.441
+      },
+      "expectedHome": 110.8,
+      "expectedAway": 108,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-28",
+            "home": "New York Knicks",
+            "away": "Detroit Pistons",
+            "homeScore": 111,
+            "awayScore": 97
+          }
+        ],
+        "adjustmentHome": -0.35,
+        "adjustmentAway": 0.08
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910483": {
+      "id": "nba:espn:401910483",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-04",
+      "home": "Indiana Pacers",
+      "away": "Atlanta Hawks",
+      "isoTime": "2027-02-04T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.444,
+        "A": 0.556
+      },
+      "expectedHome": 110.1,
+      "expectedAway": 112.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-03",
+            "home": "Indiana Pacers",
+            "away": "Atlanta Hawks",
+            "homeScore": 104,
+            "awayScore": 108
+          },
+          {
+            "date": "2026-10-10",
+            "home": "Indiana Pacers",
+            "away": "Atlanta Hawks",
+            "homeScore": 117,
+            "awayScore": 119
+          }
+        ],
+        "adjustmentHome": -0.02,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910484": {
+      "id": "nba:espn:401910484",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-04",
+      "home": "Memphis Grizzlies",
+      "away": "Philadelphia 76ers",
+      "isoTime": "2027-02-04T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.622,
+        "A": 0.378
+      },
+      "expectedHome": 115.8,
+      "expectedAway": 109.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910485": {
+      "id": "nba:espn:401910485",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-04",
+      "home": "Phoenix Suns",
+      "away": "Cleveland Cavaliers",
+      "isoTime": "2027-02-04T02:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.58,
+        "A": 0.42
+      },
+      "expectedHome": 116.4,
+      "expectedAway": 112.5,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910486": {
+      "id": "nba:espn:401910486",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-04",
+      "home": "Houston Rockets",
+      "away": "Utah Jazz",
+      "isoTime": "2027-02-04T02:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.655,
+        "A": 0.345
+      },
+      "expectedHome": 116.7,
+      "expectedAway": 109,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-14",
+            "home": "Houston Rockets",
+            "away": "Utah Jazz",
+            "homeScore": 125,
+            "awayScore": 118
+          }
+        ],
+        "adjustmentHome": 0.21,
+        "adjustmentAway": 0.23
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910487": {
+      "id": "nba:espn:401910487",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-04",
+      "home": "LA Clippers",
+      "away": "Golden State Warriors",
+      "isoTime": "2027-02-04T03:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.53,
+        "A": 0.47
+      },
+      "expectedHome": 110.3,
+      "expectedAway": 108.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 3,
+        "weight": 5.6,
+        "games": [
+          {
+            "date": "2026-11-30",
+            "home": "Golden State Warriors",
+            "away": "LA Clippers",
+            "homeScore": 105,
+            "awayScore": 103
+          },
+          {
+            "date": "2026-11-02",
+            "home": "Golden State Warriors",
+            "away": "LA Clippers",
+            "homeScore": 124,
+            "awayScore": 112
+          },
+          {
+            "date": "2026-10-04",
+            "home": "LA Clippers",
+            "away": "Golden State Warriors",
+            "homeScore": 104,
+            "awayScore": 101
+          }
+        ],
+        "adjustmentHome": -0.24,
+        "adjustmentAway": 0.08
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
     "supercopa:espn:401892164": {
       "id": "supercopa:espn:401892164",
       "league": "supercopa",
@@ -56532,6 +61900,519 @@
           "over": 0.6098186967879028
         }
       ],
+      "outcome": null
+    },
+    "nba:espn:401910474": {
+      "id": "nba:espn:401910474",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-03",
+      "home": "Detroit Pistons",
+      "away": "Chicago Bulls",
+      "isoTime": "2027-02-03T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.552,
+        "A": 0.448
+      },
+      "expectedHome": 113.3,
+      "expectedAway": 110.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910475": {
+      "id": "nba:espn:401910475",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-03",
+      "home": "Orlando Magic",
+      "away": "New Orleans Pelicans",
+      "isoTime": "2027-02-03T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.626,
+        "A": 0.374
+      },
+      "expectedHome": 113.9,
+      "expectedAway": 107.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910476": {
+      "id": "nba:espn:401910476",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-03",
+      "home": "Miami Heat",
+      "away": "Charlotte Hornets",
+      "isoTime": "2027-02-03T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.631,
+        "A": 0.369
+      },
+      "expectedHome": 116.7,
+      "expectedAway": 110.2,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-24",
+            "home": "Charlotte Hornets",
+            "away": "Miami Heat",
+            "homeScore": 115,
+            "awayScore": 110
+          }
+        ],
+        "adjustmentHome": -0.17,
+        "adjustmentAway": 0.12
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910477": {
+      "id": "nba:espn:401910477",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-03",
+      "home": "Boston Celtics",
+      "away": "Los Angeles Lakers",
+      "isoTime": "2027-02-03T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.527,
+        "A": 0.473
+      },
+      "expectedHome": 108.4,
+      "expectedAway": 107.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910478": {
+      "id": "nba:espn:401910478",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-03",
+      "home": "Dallas Mavericks",
+      "away": "Toronto Raptors",
+      "isoTime": "2027-02-03T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.555,
+        "A": 0.445
+      },
+      "expectedHome": 112.6,
+      "expectedAway": 110,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910479": {
+      "id": "nba:espn:401910479",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-03",
+      "home": "Denver Nuggets",
+      "away": "Oklahoma City Thunder",
+      "isoTime": "2027-02-03T02:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.551,
+        "A": 0.449
+      },
+      "expectedHome": 115.7,
+      "expectedAway": 113.2,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-23",
+            "home": "Oklahoma City Thunder",
+            "away": "Denver Nuggets",
+            "homeScore": 96,
+            "awayScore": 84
+          }
+        ],
+        "adjustmentHome": -0.81,
+        "adjustmentAway": -0.44
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910480": {
+      "id": "nba:espn:401910480",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-03",
+      "home": "LA Clippers",
+      "away": "San Antonio Spurs",
+      "isoTime": "2027-02-03T03:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.408,
+        "A": 0.592
+      },
+      "expectedHome": 108.5,
+      "expectedAway": 113,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-20",
+            "home": "San Antonio Spurs",
+            "away": "LA Clippers",
+            "homeScore": 124,
+            "awayScore": 112
+          }
+        ],
+        "adjustmentHome": 0.09,
+        "adjustmentAway": 0.28
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910481": {
+      "id": "nba:espn:401910481",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-03",
+      "home": "Portland Trail Blazers",
+      "away": "Minnesota Timberwolves",
+      "isoTime": "2027-02-03T04:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.535,
+        "A": 0.465
+      },
+      "expectedHome": 111.3,
+      "expectedAway": 109.6,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-18",
+            "home": "Minnesota Timberwolves",
+            "away": "Portland Trail Blazers",
+            "homeScore": 106,
+            "awayScore": 105
+          },
+          {
+            "date": "2026-11-17",
+            "home": "Minnesota Timberwolves",
+            "away": "Portland Trail Blazers",
+            "homeScore": 106,
+            "awayScore": 98
+          }
+        ],
+        "adjustmentHome": -0.42,
+        "adjustmentAway": -0.16
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910467": {
+      "id": "nba:espn:401910467",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-02",
+      "home": "Atlanta Hawks",
+      "away": "Washington Wizards",
+      "isoTime": "2027-02-02T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.672,
+        "A": 0.328
+      },
+      "expectedHome": 116.7,
+      "expectedAway": 108.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-07",
+            "home": "Atlanta Hawks",
+            "away": "Washington Wizards",
+            "homeScore": 139,
+            "awayScore": 132
+          },
+          {
+            "date": "2026-11-05",
+            "home": "Washington Wizards",
+            "away": "Atlanta Hawks",
+            "homeScore": 105,
+            "awayScore": 120
+          }
+        ],
+        "adjustmentHome": 0.62,
+        "adjustmentAway": 0.54
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910468": {
+      "id": "nba:espn:401910468",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-02",
+      "home": "Philadelphia 76ers",
+      "away": "New Orleans Pelicans",
+      "isoTime": "2027-02-02T00:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.59,
+        "A": 0.41
+      },
+      "expectedHome": 116,
+      "expectedAway": 111.6,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910469": {
+      "id": "nba:espn:401910469",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-02",
+      "home": "Brooklyn Nets",
+      "away": "New York Knicks",
+      "isoTime": "2027-02-02T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.468,
+        "A": 0.532
+      },
+      "expectedHome": 111.5,
+      "expectedAway": 113,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-03",
+            "home": "New York Knicks",
+            "away": "Brooklyn Nets",
+            "homeScore": 103,
+            "awayScore": 90
+          }
+        ],
+        "adjustmentHome": -0.55,
+        "adjustmentAway": -0.26
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910470": {
+      "id": "nba:espn:401910470",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-02",
+      "home": "Indiana Pacers",
+      "away": "Miami Heat",
+      "isoTime": "2027-02-02T00:30Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.456,
+        "A": 0.544
+      },
+      "expectedHome": 113.6,
+      "expectedAway": 115.7,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-31",
+            "home": "Miami Heat",
+            "away": "Indiana Pacers",
+            "homeScore": 145,
+            "awayScore": 125
+          }
+        ],
+        "adjustmentHome": 0.29,
+        "adjustmentAway": 0.75
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910471": {
+      "id": "nba:espn:401910471",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-02",
+      "home": "Milwaukee Bucks",
+      "away": "Memphis Grizzlies",
+      "isoTime": "2027-02-02T01:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.459,
+        "A": 0.541
+      },
+      "expectedHome": 111.2,
+      "expectedAway": 113.2,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910472": {
+      "id": "nba:espn:401910472",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-02",
+      "home": "Utah Jazz",
+      "away": "Cleveland Cavaliers",
+      "isoTime": "2027-02-02T02:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.555,
+        "A": 0.445
+      },
+      "expectedHome": 115.1,
+      "expectedAway": 112.4,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910473": {
+      "id": "nba:espn:401910473",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2027-02-02",
+      "home": "Golden State Warriors",
+      "away": "San Antonio Spurs",
+      "isoTime": "2027-02-02T03:00Z",
+      "predictedAt": "2026-12-01T02:17:11.593Z",
+      "probabilities": {
+        "H": 0.408,
+        "A": 0.592
+      },
+      "expectedHome": 107.1,
+      "expectedAway": 111.6,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-14",
+            "home": "San Antonio Spurs",
+            "away": "Golden State Warriors",
+            "homeScore": 123,
+            "awayScore": 85
+          }
+        ],
+        "adjustmentHome": -0.57,
+        "adjustmentAway": 0.29
+      },
+      "scorelines": [],
+      "markets": [],
       "outcome": null
     },
     "nba:espn:401910464": {
