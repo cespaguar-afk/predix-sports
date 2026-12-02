@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-02T02:20:34.858Z",
+  "fetchedAt": "2026-12-02T02:37:25.097Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -107719,7 +107719,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "107-124",
+      "brier": 0.6520819999999999,
+      "gradedAt": "2026-12-02T02:37:25.097Z"
     },
     "nba:espn:401910069": {
       "id": "nba:espn:401910069",
@@ -107741,7 +107744,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "103-97",
+      "brier": 0.478242,
+      "gradedAt": "2026-12-02T02:37:25.097Z"
     },
     "nba:espn:401910070": {
       "id": "nba:espn:401910070",
@@ -108842,7 +108848,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "2-3",
+      "brier": 0.5705389999999999,
+      "gradedAt": "2026-12-02T02:37:25.097Z"
     },
     "copadelrey:espn:401936424": {
       "id": "copadelrey:espn:401936424",
@@ -108896,7 +108905,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-1",
+      "brier": 0.6457740000000001,
+      "gradedAt": "2026-12-02T02:37:25.097Z"
     },
     "copadelrey:espn:401936422": {
       "id": "copadelrey:espn:401936422",
@@ -108942,7 +108954,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-2",
+      "brier": 0.731169,
+      "gradedAt": "2026-12-02T02:37:25.097Z"
     },
     "copadelrey:espn:401936406": {
       "id": "copadelrey:espn:401936406",
@@ -108988,7 +109003,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-3",
+      "brier": 0.546014,
+      "gradedAt": "2026-12-02T02:37:25.097Z"
     },
     "copadelrey:espn:401936400": {
       "id": "copadelrey:espn:401936400",
@@ -109034,7 +109052,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "D",
+      "actual": "4-4",
+      "brier": 0.883526,
+      "gradedAt": "2026-12-02T02:37:25.097Z"
     },
     "copadelrey:espn:401936408": {
       "id": "copadelrey:espn:401936408",
@@ -109080,7 +109101,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "4-3",
+      "brier": 0.621294,
+      "gradedAt": "2026-12-02T02:37:25.097Z"
     },
     "copadelrey:espn:401936397": {
       "id": "copadelrey:espn:401936397",
@@ -109126,7 +109150,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-2",
+      "brier": 0.44150599999999995,
+      "gradedAt": "2026-12-02T02:37:25.097Z"
     },
     "copadelrey:espn:401936399": {
       "id": "copadelrey:espn:401936399",
@@ -109172,7 +109199,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-2",
+      "brier": 0.36693600000000004,
+      "gradedAt": "2026-12-02T02:37:25.097Z"
     },
     "laliga:2026-11-30:RCD Espanyol de Barcelona:Getafe CF": {
       "id": "laliga:2026-11-30:RCD Espanyol de Barcelona:Getafe CF",
