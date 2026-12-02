@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-02T06:14:03.609Z",
+  "fetchedAt": "2026-12-02T08:51:16.470Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -107769,7 +107769,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "105-100",
+      "brier": 0.44556799999999996,
+      "gradedAt": "2026-12-02T08:51:16.470Z"
     },
     "nba:espn:401910071": {
       "id": "nba:espn:401910071",
@@ -107791,7 +107794,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "123-117",
+      "brier": 0.7368979999999999,
+      "gradedAt": "2026-12-02T08:51:16.470Z"
     },
     "nba:espn:401910072": {
       "id": "nba:espn:401910072",
@@ -107813,7 +107819,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "119-114",
+      "brier": 0.299538,
+      "gradedAt": "2026-12-02T08:51:16.470Z"
     },
     "nba:espn:401910073": {
       "id": "nba:espn:401910073",
@@ -107835,7 +107844,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "94-104",
+      "brier": 0.6728000000000001,
+      "gradedAt": "2026-12-02T08:51:16.470Z"
     },
     "nba:espn:401910074": {
       "id": "nba:espn:401910074",
@@ -107857,7 +107869,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "104-113",
+      "brier": 0.5428820000000001,
+      "gradedAt": "2026-12-02T08:51:16.470Z"
     },
     "nba:espn:401910075": {
       "id": "nba:espn:401910075",
@@ -107879,7 +107894,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "110-114",
+      "brier": 1.013888,
+      "gradedAt": "2026-12-02T08:51:16.470Z"
     },
     "copadelrey:espn:401936412": {
       "id": "copadelrey:espn:401936412",
