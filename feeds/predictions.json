@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-03T02:32:25.826Z",
+  "fetchedAt": "2026-12-03T02:50:48.542Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -106425,7 +106425,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "97-89",
+      "brier": 0.34611200000000003,
+      "gradedAt": "2026-12-03T02:50:48.542Z"
     },
     "nba:espn:401910077": {
       "id": "nba:espn:401910077",
@@ -106447,7 +106450,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "119-103",
+      "brier": 0.476288,
+      "gradedAt": "2026-12-03T02:50:48.542Z"
     },
     "nba:espn:401910078": {
       "id": "nba:espn:401910078",
@@ -106959,7 +106965,10 @@
           "over": 0.6098186967879028
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-4",
+      "brier": 0.368462,
+      "gradedAt": "2026-12-03T02:50:48.542Z"
     },
     "laliga:2026-12-02:FC Barcelona:Atlético de Madrid": {
       "id": "laliga:2026-12-02:FC Barcelona:Atlético de Madrid",
@@ -108098,7 +108107,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-2",
+      "brier": 0.550424,
+      "gradedAt": "2026-12-03T02:50:48.542Z"
     },
     "copadelrey:espn:401936402": {
       "id": "copadelrey:espn:401936402",
@@ -108152,7 +108164,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-3",
+      "brier": 0.7605630000000001,
+      "gradedAt": "2026-12-03T02:50:48.542Z"
     },
     "copadelrey:espn:401936405": {
       "id": "copadelrey:espn:401936405",
@@ -108198,7 +108213,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-4",
+      "brier": 0.27830900000000003,
+      "gradedAt": "2026-12-03T02:50:48.542Z"
     },
     "copadelrey:espn:401936433": {
       "id": "copadelrey:espn:401936433",
@@ -108244,7 +108262,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-2",
+      "brier": 0.402488,
+      "gradedAt": "2026-12-03T02:50:48.542Z"
     },
     "copadelrey:espn:401936403": {
       "id": "copadelrey:espn:401936403",
@@ -108290,7 +108311,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "5-4",
+      "brier": 0.546272,
+      "gradedAt": "2026-12-03T02:50:48.542Z"
     },
     "copadelrey:espn:401936404": {
       "id": "copadelrey:espn:401936404",
@@ -108336,7 +108360,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "1-0",
+      "brier": 0.545905,
+      "gradedAt": "2026-12-03T02:50:48.542Z"
     },
     "copadelrey:espn:401936416": {
       "id": "copadelrey:espn:401936416",
@@ -108382,7 +108409,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "1-0",
+      "brier": 0.732066,
+      "gradedAt": "2026-12-03T02:50:48.542Z"
     },
     "copadelrey:espn:401936421": {
       "id": "copadelrey:espn:401936421",
@@ -108428,7 +108458,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "D",
+      "actual": "1-1",
+      "brier": 0.790958,
+      "gradedAt": "2026-12-03T02:50:48.542Z"
     },
     "copadelrey:espn:401936398": {
       "id": "copadelrey:espn:401936398",
@@ -108474,7 +108507,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-2",
+      "brier": 0.34833800000000004,
+      "gradedAt": "2026-12-03T02:50:48.542Z"
     },
     "premier:2026-12-01:Coventry:Ipswich": {
       "id": "premier:2026-12-01:Coventry:Ipswich",
@@ -108556,7 +108592,10 @@
           "over": 0.41925089449172015
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-0",
+      "brier": 0.4710979999999999,
+      "gradedAt": "2026-12-03T02:50:48.542Z"
     },
     "nba:espn:401910061": {
       "id": "nba:espn:401910061",
