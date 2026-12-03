@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-03T20:10:15.832Z",
+  "fetchedAt": "2026-12-03T20:19:13.127Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -106680,7 +106680,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-8",
+      "brier": 0.540745,
+      "gradedAt": "2026-12-03T20:19:13.127Z"
     },
     "copadelrey:espn:401936420": {
       "id": "copadelrey:espn:401936420",
@@ -106726,7 +106729,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "1-0",
+      "brier": 0.555422,
+      "gradedAt": "2026-12-03T20:19:13.127Z"
     },
     "copadelrey:espn:401936418": {
       "id": "copadelrey:espn:401936418",
