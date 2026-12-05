@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-05T19:02:52.676Z",
+  "fetchedAt": "2026-12-05T19:16:21.077Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -95308,105 +95308,15 @@
       "markets": [],
       "outcome": null
     },
-    "nba:espn:401910115": {
-      "id": "nba:espn:401910115",
-      "league": "nba",
-      "sport": "nba",
-      "date": "2026-12-16",
-      "home": "Cleveland Cavaliers",
-      "away": "San Antonio Spurs",
-      "isoTime": "2026-12-16T01:00Z",
-      "predictedAt": "2026-11-12T14:40:05.929Z",
-      "probabilities": {
-        "H": 0.462,
-        "A": 0.538
-      },
-      "expectedHome": 113,
-      "expectedAway": 114.8,
-      "over25": null,
-      "btts": null,
-      "confidence": "media",
-      "scorelines": [],
-      "markets": [],
-      "outcome": null
-    },
-    "nba:espn:401910116": {
-      "id": "nba:espn:401910116",
-      "league": "nba",
-      "sport": "nba",
-      "date": "2026-12-16",
-      "home": "Portland Trail Blazers",
-      "away": "Denver Nuggets",
-      "isoTime": "2026-12-16T04:00Z",
-      "predictedAt": "2026-11-12T14:40:05.929Z",
-      "probabilities": {
-        "H": 0.569,
-        "A": 0.431
-      },
-      "expectedHome": 116.2,
-      "expectedAway": 112.8,
-      "over25": null,
-      "btts": null,
-      "confidence": "media",
-      "scorelines": [],
-      "markets": [],
-      "outcome": null
-    },
-    "copadelrey:espn:401938087": {
-      "id": "copadelrey:espn:401938087",
-      "league": "copadelrey",
-      "sport": "soccer",
-      "date": "2026-12-16",
-      "home": "Antequera CF",
-      "away": "Villarreal",
-      "isoTime": "2026-12-16T20:00Z",
-      "predictedAt": "2026-12-05T07:37:30.800Z",
-      "probabilities": {
-        "H": 0.351,
-        "D": 0.25,
-        "A": 0.399
-      },
-      "expectedHome": 1.37,
-      "expectedAway": 1.48,
-      "over25": 0.5418822201879446,
-      "btts": 0.5757447759955201,
-      "confidence": "baja",
-      "headToHead": {
-        "count": 0,
-        "weight": 0,
-        "games": [],
-        "adjustmentHome": 0,
-        "adjustmentAway": 0
-      },
-      "scorelines": [
-        {
-          "home": 1,
-          "away": 1,
-          "p": 0.1173665713268986
-        },
-        {
-          "home": 1,
-          "away": 2,
-          "p": 0.0867170113429073
-        },
-        {
-          "home": 0,
-          "away": 1,
-          "p": 0.08565818914848537
-        }
-      ],
-      "markets": [],
-      "outcome": null
-    },
     "copadelrey:espn:401938068": {
       "id": "copadelrey:espn:401938068",
       "league": "copadelrey",
       "sport": "soccer",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "home": "Cádiz",
       "away": "Sporting Gijón",
-      "isoTime": "2026-12-16T20:00Z",
-      "predictedAt": "2026-12-05T07:37:30.800Z",
+      "isoTime": "2026-12-17T18:00Z",
+      "predictedAt": "2026-12-05T19:16:21.077Z",
       "probabilities": {
         "H": 0.365,
         "D": 0.256,
@@ -95449,6 +95359,142 @@
           "p": 0.08791054906627573
         }
       ],
+      "markets": [],
+      "outcome": null
+    },
+    "copadelrey:espn:401938070": {
+      "id": "copadelrey:espn:401938070",
+      "league": "copadelrey",
+      "sport": "soccer",
+      "date": "2026-12-17",
+      "home": "Granada",
+      "away": "Athletic Club",
+      "isoTime": "2026-12-17T20:00Z",
+      "predictedAt": "2026-12-05T19:16:21.077Z",
+      "probabilities": {
+        "H": 0.469,
+        "D": 0.259,
+        "A": 0.273
+      },
+      "expectedHome": 1.49,
+      "expectedAway": 1.07,
+      "over25": 0.47386313539189195,
+      "btts": 0.5108963853964575,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.1230249928117496
+        },
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.11444644041604558
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.0919273002081542
+        }
+      ],
+      "markets": [],
+      "outcome": null
+    },
+    "copadelrey:espn:401938083": {
+      "id": "copadelrey:espn:401938083",
+      "league": "copadelrey",
+      "sport": "soccer",
+      "date": "2026-12-17",
+      "home": "Real Ávila",
+      "away": "Real Madrid",
+      "isoTime": "2026-12-17T20:00Z",
+      "predictedAt": "2026-12-05T19:16:21.077Z",
+      "probabilities": {
+        "H": 0.229,
+        "D": 0.25,
+        "A": 0.52
+      },
+      "expectedHome": 0.97,
+      "expectedAway": 1.6,
+      "over25": 0.4733534528982629,
+      "btts": 0.4951572759959131,
+      "confidence": "baja",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 0,
+          "away": 1,
+          "p": 0.12260749637589928
+        },
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.1188799352112767
+        },
+        {
+          "home": 0,
+          "away": 2,
+          "p": 0.09795068991675168
+        }
+      ],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910115": {
+      "id": "nba:espn:401910115",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2026-12-16",
+      "home": "Cleveland Cavaliers",
+      "away": "San Antonio Spurs",
+      "isoTime": "2026-12-16T01:00Z",
+      "predictedAt": "2026-11-12T14:40:05.929Z",
+      "probabilities": {
+        "H": 0.462,
+        "A": 0.538
+      },
+      "expectedHome": 113,
+      "expectedAway": 114.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401910116": {
+      "id": "nba:espn:401910116",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2026-12-16",
+      "home": "Portland Trail Blazers",
+      "away": "Denver Nuggets",
+      "isoTime": "2026-12-16T04:00Z",
+      "predictedAt": "2026-11-12T14:40:05.929Z",
+      "probabilities": {
+        "H": 0.569,
+        "A": 0.431
+      },
+      "expectedHome": 116.2,
+      "expectedAway": 112.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "scorelines": [],
       "markets": [],
       "outcome": null
     },
@@ -95501,52 +95547,6 @@
           "home": 0,
           "away": 0,
           "p": 0.12545506947941495
-        }
-      ],
-      "markets": [],
-      "outcome": null
-    },
-    "copadelrey:espn:401938086": {
-      "id": "copadelrey:espn:401938086",
-      "league": "copadelrey",
-      "sport": "soccer",
-      "date": "2026-12-16",
-      "home": "CE Europa",
-      "away": "Málaga",
-      "isoTime": "2026-12-16T20:00Z",
-      "predictedAt": "2026-12-05T07:37:30.800Z",
-      "probabilities": {
-        "H": 0.303,
-        "D": 0.22,
-        "A": 0.477
-      },
-      "expectedHome": 1.51,
-      "expectedAway": 1.94,
-      "over25": 0.6694413988722807,
-      "btts": 0.6671201675657253,
-      "confidence": "baja",
-      "headToHead": {
-        "count": 0,
-        "weight": 0,
-        "games": [],
-        "adjustmentHome": 0,
-        "adjustmentAway": 0
-      },
-      "scorelines": [
-        {
-          "home": 1,
-          "away": 1,
-          "p": 0.09311870634805726
-        },
-        {
-          "home": 1,
-          "away": 2,
-          "p": 0.09011100094802967
-        },
-        {
-          "home": 2,
-          "away": 1,
-          "p": 0.07042911037584984
         }
       ],
       "markets": [],
@@ -95606,52 +95606,6 @@
       "markets": [],
       "outcome": null
     },
-    "copadelrey:espn:401938072": {
-      "id": "copadelrey:espn:401938072",
-      "league": "copadelrey",
-      "sport": "soccer",
-      "date": "2026-12-16",
-      "home": "FC Cartagena",
-      "away": "Sevilla",
-      "isoTime": "2026-12-16T20:00Z",
-      "predictedAt": "2026-12-05T07:37:30.800Z",
-      "probabilities": {
-        "H": 0.202,
-        "D": 0.17,
-        "A": 0.628
-      },
-      "expectedHome": 1.6,
-      "expectedAway": 2.8,
-      "over25": 0.8150969725879146,
-      "btts": 0.7494820359154537,
-      "confidence": "baja",
-      "headToHead": {
-        "count": 0,
-        "weight": 0,
-        "games": [],
-        "adjustmentHome": 0,
-        "adjustmentAway": 0
-      },
-      "scorelines": [
-        {
-          "home": 1,
-          "away": 2,
-          "p": 0.07696976116030602
-        },
-        {
-          "home": 1,
-          "away": 3,
-          "p": 0.07192564596226109
-        },
-        {
-          "home": 2,
-          "away": 2,
-          "p": 0.06152480100620163
-        }
-      ],
-      "markets": [],
-      "outcome": null
-    },
     "copadelrey:espn:401938085": {
       "id": "copadelrey:espn:401938085",
       "league": "copadelrey",
@@ -95693,52 +95647,6 @@
           "home": 2,
           "away": 1,
           "p": 0.06772456657199227
-        }
-      ],
-      "markets": [],
-      "outcome": null
-    },
-    "copadelrey:espn:401938070": {
-      "id": "copadelrey:espn:401938070",
-      "league": "copadelrey",
-      "sport": "soccer",
-      "date": "2026-12-16",
-      "home": "Granada",
-      "away": "Athletic Club",
-      "isoTime": "2026-12-16T20:00Z",
-      "predictedAt": "2026-12-05T07:37:30.800Z",
-      "probabilities": {
-        "H": 0.469,
-        "D": 0.259,
-        "A": 0.273
-      },
-      "expectedHome": 1.49,
-      "expectedAway": 1.07,
-      "over25": 0.47386313539189195,
-      "btts": 0.5108963853964575,
-      "confidence": "media",
-      "headToHead": {
-        "count": 0,
-        "weight": 0,
-        "games": [],
-        "adjustmentHome": 0,
-        "adjustmentAway": 0
-      },
-      "scorelines": [
-        {
-          "home": 1,
-          "away": 1,
-          "p": 0.1230249928117496
-        },
-        {
-          "home": 1,
-          "away": 0,
-          "p": 0.11444644041604558
-        },
-        {
-          "home": 2,
-          "away": 1,
-          "p": 0.0919273002081542
         }
       ],
       "markets": [],
@@ -95836,52 +95744,6 @@
       "markets": [],
       "outcome": null
     },
-    "copadelrey:espn:401938083": {
-      "id": "copadelrey:espn:401938083",
-      "league": "copadelrey",
-      "sport": "soccer",
-      "date": "2026-12-16",
-      "home": "Real Ávila",
-      "away": "Real Madrid",
-      "isoTime": "2026-12-16T20:00Z",
-      "predictedAt": "2026-12-05T07:37:30.800Z",
-      "probabilities": {
-        "H": 0.229,
-        "D": 0.25,
-        "A": 0.52
-      },
-      "expectedHome": 0.97,
-      "expectedAway": 1.6,
-      "over25": 0.4733534528982629,
-      "btts": 0.4951572759959131,
-      "confidence": "baja",
-      "headToHead": {
-        "count": 0,
-        "weight": 0,
-        "games": [],
-        "adjustmentHome": 0,
-        "adjustmentAway": 0
-      },
-      "scorelines": [
-        {
-          "home": 0,
-          "away": 1,
-          "p": 0.12260749637589928
-        },
-        {
-          "home": 1,
-          "away": 1,
-          "p": 0.1188799352112767
-        },
-        {
-          "home": 0,
-          "away": 2,
-          "p": 0.09795068991675168
-        }
-      ],
-      "markets": [],
-      "outcome": null
-    },
     "copadelrey:espn:401938082": {
       "id": "copadelrey:espn:401938082",
       "league": "copadelrey",
@@ -95974,15 +95836,153 @@
       "markets": [],
       "outcome": null
     },
+    "copadelrey:espn:401938087": {
+      "id": "copadelrey:espn:401938087",
+      "league": "copadelrey",
+      "sport": "soccer",
+      "date": "2026-12-15",
+      "home": "Antequera CF",
+      "away": "Villarreal",
+      "isoTime": "2026-12-15T20:00Z",
+      "predictedAt": "2026-12-05T19:16:21.077Z",
+      "probabilities": {
+        "H": 0.351,
+        "D": 0.25,
+        "A": 0.399
+      },
+      "expectedHome": 1.37,
+      "expectedAway": 1.48,
+      "over25": 0.5418822201879446,
+      "btts": 0.5757447759955201,
+      "confidence": "baja",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.1173665713268986
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.0867170113429073
+        },
+        {
+          "home": 0,
+          "away": 1,
+          "p": 0.08565818914848537
+        }
+      ],
+      "markets": [],
+      "outcome": null
+    },
+    "copadelrey:espn:401938086": {
+      "id": "copadelrey:espn:401938086",
+      "league": "copadelrey",
+      "sport": "soccer",
+      "date": "2026-12-15",
+      "home": "CE Europa",
+      "away": "Málaga",
+      "isoTime": "2026-12-15T18:00Z",
+      "predictedAt": "2026-12-05T19:16:21.077Z",
+      "probabilities": {
+        "H": 0.303,
+        "D": 0.22,
+        "A": 0.477
+      },
+      "expectedHome": 1.51,
+      "expectedAway": 1.94,
+      "over25": 0.6694413988722807,
+      "btts": 0.6671201675657253,
+      "confidence": "baja",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.09311870634805726
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.09011100094802967
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.07042911037584984
+        }
+      ],
+      "markets": [],
+      "outcome": null
+    },
+    "copadelrey:espn:401938072": {
+      "id": "copadelrey:espn:401938072",
+      "league": "copadelrey",
+      "sport": "soccer",
+      "date": "2026-12-15",
+      "home": "FC Cartagena",
+      "away": "Sevilla",
+      "isoTime": "2026-12-15T20:00Z",
+      "predictedAt": "2026-12-05T19:16:21.077Z",
+      "probabilities": {
+        "H": 0.202,
+        "D": 0.17,
+        "A": 0.628
+      },
+      "expectedHome": 1.6,
+      "expectedAway": 2.8,
+      "over25": 0.8150969725879146,
+      "btts": 0.7494820359154537,
+      "confidence": "baja",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.07696976116030602
+        },
+        {
+          "home": 1,
+          "away": 3,
+          "p": 0.07192564596226109
+        },
+        {
+          "home": 2,
+          "away": 2,
+          "p": 0.06152480100620163
+        }
+      ],
+      "markets": [],
+      "outcome": null
+    },
     "copadelrey:espn:401938071": {
       "id": "copadelrey:espn:401938071",
       "league": "copadelrey",
       "sport": "soccer",
-      "date": "2026-12-16",
+      "date": "2026-12-15",
       "home": "Zamora CF",
       "away": "Real Betis",
-      "isoTime": "2026-12-16T20:00Z",
-      "predictedAt": "2026-12-05T07:37:30.800Z",
+      "isoTime": "2026-12-15T18:00Z",
+      "predictedAt": "2026-12-05T19:16:21.077Z",
       "probabilities": {
         "H": 0.379,
         "D": 0.264,
