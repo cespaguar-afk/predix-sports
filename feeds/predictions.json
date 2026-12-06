@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-06T07:23:22.187Z",
+  "fetchedAt": "2026-12-06T07:36:07.537Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -101329,6 +101329,79 @@
       ],
       "outcome": null
     },
+    "nba:espn:401938680": {
+      "id": "nba:espn:401938680",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2026-12-11",
+      "home": "Philadelphia 76ers",
+      "away": "Detroit Pistons",
+      "isoTime": "2026-12-11T00:00Z",
+      "predictedAt": "2026-12-06T07:36:07.537Z",
+      "probabilities": {
+        "H": 0.535,
+        "A": 0.465
+      },
+      "expectedHome": 109.8,
+      "expectedAway": 108.1,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 2,
+        "weight": 4.3,
+        "games": [
+          {
+            "date": "2026-11-05",
+            "home": "Detroit Pistons",
+            "away": "Philadelphia 76ers",
+            "homeScore": 106,
+            "awayScore": 112
+          },
+          {
+            "date": "2026-10-25",
+            "home": "Philadelphia 76ers",
+            "away": "Detroit Pistons",
+            "homeScore": 93,
+            "awayScore": 106
+          }
+        ],
+        "adjustmentHome": -0.27,
+        "adjustmentAway": -0.1
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401938765": {
+      "id": "nba:espn:401938765",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2026-12-11",
+      "home": "Dallas Mavericks",
+      "away": "Portland Trail Blazers",
+      "isoTime": "2026-12-11T01:00Z",
+      "predictedAt": "2026-12-06T07:36:07.537Z",
+      "probabilities": {
+        "H": 0.503,
+        "A": 0.497
+      },
+      "expectedHome": 111,
+      "expectedAway": 110.9,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
     "laliga:2026-12-09:Rayo Vallecano:Athletic Club": {
       "id": "laliga:2026-12-09:Rayo Vallecano:Athletic Club",
       "league": "laliga",
@@ -101876,6 +101949,72 @@
           "p": 0.10647365805046419
         }
       ],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401937079": {
+      "id": "nba:espn:401937079",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2026-12-09",
+      "home": "Atlanta Hawks",
+      "away": "Boston Celtics",
+      "isoTime": "2026-12-09T00:00Z",
+      "predictedAt": "2026-12-06T07:36:07.537Z",
+      "probabilities": {
+        "H": 0.536,
+        "A": 0.464
+      },
+      "expectedHome": 109.3,
+      "expectedAway": 107.6,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-28",
+            "home": "Boston Celtics",
+            "away": "Atlanta Hawks",
+            "homeScore": 86,
+            "awayScore": 87
+          }
+        ],
+        "adjustmentHome": -0.57,
+        "adjustmentAway": -0.55
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
+    "nba:espn:401937080": {
+      "id": "nba:espn:401937080",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2026-12-09",
+      "home": "Memphis Grizzlies",
+      "away": "San Antonio Spurs",
+      "isoTime": "2026-12-09T02:30Z",
+      "predictedAt": "2026-12-06T07:36:07.537Z",
+      "probabilities": {
+        "H": 0.52,
+        "A": 0.48
+      },
+      "expectedHome": 110.8,
+      "expectedAway": 109.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [],
       "markets": [],
       "outcome": null
     },
@@ -104593,7 +104732,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "103-117",
+      "brier": 0.6006080000000001,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "nba:espn:401909453": {
       "id": "nba:espn:401909453",
@@ -104630,7 +104772,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "88-102",
+      "brier": 0.563922,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "nba:espn:401937096": {
       "id": "nba:espn:401937096",
@@ -104866,7 +105011,10 @@
           "over": 0.5216076996113098
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "3-0",
+      "brier": 0.547794,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "premier:2026-12-05:Aston Villa:Crystal Palace": {
       "id": "premier:2026-12-05:Aston Villa:Crystal Palace",
@@ -104948,7 +105096,10 @@
           "over": 0.5991045864249738
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "3-3",
+      "brier": 1.262517,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "premier:2026-12-05:Bournemouth:Hull": {
       "id": "premier:2026-12-05:Bournemouth:Hull",
@@ -105030,7 +105181,10 @@
           "over": 0.488280692293776
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-2",
+      "brier": 1.0391819999999998,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "premier:2026-12-05:Leeds:Ipswich": {
       "id": "premier:2026-12-05:Leeds:Ipswich",
@@ -105112,7 +105266,10 @@
           "over": 0.5027365898714435
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-1",
+      "brier": 0.395018,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "premier:2026-12-05:Man Utd:Coventry": {
       "id": "premier:2026-12-05:Man Utd:Coventry",
@@ -105194,7 +105351,10 @@
           "over": 0.5315476472171801
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "3-1",
+      "brier": 0.426829,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "premier:2026-12-05:Nott'm Forest:Brighton": {
       "id": "premier:2026-12-05:Nott'm Forest:Brighton",
@@ -105276,7 +105436,10 @@
           "over": 0.5886358856434485
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "0-0",
+      "brier": 0.9488179999999999,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "premier:2026-12-05:Brentford:Man City": {
       "id": "premier:2026-12-05:Brentford:Man City",
@@ -105358,7 +105521,10 @@
           "over": 0.531447354804238
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "1-1",
+      "brier": 0.8841490000000001,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "bundesliga:2026-12-05:1. FC Union Berlin:Hamburger SV": {
       "id": "bundesliga:2026-12-05:1. FC Union Berlin:Hamburger SV",
@@ -105440,7 +105606,10 @@
           "over": 0.5532933177146593
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-2",
+      "brier": 0.6650420000000001,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "bundesliga:2026-12-05:Bayer 04 Leverkusen:Borussia Mönchengladbach": {
       "id": "bundesliga:2026-12-05:Bayer 04 Leverkusen:Borussia Mönchengladbach",
@@ -105522,7 +105691,10 @@
           "over": 0.659088917006394
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "3-1",
+      "brier": 0.12710600000000002,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "bundesliga:2026-12-05:FC Augsburg:1. FC Köln": {
       "id": "bundesliga:2026-12-05:FC Augsburg:1. FC Köln",
@@ -105604,7 +105776,10 @@
           "over": 0.5519900620986596
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-0",
+      "brier": 0.315469,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "bundesliga:2026-12-05:RB Leipzig:1. FSV Mainz 05": {
       "id": "bundesliga:2026-12-05:RB Leipzig:1. FSV Mainz 05",
@@ -105686,7 +105861,10 @@
           "over": 0.6449481877992597
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-3",
+      "brier": 1.562054,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "bundesliga:2026-12-05:SC Freiburg:TSG Hoffenheim": {
       "id": "bundesliga:2026-12-05:SC Freiburg:TSG Hoffenheim",
@@ -105768,7 +105946,10 @@
           "over": 0.6327856465442423
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "1-1",
+      "brier": 1.073592,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "bundesliga:2026-12-05:Eintracht Frankfurt:SV Werder Bremen": {
       "id": "bundesliga:2026-12-05:Eintracht Frankfurt:SV Werder Bremen",
@@ -105850,7 +106031,10 @@
           "over": 0.6598989621106084
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-1",
+      "brier": 0.4393939999999999,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "ligue1:2026-12-05:LOSC Lille:AJ Auxerre": {
       "id": "ligue1:2026-12-05:LOSC Lille:AJ Auxerre",
@@ -105932,7 +106116,10 @@
           "over": 0.6082689008490276
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "1-1",
+      "brier": 1.111688,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "ligue1:2026-12-05:AS Monaco:Angers SCO": {
       "id": "ligue1:2026-12-05:AS Monaco:Angers SCO",
@@ -106014,7 +106201,10 @@
           "over": 0.5815332239433209
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-1",
+      "brier": 0.253013,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "ligue1:2026-12-05:Paris FC:Le Mans FC": {
       "id": "ligue1:2026-12-05:Paris FC:Le Mans FC",
@@ -106096,7 +106286,10 @@
           "over": 0.49841154897720896
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "0-0",
+      "brier": 1.0887410000000002,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "ligue1:2026-12-05:RC Lens:Havre Athletic Club": {
       "id": "ligue1:2026-12-05:RC Lens:Havre Athletic Club",
@@ -106178,7 +106371,10 @@
           "over": 0.4924258575978411
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-1",
+      "brier": 1.242542,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "ligue1:2026-12-05:RC Strasbourg Alsace:FC Lorient": {
       "id": "ligue1:2026-12-05:RC Strasbourg Alsace:FC Lorient",
@@ -106260,7 +106456,10 @@
           "over": 0.41944977145316387
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-2",
+      "brier": 0.569366,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "laliga:2026-12-05:R. Racing Club:RC Deportivo": {
       "id": "laliga:2026-12-05:R. Racing Club:RC Deportivo",
@@ -106349,7 +106548,10 @@
           "over": 0.7250949173940187
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-2",
+      "brier": 0.7116289999999998,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "laliga:2026-12-05:Rayo Vallecano:Levante UD": {
       "id": "laliga:2026-12-05:Rayo Vallecano:Levante UD",
@@ -106438,7 +106640,10 @@
           "over": 0.5300835854563968
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-1",
+      "brier": 0.5103139999999999,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "laliga:2026-12-05:Villarreal CF:Real Sociedad": {
       "id": "laliga:2026-12-05:Villarreal CF:Real Sociedad",
@@ -106527,7 +106732,10 @@
           "over": 0.695072674208538
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "3-1",
+      "brier": 0.44263399999999986,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "laliga:2026-12-05:FC Barcelona:Celta": {
       "id": "laliga:2026-12-05:FC Barcelona:Celta",
@@ -106616,7 +106824,10 @@
           "over": 0.4667496249657692
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "4-1",
+      "brier": 0.12204200000000001,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "hypermotion:2026-12-05:Real Sociedad II:Leganés": {
       "id": "hypermotion:2026-12-05:Real Sociedad II:Leganés",
@@ -106662,7 +106873,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-0",
+      "brier": 0.694026,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "hypermotion:2026-12-05:CD Sabadell:Eibar": {
       "id": "hypermotion:2026-12-05:CD Sabadell:Eibar",
@@ -106708,7 +106922,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "D",
+      "actual": "0-0",
+      "brier": 0.750392,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "hypermotion:2026-12-05:FC Andorra:Real Oviedo": {
       "id": "hypermotion:2026-12-05:FC Andorra:Real Oviedo",
@@ -106754,7 +106971,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "1-0",
+      "brier": 0.4617859999999999,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "hypermotion:2026-12-05:Tenerife:Eldense": {
       "id": "hypermotion:2026-12-05:Tenerife:Eldense",
@@ -106800,7 +107020,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "D",
+      "actual": "1-1",
+      "brier": 0.8675280000000001,
+      "gradedAt": "2026-12-06T07:36:07.537Z"
     },
     "nba:espn:401909450": {
       "id": "nba:espn:401909450",
