@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-07T01:26:30.062Z",
+  "fetchedAt": "2026-12-07T01:42:20.702Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -104819,7 +104819,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "121-110",
+      "brier": 0.35112200000000005,
+      "gradedAt": "2026-12-07T01:42:20.702Z"
     },
     "nba:espn:401937097": {
       "id": "nba:espn:401937097",
@@ -104848,7 +104851,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "136-109",
+      "brier": 0.368082,
+      "gradedAt": "2026-12-07T01:42:20.702Z"
     },
     "nba:espn:401937098": {
       "id": "nba:espn:401937098",
@@ -104892,7 +104898,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "105-118",
+      "brier": 0.61605,
+      "gradedAt": "2026-12-07T01:42:20.702Z"
     },
     "nba:espn:401937099": {
       "id": "nba:espn:401937099",
@@ -104929,7 +104938,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "112-115",
+      "brier": 0.801378,
+      "gradedAt": "2026-12-07T01:42:20.702Z"
     },
     "premier:2026-12-05:Chelsea:Liverpool": {
       "id": "premier:2026-12-05:Chelsea:Liverpool",
