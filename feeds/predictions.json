@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-07T07:46:27.304Z",
+  "fetchedAt": "2026-12-07T07:59:21.191Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -102732,7 +102732,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "105-104",
+      "brier": 0.22044799999999998,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "nba:espn:401937101": {
       "id": "nba:espn:401937101",
@@ -102761,7 +102764,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "113-117",
+      "brier": 0.532512,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "nba:espn:401937102": {
       "id": "nba:espn:401937102",
@@ -102790,7 +102796,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "115-102",
+      "brier": 0.25205,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "laliga:2026-12-06:Athletic Club:Real Madrid": {
       "id": "laliga:2026-12-06:Athletic Club:Real Madrid",
@@ -102872,7 +102881,10 @@
           "over": 0.5415930433585356
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "1-1",
+      "brier": 0.8208529999999999,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "laliga:2026-12-06:Atlético de Madrid:Real Betis": {
       "id": "laliga:2026-12-06:Atlético de Madrid:Real Betis",
@@ -102954,7 +102966,10 @@
           "over": 0.6161092032480746
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "5-6",
+      "brier": 0.907958,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "laliga:2026-12-06:CA Osasuna:Elche CF": {
       "id": "laliga:2026-12-06:CA Osasuna:Elche CF",
@@ -103036,7 +103051,10 @@
           "over": 0.6609763172097903
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-0",
+      "brier": 0.6872060000000001,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "laliga:2026-12-06:Deportivo Alavés:RCD Espanyol de Barcelona": {
       "id": "laliga:2026-12-06:Deportivo Alavés:RCD Espanyol de Barcelona",
@@ -103282,7 +103300,10 @@
           "over": 0.5884763434084841
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-3",
+      "brier": 0.7665409999999999,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "laliga:2026-12-06:R. Racing Club:RC Deportivo": {
       "id": "laliga:2026-12-06:R. Racing Club:RC Deportivo",
@@ -103727,7 +103748,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-0",
+      "brier": 0.322314,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "hypermotion:2026-12-06:Ceuta:Albacete": {
       "id": "hypermotion:2026-12-06:Ceuta:Albacete",
@@ -103766,7 +103790,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "D",
+      "actual": "0-0",
+      "brier": 0.887317,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "hypermotion:2026-12-06:Córdoba:Las Palmas": {
       "id": "hypermotion:2026-12-06:Córdoba:Las Palmas",
@@ -103883,7 +103910,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-0",
+      "brier": 0.348317,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "hypermotion:2026-12-06:RC Celta Fortuna:Mallorca": {
       "id": "hypermotion:2026-12-06:RC Celta Fortuna:Mallorca",
@@ -103922,7 +103952,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-1",
+      "brier": 0.393378,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "hypermotion:2026-12-06:Real Sociedad II:Leganés": {
       "id": "hypermotion:2026-12-06:Real Sociedad II:Leganés",
@@ -104000,7 +104033,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "D",
+      "actual": "0-0",
+      "brier": 0.856349,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "hypermotion:2026-12-06:Tenerife:Eldense": {
       "id": "hypermotion:2026-12-06:Tenerife:Eldense",
@@ -104121,7 +104157,10 @@
           "over": 0.5084372716859928
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "2-2",
+      "brier": 0.7554059999999999,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "premier:2026-12-06:Newcastle:Sunderland": {
       "id": "premier:2026-12-06:Newcastle:Sunderland",
@@ -104203,7 +104242,10 @@
           "over": 0.4953764054281329
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-1",
+      "brier": 0.9335220000000001,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "premier:2026-12-06:Spurs:Arsenal": {
       "id": "premier:2026-12-06:Spurs:Arsenal",
@@ -104285,7 +104327,10 @@
           "over": 0.6666502764108172
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "1-1",
+      "brier": 0.6601039999999999,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "bundesliga:2026-12-06:FC Schalke 04:Borussia Dortmund": {
       "id": "bundesliga:2026-12-06:FC Schalke 04:Borussia Dortmund",
@@ -104367,7 +104412,10 @@
           "over": 0.6752932549507651
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-1",
+      "brier": 0.5155440000000001,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "bundesliga:2026-12-06:SV 07 Elversberg:VfB Stuttgart": {
       "id": "bundesliga:2026-12-06:SV 07 Elversberg:VfB Stuttgart",
@@ -104449,7 +104497,10 @@
           "over": 0.7481628092782124
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "5-2",
+      "brier": 0.40227199999999996,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "ligue1:2026-12-06:Estac Troyes:Olympique Lyonnais": {
       "id": "ligue1:2026-12-06:Estac Troyes:Olympique Lyonnais",
@@ -104531,7 +104582,10 @@
           "over": 0.43579269061236525
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-2",
+      "brier": 0.4910640000000001,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "ligue1:2026-12-06:Stade Rennais FC:Stade Brestois 29": {
       "id": "ligue1:2026-12-06:Stade Rennais FC:Stade Brestois 29",
@@ -104613,7 +104667,10 @@
           "over": 0.5572562078039289
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "4-3",
+      "brier": 0.772538,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "ligue1:2026-12-06:Olympique de Marseille:OGC Nice": {
       "id": "ligue1:2026-12-06:Olympique de Marseille:OGC Nice",
@@ -104695,7 +104752,10 @@
           "over": 0.5116268250886672
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "1-0",
+      "brier": 0.41539200000000004,
+      "gradedAt": "2026-12-07T07:59:21.191Z"
     },
     "nba:espn:401909452": {
       "id": "nba:espn:401909452",
