@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-08T13:29:47.580Z",
+  "fetchedAt": "2026-12-08T13:40:29.610Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -102615,7 +102615,10 @@
           "over": 0.5094746713308203
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "6-1",
+      "brier": 0.345992,
+      "gradedAt": "2026-12-08T13:40:29.610Z"
     },
     "hypermotion:2026-12-07:Burgos:Cádiz": {
       "id": "hypermotion:2026-12-07:Burgos:Cádiz",
@@ -102661,7 +102664,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "4-3",
+      "brier": 0.537793,
+      "gradedAt": "2026-12-08T13:40:29.610Z"
     },
     "hypermotion:2026-12-07:Córdoba:Las Palmas": {
       "id": "hypermotion:2026-12-07:Córdoba:Las Palmas",
@@ -102707,7 +102713,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "4-1",
+      "brier": 0.24369800000000003,
+      "gradedAt": "2026-12-08T13:40:29.610Z"
     },
     "nba:espn:401937100": {
       "id": "nba:espn:401937100",
