@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-08T07:31:34.839Z",
+  "fetchedAt": "2026-12-08T07:43:42.471Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -102404,7 +102404,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "138-110",
+      "brier": 0.598418,
+      "gradedAt": "2026-12-08T07:43:42.471Z"
     },
     "nba:espn:401937104": {
       "id": "nba:espn:401937104",
@@ -102433,7 +102436,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "117-111",
+      "brier": 0.29645,
+      "gradedAt": "2026-12-08T07:43:42.471Z"
     },
     "nba:espn:401937105": {
       "id": "nba:espn:401937105",
@@ -102470,7 +102476,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "91-118",
+      "brier": 0.8712,
+      "gradedAt": "2026-12-08T07:43:42.471Z"
     },
     "nba:espn:401937106": {
       "id": "nba:espn:401937106",
@@ -102514,7 +102523,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "119-120",
+      "brier": 0.538722,
+      "gradedAt": "2026-12-08T07:43:42.471Z"
     },
     "laliga:2026-12-07:Sevilla FC:Málaga CF": {
       "id": "laliga:2026-12-07:Sevilla FC:Málaga CF",
