@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-08T01:28:25.098Z",
+  "fetchedAt": "2026-12-08T01:41:55.340Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -95454,6 +95454,60 @@
       "markets": [],
       "outcome": null
     },
+    "copadelrey:espn:401938073": {
+      "id": "copadelrey:espn:401938073",
+      "league": "copadelrey",
+      "sport": "soccer",
+      "date": "2026-12-17",
+      "home": "FC Andorra",
+      "away": "Tenerife",
+      "isoTime": "2026-12-17T18:00Z",
+      "predictedAt": "2026-12-08T01:41:55.340Z",
+      "probabilities": {
+        "H": 0.336,
+        "D": 0.244,
+        "A": 0.42
+      },
+      "expectedHome": 1.39,
+      "expectedAway": 1.58,
+      "over25": 0.5679753870167663,
+      "btts": 0.5946392734332556,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-02",
+            "home": "Tenerife",
+            "away": "FC Andorra",
+            "homeScore": 2,
+            "awayScore": 2
+          }
+        ],
+        "adjustmentHome": 0.02,
+        "adjustmentAway": 0.01
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.1130080445407035
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.08900883033139448
+        },
+        {
+          "home": 0,
+          "away": 1,
+          "p": 0.0815614520254401
+        }
+      ],
+      "markets": [],
+      "outcome": null
+    },
     "nba:espn:401910115": {
       "id": "nba:espn:401910115",
       "league": "nba",
@@ -95547,60 +95601,6 @@
           "home": 0,
           "away": 0,
           "p": 0.12545506947941495
-        }
-      ],
-      "markets": [],
-      "outcome": null
-    },
-    "copadelrey:espn:401938073": {
-      "id": "copadelrey:espn:401938073",
-      "league": "copadelrey",
-      "sport": "soccer",
-      "date": "2026-12-16",
-      "home": "FC Andorra",
-      "away": "Tenerife",
-      "isoTime": "2026-12-16T20:00Z",
-      "predictedAt": "2026-12-05T07:37:30.800Z",
-      "probabilities": {
-        "H": 0.309,
-        "D": 0.224,
-        "A": 0.467
-      },
-      "expectedHome": 1.48,
-      "expectedAway": 1.86,
-      "over25": 0.6503913807058505,
-      "btts": 0.6535652197294477,
-      "confidence": "media",
-      "headToHead": {
-        "count": 1,
-        "weight": 2.5,
-        "games": [
-          {
-            "date": "2026-11-02",
-            "home": "Tenerife",
-            "away": "FC Andorra",
-            "homeScore": 2,
-            "awayScore": 2
-          }
-        ],
-        "adjustmentHome": 0.01,
-        "adjustmentAway": 0
-      },
-      "scorelines": [
-        {
-          "home": 1,
-          "away": 1,
-          "p": 0.09718718143200443
-        },
-        {
-          "home": 1,
-          "away": 2,
-          "p": 0.09062675455528342
-        },
-        {
-          "home": 2,
-          "away": 1,
-          "p": 0.07213108625142525
         }
       ],
       "markets": [],
