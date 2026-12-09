@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-09T13:50:53.398Z",
+  "fetchedAt": "2026-12-09T14:05:42.648Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -84180,6 +84180,83 @@
       "markets": [],
       "outcome": null
     },
+    "laliga:2027-01-04:Real Betis:Deportivo Alavés": {
+      "id": "laliga:2027-01-04:Real Betis:Deportivo Alavés",
+      "league": "laliga",
+      "sport": "soccer",
+      "date": "2027-01-04",
+      "home": "Real Betis",
+      "away": "Deportivo Alavés",
+      "isoTime": null,
+      "predictedAt": "2026-12-09T14:05:42.648Z",
+      "probabilities": {
+        "H": 0.527,
+        "D": 0.204,
+        "A": 0.269
+      },
+      "expectedHome": 2.21,
+      "expectedAway": 1.55,
+      "over25": 0.7249762264702451,
+      "btts": 0.7017013883255584,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.08807776797380794
+        },
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.07967742863561202
+        },
+        {
+          "home": 2,
+          "away": 2,
+          "p": 0.06832846976196962
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.6,
+          "threshold": 8.5,
+          "over": 0.7256785535608499
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.8,
+          "threshold": 3.5,
+          "over": 0.712387084254428
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 25.2,
+          "threshold": 23.5,
+          "over": 0.6178217252610533
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9.8,
+          "threshold": 7.5,
+          "over": 0.7598775150442748
+        },
+        {
+          "label": "Remates totales",
+          "expected": 28.2,
+          "threshold": 22.5,
+          "over": 0.8604600714799115
+        }
+      ],
+      "outcome": null
+    },
     "laliga:2027-01-03:Celta:RC Deportivo": {
       "id": "laliga:2027-01-03:Celta:RC Deportivo",
       "league": "laliga",
@@ -87388,6 +87465,314 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
+      "outcome": null
+    },
+    "laliga:2027-01-02:Rayo Vallecano:Atlético de Madrid": {
+      "id": "laliga:2027-01-02:Rayo Vallecano:Atlético de Madrid",
+      "league": "laliga",
+      "sport": "soccer",
+      "date": "2027-01-02",
+      "home": "Rayo Vallecano",
+      "away": "Atlético de Madrid",
+      "isoTime": null,
+      "predictedAt": "2026-12-09T14:05:42.648Z",
+      "probabilities": {
+        "H": 0.402,
+        "D": 0.234,
+        "A": 0.364
+      },
+      "expectedHome": 1.64,
+      "expectedAway": 1.55,
+      "over25": 0.6184723462429307,
+      "btts": 0.6353174395752528,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.10457446598861467
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.08577324562290473
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.08113967101507846
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.4,
+          "threshold": 8.5,
+          "over": 0.7071708978465824
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.2,
+          "threshold": 3.5,
+          "over": 0.6087411557372581
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 23.9,
+          "threshold": 23.5,
+          "over": 0.5178220973384822
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9.9,
+          "threshold": 7.5,
+          "over": 0.7683164769742631
+        },
+        {
+          "label": "Remates totales",
+          "expected": 29,
+          "threshold": 22.5,
+          "over": 0.8890996172479819
+        }
+      ],
+      "outcome": null
+    },
+    "laliga:2027-01-02:Levante UD:Valencia CF": {
+      "id": "laliga:2027-01-02:Levante UD:Valencia CF",
+      "league": "laliga",
+      "sport": "soccer",
+      "date": "2027-01-02",
+      "home": "Levante UD",
+      "away": "Valencia CF",
+      "isoTime": null,
+      "predictedAt": "2026-12-09T14:05:42.648Z",
+      "probabilities": {
+        "H": 0.261,
+        "D": 0.269,
+        "A": 0.471
+      },
+      "expectedHome": 0.98,
+      "expectedAway": 1.42,
+      "over25": 0.4291912016250971,
+      "btts": 0.4730553087898891,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 0,
+          "away": 1,
+          "p": 0.12897984825688627
+        },
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.12639961052670284
+        },
+        {
+          "home": 0,
+          "away": 2,
+          "p": 0.09130458198882586
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10,
+          "threshold": 8.5,
+          "over": 0.6622717768236293
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.3,
+          "threshold": 3.5,
+          "over": 0.6248678786171065
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 25.2,
+          "threshold": 23.5,
+          "over": 0.6249160460875725
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 8.8,
+          "threshold": 7.5,
+          "over": 0.6558833760066394
+        },
+        {
+          "label": "Remates totales",
+          "expected": 28.5,
+          "threshold": 22.5,
+          "over": 0.8699784189607718
+        }
+      ],
+      "outcome": null
+    },
+    "laliga:2027-01-02:Real Sociedad:CA Osasuna": {
+      "id": "laliga:2027-01-02:Real Sociedad:CA Osasuna",
+      "league": "laliga",
+      "sport": "soccer",
+      "date": "2027-01-02",
+      "home": "Real Sociedad",
+      "away": "CA Osasuna",
+      "isoTime": null,
+      "predictedAt": "2026-12-09T14:05:42.648Z",
+      "probabilities": {
+        "H": 0.3,
+        "D": 0.23,
+        "A": 0.47
+      },
+      "expectedHome": 1.39,
+      "expectedAway": 1.79,
+      "over25": 0.6163876282663986,
+      "btts": 0.6259412532130589,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.10338584910593793
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.09258307151777025
+        },
+        {
+          "home": 0,
+          "away": 1,
+          "p": 0.07431044068597259
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.9,
+          "threshold": 8.5,
+          "over": 0.7630107498408583
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.1,
+          "threshold": 3.5,
+          "over": 0.5805256992920536
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 23.3,
+          "threshold": 23.5,
+          "over": 0.4717871288407829
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9.4,
+          "threshold": 7.5,
+          "over": 0.7189836125803293
+        },
+        {
+          "label": "Remates totales",
+          "expected": 28.2,
+          "threshold": 22.5,
+          "over": 0.861976334068697
+        }
+      ],
+      "outcome": null
+    },
+    "laliga:2027-01-02:RCD Espanyol de Barcelona:FC Barcelona": {
+      "id": "laliga:2027-01-02:RCD Espanyol de Barcelona:FC Barcelona",
+      "league": "laliga",
+      "sport": "soccer",
+      "date": "2027-01-02",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "FC Barcelona",
+      "isoTime": null,
+      "predictedAt": "2026-12-09T14:05:42.648Z",
+      "probabilities": {
+        "H": 0.202,
+        "D": 0.224,
+        "A": 0.574
+      },
+      "expectedHome": 1.02,
+      "expectedAway": 1.88,
+      "over25": 0.553327123487971,
+      "btts": 0.5415704869912755,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.10567117151839928
+        },
+        {
+          "home": 0,
+          "away": 1,
+          "p": 0.10358361101011887
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.09916088665596899
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.1,
+          "threshold": 8.5,
+          "over": 0.6795553859798061
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 5.3,
+          "threshold": 3.5,
+          "over": 0.7695423104739234
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 25.6,
+          "threshold": 23.5,
+          "over": 0.6526601474630565
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9.8,
+          "threshold": 7.5,
+          "over": 0.7570522173936869
+        },
+        {
+          "label": "Remates totales",
+          "expected": 27,
+          "threshold": 22.5,
+          "over": 0.8066938423779191
+        }
+      ],
       "outcome": null
     },
     "premier:2027-01-01:Leeds:Everton": {
@@ -102098,7 +102483,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "3-2",
+      "brier": 0.171398,
+      "gradedAt": "2026-12-09T14:05:42.648Z"
     },
     "champions:2026-12-08:Villarreal:Sabah": {
       "id": "champions:2026-12-08:Villarreal:Sabah",
@@ -102137,7 +102525,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "4-2",
+      "brier": 0.353688,
+      "gradedAt": "2026-12-09T14:05:42.648Z"
     },
     "champions:2026-12-08:AEK Athens:Galatasaray": {
       "id": "champions:2026-12-08:AEK Athens:Galatasaray",
@@ -102176,7 +102567,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "D",
+      "actual": "3-3",
+      "brier": 0.9487220000000001,
+      "gradedAt": "2026-12-09T14:05:42.648Z"
     },
     "champions:2026-12-08:Aston Villa:Paris": {
       "id": "champions:2026-12-08:Aston Villa:Paris",
@@ -102215,7 +102609,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "D",
+      "actual": "1-1",
+      "brier": 0.996213,
+      "gradedAt": "2026-12-09T14:05:42.648Z"
     },
     "champions:2026-12-08:Barcelona:Man City": {
       "id": "champions:2026-12-08:Barcelona:Man City",
@@ -102254,7 +102651,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-1",
+      "brier": 0.275102,
+      "gradedAt": "2026-12-09T14:05:42.648Z"
     },
     "champions:2026-12-08:Bayern München:Slavia Praha": {
       "id": "champions:2026-12-08:Bayern München:Slavia Praha",
@@ -102293,7 +102693,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "3-5",
+      "brier": 1.2438259999999999,
+      "gradedAt": "2026-12-09T14:05:42.648Z"
     },
     "champions:2026-12-08:Man Utd:Leipzig": {
       "id": "champions:2026-12-08:Man Utd:Leipzig",
@@ -102332,7 +102735,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "D",
+      "actual": "1-1",
+      "brier": 1.099634,
+      "gradedAt": "2026-12-09T14:05:42.648Z"
     },
     "champions:2026-12-08:Napoli:Club Brugge": {
       "id": "champions:2026-12-08:Napoli:Club Brugge",
@@ -102371,7 +102777,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-1",
+      "brier": 0.7091540000000001,
+      "gradedAt": "2026-12-09T14:05:42.648Z"
     },
     "champions:2026-12-08:Roma:Sporting CP": {
       "id": "champions:2026-12-08:Roma:Sporting CP",
@@ -102410,7 +102819,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "D",
+      "actual": "0-0",
+      "brier": 0.9420740000000002,
+      "gradedAt": "2026-12-09T14:05:42.648Z"
     },
     "nba:espn:401937103": {
       "id": "nba:espn:401937103",
