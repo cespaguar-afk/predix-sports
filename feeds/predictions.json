@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-09T07:58:43.440Z",
+  "fetchedAt": "2026-12-09T08:15:08.543Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -100626,6 +100626,43 @@
       ],
       "outcome": null
     },
+    "nba:espn:401909456": {
+      "id": "nba:espn:401909456",
+      "league": "nba",
+      "sport": "nba",
+      "date": "2026-12-12",
+      "home": "Boston Celtics",
+      "away": "San Antonio Spurs",
+      "isoTime": "2026-12-12T01:00Z",
+      "predictedAt": "2026-12-09T08:15:08.543Z",
+      "probabilities": {
+        "H": 0.527,
+        "A": 0.473
+      },
+      "expectedHome": 111.1,
+      "expectedAway": 109.8,
+      "over25": null,
+      "btts": null,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-29",
+            "home": "San Antonio Spurs",
+            "away": "Boston Celtics",
+            "homeScore": 126,
+            "awayScore": 105
+          }
+        ],
+        "adjustmentHome": -0.16,
+        "adjustmentAway": 0.42
+      },
+      "scorelines": [],
+      "markets": [],
+      "outcome": null
+    },
     "bundesliga:2026-12-11:Hamburger SV:FC Schalke 04": {
       "id": "bundesliga:2026-12-11:Hamburger SV:FC Schalke 04",
       "league": "bundesliga",
@@ -101987,7 +102024,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "97-111",
+      "brier": 0.5745920000000001,
+      "gradedAt": "2026-12-09T08:15:08.543Z"
     },
     "nba:espn:401937080": {
       "id": "nba:espn:401937080",
@@ -102016,7 +102056,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "91-109",
+      "brier": 0.5408000000000001,
+      "gradedAt": "2026-12-09T08:15:08.543Z"
     },
     "champions:2026-12-08:Viking:Feyenoord": {
       "id": "champions:2026-12-08:Viking:Feyenoord",
