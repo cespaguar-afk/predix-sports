@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-11T09:13:54.518Z",
+  "fetchedAt": "2026-12-11T15:20:12.249Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -101561,7 +101561,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "103-114",
+      "brier": 0.39072799999999996,
+      "gradedAt": "2026-12-11T15:20:12.249Z"
     },
     "nba:espn:401937108": {
       "id": "nba:espn:401937108",
@@ -101590,7 +101593,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "101-106",
+      "brier": 0.488072,
+      "gradedAt": "2026-12-11T15:20:12.249Z"
     },
     "nba:espn:401937109": {
       "id": "nba:espn:401937109",
@@ -101627,7 +101633,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "106-105",
+      "brier": 0.40320199999999995,
+      "gradedAt": "2026-12-11T15:20:12.249Z"
     },
     "nba:espn:401937110": {
       "id": "nba:espn:401937110",
@@ -101664,7 +101673,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "121-116",
+      "brier": 0.39783199999999996,
+      "gradedAt": "2026-12-11T15:20:12.249Z"
     },
     "nba:espn:401937111": {
       "id": "nba:espn:401937111",
@@ -101701,7 +101713,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "139-89",
+      "brier": 0.29799200000000003,
+      "gradedAt": "2026-12-11T15:20:12.249Z"
     },
     "nba:espn:401937112": {
       "id": "nba:espn:401937112",
@@ -101745,7 +101760,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "119-130",
+      "brier": 0.45888199999999996,
+      "gradedAt": "2026-12-11T15:20:12.249Z"
     },
     "nba:espn:401937113": {
       "id": "nba:espn:401937113",
@@ -101782,7 +101800,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "104-123",
+      "brier": 0.6272000000000001,
+      "gradedAt": "2026-12-11T15:20:12.249Z"
     },
     "nba:espn:401937114": {
       "id": "nba:espn:401937114",
@@ -101819,7 +101840,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "142-117",
+      "brier": 0.51005,
+      "gradedAt": "2026-12-11T15:20:12.249Z"
     },
     "nba:espn:401937115": {
       "id": "nba:espn:401937115",
@@ -101870,7 +101894,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "119-120",
+      "brier": 0.766322,
+      "gradedAt": "2026-12-11T15:20:12.249Z"
     },
     "nba:espn:401937116": {
       "id": "nba:espn:401937116",
@@ -101899,7 +101926,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "109-106",
+      "brier": 0.6867920000000001,
+      "gradedAt": "2026-12-11T15:20:12.249Z"
     },
     "nba:espn:401937117": {
       "id": "nba:espn:401937117",
@@ -101936,7 +101966,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "113-127",
+      "brier": 0.38019200000000003,
+      "gradedAt": "2026-12-11T15:20:12.249Z"
     },
     "laliga:2026-12-11:Elche CF:Sevilla FC": {
       "id": "laliga:2026-12-11:Elche CF:Sevilla FC",
@@ -102069,7 +102102,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "93-110",
+      "brier": 0.5724499999999999,
+      "gradedAt": "2026-12-11T15:20:12.249Z"
     },
     "nba:espn:401938765": {
       "id": "nba:espn:401938765",
@@ -102098,7 +102134,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "129-95",
+      "brier": 0.494018,
+      "gradedAt": "2026-12-11T15:20:12.249Z"
     },
     "laliga:2026-12-09:Rayo Vallecano:Athletic Club": {
       "id": "laliga:2026-12-09:Rayo Vallecano:Athletic Club",
