@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-12T03:21:33.618Z",
+  "fetchedAt": "2026-12-12T09:44:22.425Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -101322,7 +101322,10 @@
       },
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "94-84",
+      "brier": 0.44745799999999997,
+      "gradedAt": "2026-12-12T09:44:22.425Z"
     },
     "bundesliga:2026-12-11:Hamburger SV:FC Schalke 04": {
       "id": "bundesliga:2026-12-11:Hamburger SV:FC Schalke 04",
