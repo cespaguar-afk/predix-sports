@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-12T19:37:54.923Z",
+  "fetchedAt": "2026-12-13T04:37:39.444Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -79029,6 +79029,83 @@
       "markets": [],
       "outcome": null
     },
+    "bundesliga:2027-01-14:FC Schalke 04:SV Werder Bremen": {
+      "id": "bundesliga:2027-01-14:FC Schalke 04:SV Werder Bremen",
+      "league": "bundesliga",
+      "sport": "soccer",
+      "date": "2027-01-14",
+      "home": "FC Schalke 04",
+      "away": "SV Werder Bremen",
+      "isoTime": null,
+      "predictedAt": "2026-12-13T04:37:39.444Z",
+      "probabilities": {
+        "H": 0.305,
+        "D": 0.238,
+        "A": 0.457
+      },
+      "expectedHome": 1.34,
+      "expectedAway": 1.69,
+      "over25": 0.5824223269085147,
+      "btts": 0.6011752622558092,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.10960676339783222
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.09243362207016233
+        },
+        {
+          "home": 0,
+          "away": 1,
+          "p": 0.08188677158683075
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 9.7,
+          "threshold": 8.5,
+          "over": 0.6276701646259151
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 3.4,
+          "threshold": 3.5,
+          "over": 0.4346777796711154
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 20.9,
+          "threshold": 23.5,
+          "over": 0.27642481384797746
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 10.3,
+          "threshold": 7.5,
+          "over": 0.8046511069753219
+        },
+        {
+          "label": "Remates totales",
+          "expected": 31.9,
+          "threshold": 22.5,
+          "over": 0.9577823845394025
+        }
+      ],
+      "outcome": null
+    },
     "bundesliga:2027-01-13:SV 07 Elversberg:Eintracht Frankfurt": {
       "id": "bundesliga:2027-01-13:SV 07 Elversberg:Eintracht Frankfurt",
       "league": "bundesliga",
@@ -99355,7 +99432,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "90-96",
+      "brier": 0.6384499999999999,
+      "gradedAt": "2026-12-13T04:37:39.444Z"
     },
     "nba:espn:401910092": {
       "id": "nba:espn:401910092",
@@ -99377,7 +99457,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "100-118",
+      "brier": 0.5853619999999999,
+      "gradedAt": "2026-12-13T04:37:39.444Z"
     },
     "nba:espn:401910093": {
       "id": "nba:espn:401910093",
@@ -99399,7 +99482,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "106-116",
+      "brier": 0.44556799999999996,
+      "gradedAt": "2026-12-13T04:37:39.444Z"
     },
     "nba:espn:401910094": {
       "id": "nba:espn:401910094",
@@ -99421,7 +99507,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "104-98",
+      "brier": 0.581042,
+      "gradedAt": "2026-12-13T04:37:39.444Z"
     },
     "nba:espn:401910095": {
       "id": "nba:espn:401910095",
@@ -99443,7 +99532,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "119-131",
+      "brier": 0.436178,
+      "gradedAt": "2026-12-13T04:37:39.444Z"
     },
     "nba:espn:401910096": {
       "id": "nba:espn:401910096",
@@ -100745,7 +100837,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "136-103",
+      "brier": 0.200978,
+      "gradedAt": "2026-12-13T04:37:39.444Z"
     },
     "hypermotion:2026-12-12:Leganés:Ceuta": {
       "id": "hypermotion:2026-12-12:Leganés:Ceuta",
@@ -101407,7 +101502,10 @@
           "over": 0.5705966332529213
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-3",
+      "brier": 1.007438,
+      "gradedAt": "2026-12-13T04:37:39.444Z"
     },
     "ligue1:2026-12-11:AJ Auxerre:Toulouse FC": {
       "id": "ligue1:2026-12-11:AJ Auxerre:Toulouse FC",
@@ -101489,7 +101587,10 @@
           "over": 0.5602442439914886
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "1-1",
+      "brier": 0.9232580000000001,
+      "gradedAt": "2026-12-13T04:37:39.444Z"
     },
     "hypermotion:2026-12-11:Almería:Albacete": {
       "id": "hypermotion:2026-12-11:Almería:Albacete",
@@ -101535,7 +101636,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "D",
+      "actual": "3-3",
+      "brier": 1.049534,
+      "gradedAt": "2026-12-13T04:37:39.444Z"
     },
     "nba:espn:401937107": {
       "id": "nba:espn:401937107",
@@ -102061,7 +102165,10 @@
           "over": 0.5476517123012694
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "0-0",
+      "brier": 0.84375,
+      "gradedAt": "2026-12-13T04:37:39.444Z"
     },
     "nba:espn:401938680": {
       "id": "nba:espn:401938680",
