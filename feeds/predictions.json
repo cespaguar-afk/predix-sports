@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-14T01:54:15.638Z",
+  "fetchedAt": "2026-12-14T14:25:53.016Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -97102,7 +97102,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "111-106",
+      "brier": 0.19719199999999998,
+      "gradedAt": "2026-12-14T14:25:53.016Z"
     },
     "nba:espn:401910103": {
       "id": "nba:espn:401910103",
@@ -97124,7 +97127,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "110-122",
+      "brier": 0.665858,
+      "gradedAt": "2026-12-14T14:25:53.016Z"
     },
     "hypermotion:2026-12-14:Eldense:FC Andorra": {
       "id": "hypermotion:2026-12-14:Eldense:FC Andorra",
@@ -99637,7 +99643,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "105-115",
+      "brier": 0.37845000000000006,
+      "gradedAt": "2026-12-14T14:25:53.016Z"
     },
     "nba:espn:401910099": {
       "id": "nba:espn:401910099",
@@ -99659,7 +99668,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "116-110",
+      "brier": 0.341138,
+      "gradedAt": "2026-12-14T14:25:53.016Z"
     },
     "nba:espn:401910100": {
       "id": "nba:espn:401910100",
@@ -99681,7 +99693,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "122-108",
+      "brier": 0.532512,
+      "gradedAt": "2026-12-14T14:25:53.016Z"
     },
     "nba:espn:401910101": {
       "id": "nba:espn:401910101",
@@ -99703,7 +99718,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "115-107",
+      "brier": 0.6985619999999999,
+      "gradedAt": "2026-12-14T14:25:53.016Z"
     },
     "premier:2026-12-12:Fulham:Brentford": {
       "id": "premier:2026-12-12:Fulham:Brentford",
