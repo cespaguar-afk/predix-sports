@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-15T13:54:23.894Z",
+  "fetchedAt": "2026-12-15T14:06:27.786Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -96778,7 +96778,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "110-99",
+      "brier": 0.5575680000000001,
+      "gradedAt": "2026-12-15T14:06:27.786Z"
     },
     "nba:espn:401910105": {
       "id": "nba:espn:401910105",
@@ -96800,7 +96803,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "106-108",
+      "brier": 0.7688,
+      "gradedAt": "2026-12-15T14:06:27.786Z"
     },
     "nba:espn:401910106": {
       "id": "nba:espn:401910106",
@@ -96822,7 +96828,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "133-101",
+      "brier": 0.39072799999999996,
+      "gradedAt": "2026-12-15T14:06:27.786Z"
     },
     "nba:espn:401910107": {
       "id": "nba:espn:401910107",
@@ -96844,7 +96853,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "134-103",
+      "brier": 0.169362,
+      "gradedAt": "2026-12-15T14:06:27.786Z"
     },
     "nba:espn:401910108": {
       "id": "nba:espn:401910108",
@@ -96866,7 +96878,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "120-125",
+      "brier": 0.4608,
+      "gradedAt": "2026-12-15T14:06:27.786Z"
     },
     "nba:espn:401910109": {
       "id": "nba:espn:401910109",
@@ -96888,7 +96903,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "119-104",
+      "brier": 0.16820000000000002,
+      "gradedAt": "2026-12-15T14:06:27.786Z"
     },
     "nba:espn:401910110": {
       "id": "nba:espn:401910110",
@@ -96910,7 +96928,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "135-129",
+      "brier": 0.536648,
+      "gradedAt": "2026-12-15T14:06:27.786Z"
     },
     "nba:espn:401910111": {
       "id": "nba:espn:401910111",
@@ -96932,7 +96953,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "107-113",
+      "brier": 0.568178,
+      "gradedAt": "2026-12-15T14:06:27.786Z"
     },
     "nba:espn:401910112": {
       "id": "nba:espn:401910112",
@@ -96954,7 +96978,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "124-106",
+      "brier": 0.4399219999999999,
+      "gradedAt": "2026-12-15T14:06:27.786Z"
     },
     "nba:espn:401910113": {
       "id": "nba:espn:401910113",
@@ -96976,7 +97003,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "115-119",
+      "brier": 0.313632,
+      "gradedAt": "2026-12-15T14:06:27.786Z"
     },
     "nba:espn:401910114": {
       "id": "nba:espn:401910114",
@@ -96998,7 +97028,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "111-103",
+      "brier": 0.17287200000000003,
+      "gradedAt": "2026-12-15T14:06:27.786Z"
     },
     "premier:2026-12-14:Hull:Spurs": {
       "id": "premier:2026-12-14:Hull:Spurs",
