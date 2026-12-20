@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-20T04:56:47.542Z",
+  "fetchedAt": "2026-12-20T05:14:53.950Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -48329,6 +48329,261 @@
       "markets": [],
       "outcome": null
     },
+    "bundesliga:2027-02-21:Borussia Mönchengladbach:1. FC Köln": {
+      "id": "bundesliga:2027-02-21:Borussia Mönchengladbach:1. FC Köln",
+      "league": "bundesliga",
+      "sport": "soccer",
+      "date": "2027-02-21",
+      "home": "Borussia Mönchengladbach",
+      "away": "1. FC Köln",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.342,
+        "D": 0.229,
+        "A": 0.429
+      },
+      "expectedHome": 1.54,
+      "expectedAway": 1.75,
+      "over25": 0.6384277629401873,
+      "btts": 0.6490608713769217,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-11",
+            "home": "1. FC Köln",
+            "away": "Borussia Mönchengladbach",
+            "homeScore": 2,
+            "awayScore": 1
+          }
+        ],
+        "adjustmentHome": -0.01,
+        "adjustmentAway": 0.01
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.10043773353682547
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.08778433611778237
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.07740252013007717
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 11.3,
+          "threshold": 8.5,
+          "over": 0.7949200401378124
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.5,
+          "threshold": 3.5,
+          "over": 0.6584725901521902
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 20.3,
+          "threshold": 23.5,
+          "over": 0.23336565530493059
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 11.2,
+          "threshold": 7.5,
+          "over": 0.8710936786686192
+        },
+        {
+          "label": "Remates totales",
+          "expected": 32.4,
+          "threshold": 22.5,
+          "over": 0.9651055738885318
+        }
+      ],
+      "outcome": null
+    },
+    "bundesliga:2027-02-21:Hamburger SV:TSG Hoffenheim": {
+      "id": "bundesliga:2027-02-21:Hamburger SV:TSG Hoffenheim",
+      "league": "bundesliga",
+      "sport": "soccer",
+      "date": "2027-02-21",
+      "home": "Hamburger SV",
+      "away": "TSG Hoffenheim",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.46,
+        "D": 0.25,
+        "A": 0.29
+      },
+      "expectedHome": 1.57,
+      "expectedAway": 1.19,
+      "over25": 0.5214443713666307,
+      "btts": 0.551596105991324,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-10",
+            "home": "TSG Hoffenheim",
+            "away": "Hamburger SV",
+            "homeScore": 2,
+            "awayScore": 3
+          }
+        ],
+        "adjustmentHome": 0.04,
+        "adjustmentAway": 0.02
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.11823074982946429
+        },
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.0991115921187172
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.09275888489688602
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 9.9,
+          "threshold": 8.5,
+          "over": 0.6516449962911974
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 3.7,
+          "threshold": 3.5,
+          "over": 0.5009375165143319
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 22.2,
+          "threshold": 23.5,
+          "over": 0.37798158042943786
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 10,
+          "threshold": 7.5,
+          "over": 0.7768059318387349
+        },
+        {
+          "label": "Remates totales",
+          "expected": 30.5,
+          "threshold": 22.5,
+          "over": 0.9318125180661627
+        }
+      ],
+      "outcome": null
+    },
+    "bundesliga:2027-02-21:Bayer 04 Leverkusen:1. FSV Mainz 05": {
+      "id": "bundesliga:2027-02-21:Bayer 04 Leverkusen:1. FSV Mainz 05",
+      "league": "bundesliga",
+      "sport": "soccer",
+      "date": "2027-02-21",
+      "home": "Bayer 04 Leverkusen",
+      "away": "1. FSV Mainz 05",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.817,
+        "D": 0.105,
+        "A": 0.078
+      },
+      "expectedHome": 3.56,
+      "expectedAway": 1.13,
+      "over25": 0.8469483760842749,
+      "btts": 0.6590662503147842,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-10",
+            "home": "1. FSV Mainz 05",
+            "away": "Bayer 04 Leverkusen",
+            "homeScore": 3,
+            "awayScore": 4
+          }
+        ],
+        "adjustmentHome": 0.01,
+        "adjustmentAway": 0.05
+      },
+      "scorelines": [
+        {
+          "home": 3,
+          "away": 1,
+          "p": 0.07806404771975368
+        },
+        {
+          "home": 4,
+          "away": 1,
+          "p": 0.06945014990554776
+        },
+        {
+          "home": 3,
+          "away": 0,
+          "p": 0.06881395760804335
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.4,
+          "threshold": 8.5,
+          "over": 0.7069927278449023
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4,
+          "threshold": 3.5,
+          "over": 0.5608389604311467
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 20.8,
+          "threshold": 23.5,
+          "over": 0.2717986455115149
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 11.4,
+          "threshold": 7.5,
+          "over": 0.8786129640017546
+        },
+        {
+          "label": "Remates totales",
+          "expected": 30.9,
+          "threshold": 22.5,
+          "over": 0.9404412510526097
+        }
+      ],
+      "outcome": null
+    },
     "premier:2027-02-20:Arsenal:Fulham": {
       "id": "premier:2027-02-20:Arsenal:Fulham",
       "league": "premier",
@@ -50747,6 +51002,91 @@
       },
       "scorelines": [],
       "markets": [],
+      "outcome": null
+    },
+    "bundesliga:2027-02-19:FC Schalke 04:SC Freiburg": {
+      "id": "bundesliga:2027-02-19:FC Schalke 04:SC Freiburg",
+      "league": "bundesliga",
+      "sport": "soccer",
+      "date": "2027-02-19",
+      "home": "FC Schalke 04",
+      "away": "SC Freiburg",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.261,
+        "D": 0.245,
+        "A": 0.495
+      },
+      "expectedHome": 1.13,
+      "expectedAway": 1.65,
+      "over25": 0.524041160592262,
+      "btts": 0.5456289933723214,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-11",
+            "home": "SC Freiburg",
+            "away": "FC Schalke 04",
+            "homeScore": 2,
+            "awayScore": 1
+          }
+        ],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0.01
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.11590139027695183
+        },
+        {
+          "home": 0,
+          "away": 1,
+          "p": 0.10283910920023745
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.09537520427057512
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 8.7,
+          "threshold": 8.5,
+          "over": 0.5031013447638473
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 3.4,
+          "threshold": 3.5,
+          "over": 0.4511961752010001
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 21.9,
+          "threshold": 23.5,
+          "over": 0.35715717731777064
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9.8,
+          "threshold": 7.5,
+          "over": 0.7605311540902193
+        },
+        {
+          "label": "Remates totales",
+          "expected": 28.1,
+          "threshold": 22.5,
+          "over": 0.8546324574826281
+        }
+      ],
       "outcome": null
     },
     "nba:espn:401910583": {
@@ -53181,6 +53521,176 @@
       "markets": [],
       "outcome": null
     },
+    "bundesliga:2027-02-14:FC Augsburg:SV Werder Bremen": {
+      "id": "bundesliga:2027-02-14:FC Augsburg:SV Werder Bremen",
+      "league": "bundesliga",
+      "sport": "soccer",
+      "date": "2027-02-14",
+      "home": "FC Augsburg",
+      "away": "SV Werder Bremen",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.66,
+        "D": 0.168,
+        "A": 0.172
+      },
+      "expectedHome": 2.71,
+      "expectedAway": 1.36,
+      "over25": 0.7717619771219436,
+      "btts": 0.6934505175321204,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-09-19",
+            "home": "SV Werder Bremen",
+            "away": "FC Augsburg",
+            "homeScore": 3,
+            "awayScore": 2
+          }
+        ],
+        "adjustmentHome": -0.02,
+        "adjustmentAway": 0.04
+      },
+      "scorelines": [
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.08531962598780624
+        },
+        {
+          "home": 3,
+          "away": 1,
+          "p": 0.07708363565467578
+        },
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.06295705970858317
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.6,
+          "threshold": 8.5,
+          "over": 0.7307381758054103
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 3.8,
+          "threshold": 3.5,
+          "over": 0.5354636850662298
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 20.2,
+          "threshold": 23.5,
+          "over": 0.2270261300513603
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 10.9,
+          "threshold": 7.5,
+          "over": 0.8520409316041594
+        },
+        {
+          "label": "Remates totales",
+          "expected": 32,
+          "threshold": 22.5,
+          "over": 0.9597334588197877
+        }
+      ],
+      "outcome": null
+    },
+    "bundesliga:2027-02-14:SC Freiburg:Eintracht Frankfurt": {
+      "id": "bundesliga:2027-02-14:SC Freiburg:Eintracht Frankfurt",
+      "league": "bundesliga",
+      "sport": "soccer",
+      "date": "2027-02-14",
+      "home": "SC Freiburg",
+      "away": "Eintracht Frankfurt",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.684,
+        "D": 0.173,
+        "A": 0.143
+      },
+      "expectedHome": 2.46,
+      "expectedAway": 1.05,
+      "over25": 0.6812235586732887,
+      "btts": 0.5937391280673873,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-09-19",
+            "home": "Eintracht Frankfurt",
+            "away": "SC Freiburg",
+            "homeScore": 2,
+            "awayScore": 2
+          }
+        ],
+        "adjustmentHome": -0.01,
+        "adjustmentAway": 0.02
+      },
+      "scorelines": [
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.09492085460196094
+        },
+        {
+          "home": 2,
+          "away": 0,
+          "p": 0.09067860378542103
+        },
+        {
+          "home": 3,
+          "away": 1,
+          "p": 0.07797616451647046
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.3,
+          "threshold": 8.5,
+          "over": 0.7005615901014928
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.1,
+          "threshold": 3.5,
+          "over": 0.5874094291766468
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 21.6,
+          "threshold": 23.5,
+          "over": 0.3271829944943999
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 10.1,
+          "threshold": 7.5,
+          "over": 0.790852930364929
+        },
+        {
+          "label": "Remates totales",
+          "expected": 30.4,
+          "threshold": 22.5,
+          "over": 0.9303139228793439
+        }
+      ],
+      "outcome": null
+    },
     "bundesliga:2027-02-13:1. FC Köln:Hamburger SV": {
       "id": "bundesliga:2027-02-13:1. FC Köln:Hamburger SV",
       "league": "bundesliga",
@@ -55291,6 +55801,91 @@
       },
       "scorelines": [],
       "markets": [],
+      "outcome": null
+    },
+    "bundesliga:2027-02-12:SV 07 Elversberg:FC Schalke 04": {
+      "id": "bundesliga:2027-02-12:SV 07 Elversberg:FC Schalke 04",
+      "league": "bundesliga",
+      "sport": "soccer",
+      "date": "2027-02-12",
+      "home": "SV 07 Elversberg",
+      "away": "FC Schalke 04",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.693,
+        "D": 0.172,
+        "A": 0.135
+      },
+      "expectedHome": 2.46,
+      "expectedAway": 1,
+      "over25": 0.6709953987376374,
+      "btts": 0.5780483493884332,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-09-20",
+            "home": "FC Schalke 04",
+            "away": "SV 07 Elversberg",
+            "homeScore": 0,
+            "awayScore": 0
+          }
+        ],
+        "adjustmentHome": -0.06,
+        "adjustmentAway": -0.03
+      },
+      "scorelines": [
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.09517465049050859
+        },
+        {
+          "home": 2,
+          "away": 0,
+          "p": 0.09512997611876808
+        },
+        {
+          "home": 3,
+          "away": 1,
+          "p": 0.07791169458262434
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.1,
+          "threshold": 8.5,
+          "over": 0.6774841895263085
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 3.5,
+          "threshold": 3.5,
+          "over": 0.46138683670681946
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 22.3,
+          "threshold": 23.5,
+          "over": 0.38845245061917655
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 10.4,
+          "threshold": 7.5,
+          "over": 0.8117417937910517
+        },
+        {
+          "label": "Remates totales",
+          "expected": 30.9,
+          "threshold": 22.5,
+          "over": 0.9408350172835678
+        }
+      ],
       "outcome": null
     },
     "nba:espn:401910538": {
@@ -58534,6 +59129,176 @@
       "markets": [],
       "outcome": null
     },
+    "bundesliga:2027-02-07:FC Bayern München:SV 07 Elversberg": {
+      "id": "bundesliga:2027-02-07:FC Bayern München:SV 07 Elversberg",
+      "league": "bundesliga",
+      "sport": "soccer",
+      "date": "2027-02-07",
+      "home": "FC Bayern München",
+      "away": "SV 07 Elversberg",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.603,
+        "D": 0.203,
+        "A": 0.194
+      },
+      "expectedHome": 2.14,
+      "expectedAway": 1.14,
+      "over25": 0.6360332759239443,
+      "btts": 0.5994484498461456,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-09-13",
+            "home": "SV 07 Elversberg",
+            "away": "FC Bayern München",
+            "homeScore": 1,
+            "awayScore": 2
+          }
+        ],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.09825393436971966
+        },
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.09182642065881373
+        },
+        {
+          "home": 2,
+          "away": 0,
+          "p": 0.08637675793274897
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.6,
+          "threshold": 8.5,
+          "over": 0.7350643843092213
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 3.5,
+          "threshold": 3.5,
+          "over": 0.46413274419068906
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 20.2,
+          "threshold": 23.5,
+          "over": 0.22936042295184822
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 10.8,
+          "threshold": 7.5,
+          "over": 0.8410607195980435
+        },
+        {
+          "label": "Remates totales",
+          "expected": 32.2,
+          "threshold": 22.5,
+          "over": 0.9620323616535527
+        }
+      ],
+      "outcome": null
+    },
+    "bundesliga:2027-02-07:SC Paderborn 07:Borussia Dortmund": {
+      "id": "bundesliga:2027-02-07:SC Paderborn 07:Borussia Dortmund",
+      "league": "bundesliga",
+      "sport": "soccer",
+      "date": "2027-02-07",
+      "home": "SC Paderborn 07",
+      "away": "Borussia Dortmund",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.427,
+        "D": 0.234,
+        "A": 0.339
+      },
+      "expectedHome": 1.7,
+      "expectedAway": 1.49,
+      "over25": 0.6172472101814493,
+      "btts": 0.6326401850805466,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-09-12",
+            "home": "Borussia Dortmund",
+            "away": "SC Paderborn 07",
+            "homeScore": 3,
+            "awayScore": 0
+          }
+        ],
+        "adjustmentHome": -0.04,
+        "adjustmentAway": 0.04
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.10445107840283298
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.08854819028476653
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.0778624356396721
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.4,
+          "threshold": 8.5,
+          "over": 0.7093286984118011
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 3.3,
+          "threshold": 3.5,
+          "over": 0.42482774024297876
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 20.4,
+          "threshold": 23.5,
+          "over": 0.24157632450976885
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 10.6,
+          "threshold": 7.5,
+          "over": 0.8313742672700553
+        },
+        {
+          "label": "Remates totales",
+          "expected": 31.3,
+          "threshold": 22.5,
+          "over": 0.9471389232586825
+        }
+      ],
+      "outcome": null
+    },
     "premier:2027-02-06:Arsenal:Liverpool": {
       "id": "premier:2027-02-06:Arsenal:Liverpool",
       "league": "premier",
@@ -61591,6 +62356,91 @@
       },
       "scorelines": [],
       "markets": [],
+      "outcome": null
+    },
+    "bundesliga:2027-02-05:SV Werder Bremen:1. FC Köln": {
+      "id": "bundesliga:2027-02-05:SV Werder Bremen:1. FC Köln",
+      "league": "bundesliga",
+      "sport": "soccer",
+      "date": "2027-02-05",
+      "home": "SV Werder Bremen",
+      "away": "1. FC Köln",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.359,
+        "D": 0.242,
+        "A": 0.398
+      },
+      "expectedHome": 1.46,
+      "expectedAway": 1.55,
+      "over25": 0.5788484454019286,
+      "btts": 0.6046627654762601,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-09-12",
+            "home": "1. FC Köln",
+            "away": "SV Werder Bremen",
+            "homeScore": 1,
+            "awayScore": 1
+          }
+        ],
+        "adjustmentHome": -0.01,
+        "adjustmentAway": -0.01
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.11158217396617788
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.08642679127200471
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.08145489376460215
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.7,
+          "threshold": 8.5,
+          "over": 0.743199378811377
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.1,
+          "threshold": 3.5,
+          "over": 0.5819534830328361
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 19.8,
+          "threshold": 23.5,
+          "over": 0.197499124961368
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 10.6,
+          "threshold": 7.5,
+          "over": 0.8315654560253115
+        },
+        {
+          "label": "Remates totales",
+          "expected": 32.3,
+          "threshold": 22.5,
+          "over": 0.9641859145360784
+        }
+      ],
       "outcome": null
     },
     "nba:espn:401910482": {
@@ -64730,6 +65580,261 @@
       ],
       "outcome": null
     },
+    "bundesliga:2027-01-31:1. FC Union Berlin:Bayer 04 Leverkusen": {
+      "id": "bundesliga:2027-01-31:1. FC Union Berlin:Bayer 04 Leverkusen",
+      "league": "bundesliga",
+      "sport": "soccer",
+      "date": "2027-01-31",
+      "home": "1. FC Union Berlin",
+      "away": "Bayer 04 Leverkusen",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.161,
+        "D": 0.187,
+        "A": 0.652
+      },
+      "expectedHome": 1.06,
+      "expectedAway": 2.3,
+      "over25": 0.6532863327414555,
+      "btts": 0.5882136564638769,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-09-05",
+            "home": "Bayer 04 Leverkusen",
+            "away": "1. FC Union Berlin",
+            "homeScore": 4,
+            "awayScore": 0
+          }
+        ],
+        "adjustmentHome": -0.03,
+        "adjustmentAway": 0.04
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.09733286270006476
+        },
+        {
+          "home": 0,
+          "away": 2,
+          "p": 0.0918501996883348
+        },
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.08447452907183432
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10,
+          "threshold": 8.5,
+          "over": 0.6703534504369199
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.2,
+          "threshold": 3.5,
+          "over": 0.60615225486681
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 20.7,
+          "threshold": 23.5,
+          "over": 0.2594477269794965
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 10.6,
+          "threshold": 7.5,
+          "over": 0.8278022920066312
+        },
+        {
+          "label": "Remates totales",
+          "expected": 31.5,
+          "threshold": 22.5,
+          "over": 0.9510048335664218
+        }
+      ],
+      "outcome": null
+    },
+    "bundesliga:2027-01-31:Borussia Dortmund:TSG Hoffenheim": {
+      "id": "bundesliga:2027-01-31:Borussia Dortmund:TSG Hoffenheim",
+      "league": "bundesliga",
+      "sport": "soccer",
+      "date": "2027-01-31",
+      "home": "Borussia Dortmund",
+      "away": "TSG Hoffenheim",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.554,
+        "D": 0.231,
+        "A": 0.215
+      },
+      "expectedHome": 1.79,
+      "expectedAway": 1.03,
+      "over25": 0.5357087234286342,
+      "btts": 0.5353244515054444,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-09-05",
+            "home": "TSG Hoffenheim",
+            "away": "Borussia Dortmund",
+            "homeScore": 2,
+            "awayScore": 3
+          }
+        ],
+        "adjustmentHome": 0.03,
+        "adjustmentAway": 0.02
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.1096929359774574
+        },
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.10676898182210151
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.09841317922404869
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.7,
+          "threshold": 8.5,
+          "over": 0.7372608736165571
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 3.5,
+          "threshold": 3.5,
+          "over": 0.46416522340622357
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 20.9,
+          "threshold": 23.5,
+          "over": 0.27708750196911913
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 10,
+          "threshold": 7.5,
+          "over": 0.7840873756875203
+        },
+        {
+          "label": "Remates totales",
+          "expected": 30.8,
+          "threshold": 22.5,
+          "over": 0.938310803711283
+        }
+      ],
+      "outcome": null
+    },
+    "bundesliga:2027-01-31:1. FC Köln:VfB Stuttgart": {
+      "id": "bundesliga:2027-01-31:1. FC Köln:VfB Stuttgart",
+      "league": "bundesliga",
+      "sport": "soccer",
+      "date": "2027-01-31",
+      "home": "1. FC Köln",
+      "away": "VfB Stuttgart",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.608,
+        "D": 0.199,
+        "A": 0.194
+      },
+      "expectedHome": 2.21,
+      "expectedAway": 1.18,
+      "over25": 0.6570163150250375,
+      "btts": 0.6153584582265179,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-09-04",
+            "home": "VfB Stuttgart",
+            "away": "1. FC Köln",
+            "homeScore": 4,
+            "awayScore": 1
+          }
+        ],
+        "adjustmentHome": -0.03,
+        "adjustmentAway": 0.07
+      },
+      "scorelines": [
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.09722168829162453
+        },
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.08808004765841403
+        },
+        {
+          "home": 2,
+          "away": 0,
+          "p": 0.08269453725534982
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 11.1,
+          "threshold": 8.5,
+          "over": 0.7807468571498954
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.2,
+          "threshold": 3.5,
+          "over": 0.6121685577375147
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 19.9,
+          "threshold": 23.5,
+          "over": 0.2061001198966208
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 11.1,
+          "threshold": 7.5,
+          "over": 0.8626228824579536
+        },
+        {
+          "label": "Remates totales",
+          "expected": 33.3,
+          "threshold": 22.5,
+          "over": 0.9751994706228019
+        }
+      ],
+      "outcome": null
+    },
     "premier:2027-01-30:Aston Villa:Ipswich": {
       "id": "premier:2027-01-30:Aston Villa:Ipswich",
       "league": "premier",
@@ -67152,6 +68257,91 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
+      "outcome": null
+    },
+    "bundesliga:2027-01-29:FC Augsburg:Eintracht Frankfurt": {
+      "id": "bundesliga:2027-01-29:FC Augsburg:Eintracht Frankfurt",
+      "league": "bundesliga",
+      "sport": "soccer",
+      "date": "2027-01-29",
+      "home": "FC Augsburg",
+      "away": "Eintracht Frankfurt",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.679,
+        "D": 0.159,
+        "A": 0.163
+      },
+      "expectedHome": 2.88,
+      "expectedAway": 1.41,
+      "over25": 0.8007423581321039,
+      "btts": 0.7123367765265718,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-09-06",
+            "home": "Eintracht Frankfurt",
+            "away": "FC Augsburg",
+            "homeScore": 1,
+            "awayScore": 4
+          }
+        ],
+        "adjustmentHome": 0.03,
+        "adjustmentAway": -0.01
+      },
+      "scorelines": [
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.0802615547394413
+        },
+        {
+          "home": 3,
+          "away": 1,
+          "p": 0.07704055923930174
+        },
+        {
+          "home": 2,
+          "away": 0,
+          "p": 0.057110963208060486
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 11.3,
+          "threshold": 8.5,
+          "over": 0.7929352832234212
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.1,
+          "threshold": 3.5,
+          "over": 0.5934194291261345
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 20.9,
+          "threshold": 23.5,
+          "over": 0.27871703569206996
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 10.9,
+          "threshold": 7.5,
+          "over": 0.8534092335613097
+        },
+        {
+          "label": "Remates totales",
+          "expected": 32.2,
+          "threshold": 22.5,
+          "over": 0.9622520572342067
+        }
+      ],
       "outcome": null
     },
     "nba:espn:401910428": {
@@ -80242,6 +81432,83 @@
       "markets": [],
       "outcome": null
     },
+    "laliga:2027-01-11:Sevilla FC:Celta": {
+      "id": "laliga:2027-01-11:Sevilla FC:Celta",
+      "league": "laliga",
+      "sport": "soccer",
+      "date": "2027-01-11",
+      "home": "Sevilla FC",
+      "away": "Celta",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.72,
+        "D": 0.168,
+        "A": 0.112
+      },
+      "expectedHome": 2.39,
+      "expectedAway": 0.83,
+      "over25": 0.6257831264582109,
+      "btts": 0.513930211540722,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 2,
+          "away": 0,
+          "p": 0.11362413689689692
+        },
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.09493582181166482
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.09472847297122619
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 8.7,
+          "threshold": 8.5,
+          "over": 0.5059989857748487
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.7,
+          "threshold": 3.5,
+          "over": 0.689034194202781
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 26.5,
+          "threshold": 23.5,
+          "over": 0.709581859260044
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9.2,
+          "threshold": 7.5,
+          "over": 0.6994580464683309
+        },
+        {
+          "label": "Remates totales",
+          "expected": 27.1,
+          "threshold": 22.5,
+          "over": 0.8073223083327206
+        }
+      ],
+      "outcome": null
+    },
     "laliga:2027-01-10:Athletic Club:Villarreal CF": {
       "id": "laliga:2027-01-10:Athletic Club:Villarreal CF",
       "league": "laliga",
@@ -82587,6 +83854,314 @@
       "markets": [],
       "outcome": null
     },
+    "laliga:2027-01-09:Atlético de Madrid:R. Racing Club": {
+      "id": "laliga:2027-01-09:Atlético de Madrid:R. Racing Club",
+      "league": "laliga",
+      "sport": "soccer",
+      "date": "2027-01-09",
+      "home": "Atlético de Madrid",
+      "away": "R. Racing Club",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.607,
+        "D": 0.178,
+        "A": 0.215
+      },
+      "expectedHome": 2.65,
+      "expectedAway": 1.57,
+      "over25": 0.7934415098292269,
+      "btts": 0.7369193819506603,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.08083750675266342
+        },
+        {
+          "home": 3,
+          "away": 1,
+          "p": 0.07153171609461828
+        },
+        {
+          "home": 2,
+          "away": 2,
+          "p": 0.06359537732440271
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.6,
+          "threshold": 8.5,
+          "over": 0.7269349696129115
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.1,
+          "threshold": 3.5,
+          "over": 0.585485624416394
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 22.5,
+          "threshold": 23.5,
+          "over": 0.40328517955266663
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 10.1,
+          "threshold": 7.5,
+          "over": 0.7929129833951568
+        },
+        {
+          "label": "Remates totales",
+          "expected": 29.1,
+          "threshold": 22.5,
+          "over": 0.8938165769233599
+        }
+      ],
+      "outcome": null
+    },
+    "laliga:2027-01-09:RC Deportivo:Rayo Vallecano": {
+      "id": "laliga:2027-01-09:RC Deportivo:Rayo Vallecano",
+      "league": "laliga",
+      "sport": "soccer",
+      "date": "2027-01-09",
+      "home": "RC Deportivo",
+      "away": "Rayo Vallecano",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.482,
+        "D": 0.259,
+        "A": 0.259
+      },
+      "expectedHome": 1.5,
+      "expectedAway": 1.03,
+      "over25": 0.4633948312410036,
+      "btts": 0.49882179328857706,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.12302498602877612
+        },
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.11982144508443732
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.0923575685707642
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 11.5,
+          "threshold": 8.5,
+          "over": 0.8099916056716648
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.5,
+          "threshold": 3.5,
+          "over": 0.6604545956832474
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 24.6,
+          "threshold": 23.5,
+          "over": 0.5760594235981268
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9.3,
+          "threshold": 7.5,
+          "over": 0.7064369659437657
+        },
+        {
+          "label": "Remates totales",
+          "expected": 29.6,
+          "threshold": 22.5,
+          "over": 0.9073057575189674
+        }
+      ],
+      "outcome": null
+    },
+    "laliga:2027-01-09:Valencia CF:Málaga CF": {
+      "id": "laliga:2027-01-09:Valencia CF:Málaga CF",
+      "league": "laliga",
+      "sport": "soccer",
+      "date": "2027-01-09",
+      "home": "Valencia CF",
+      "away": "Málaga CF",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.711,
+        "D": 0.164,
+        "A": 0.125
+      },
+      "expectedHome": 2.55,
+      "expectedAway": 0.99,
+      "over25": 0.6863248530958812,
+      "btts": 0.5789619116243131,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 2,
+          "away": 0,
+          "p": 0.0944368469719263
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.09338006114719251
+        },
+        {
+          "home": 3,
+          "away": 0,
+          "p": 0.0802814138322864
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 9.4,
+          "threshold": 8.5,
+          "over": 0.5968207159252847
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.8,
+          "threshold": 3.5,
+          "over": 0.7014979823913224
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 25.1,
+          "threshold": 23.5,
+          "over": 0.614702378480243
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9.3,
+          "threshold": 7.5,
+          "over": 0.7113884099157426
+        },
+        {
+          "label": "Remates totales",
+          "expected": 26.7,
+          "threshold": 22.5,
+          "over": 0.7885024913620408
+        }
+      ],
+      "outcome": null
+    },
+    "laliga:2027-01-09:Real Madrid:Levante UD": {
+      "id": "laliga:2027-01-09:Real Madrid:Levante UD",
+      "league": "laliga",
+      "sport": "soccer",
+      "date": "2027-01-09",
+      "home": "Real Madrid",
+      "away": "Levante UD",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.793,
+        "D": 0.128,
+        "A": 0.079
+      },
+      "expectedHome": 2.9,
+      "expectedAway": 0.84,
+      "over25": 0.7205912037056884,
+      "btts": 0.5358355146905535,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 2,
+          "away": 0,
+          "p": 0.10020940615731974
+        },
+        {
+          "home": 3,
+          "away": 0,
+          "p": 0.09682846334467575
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.08389497887756103
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.1,
+          "threshold": 8.5,
+          "over": 0.6783182641307037
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.6,
+          "threshold": 3.5,
+          "over": 0.6702133168189188
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 25.3,
+          "threshold": 23.5,
+          "over": 0.632230094199365
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9.5,
+          "threshold": 7.5,
+          "over": 0.7295742758763897
+        },
+        {
+          "label": "Remates totales",
+          "expected": 28.9,
+          "threshold": 22.5,
+          "over": 0.8875391151581429
+        }
+      ],
+      "outcome": null
+    },
     "bundesliga:2027-01-08:Borussia Dortmund:1. FSV Mainz 05": {
       "id": "bundesliga:2027-01-08:Borussia Dortmund:1. FSV Mainz 05",
       "league": "bundesliga",
@@ -82931,6 +84506,83 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
+      "outcome": null
+    },
+    "laliga:2027-01-08:Elche CF:Getafe CF": {
+      "id": "laliga:2027-01-08:Elche CF:Getafe CF",
+      "league": "laliga",
+      "sport": "soccer",
+      "date": "2027-01-08",
+      "home": "Elche CF",
+      "away": "Getafe CF",
+      "isoTime": null,
+      "predictedAt": "2026-12-20T05:14:53.950Z",
+      "probabilities": {
+        "H": 0.525,
+        "D": 0.293,
+        "A": 0.181
+      },
+      "expectedHome": 1.28,
+      "expectedAway": 0.62,
+      "over25": 0.29859804843712584,
+      "btts": 0.33596629219910196,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.19035443221241485
+        },
+        {
+          "home": 0,
+          "away": 0,
+          "p": 0.14828996139815442
+        },
+        {
+          "home": 2,
+          "away": 0,
+          "p": 0.12217553204974334
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 9.5,
+          "threshold": 8.5,
+          "over": 0.6116503162346456
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.8,
+          "threshold": 3.5,
+          "over": 0.7063045882925787
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 26.2,
+          "threshold": 23.5,
+          "over": 0.6894560220338758
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 8.2,
+          "threshold": 7.5,
+          "over": 0.5790617370402074
+        },
+        {
+          "label": "Remates totales",
+          "expected": 26.2,
+          "threshold": 22.5,
+          "over": 0.7626586948959041
+        }
+      ],
       "outcome": null
     },
     "premier:2027-01-07:Man Utd:Newcastle": {
@@ -94226,7 +95878,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "99-91",
+      "brier": 0.38193800000000006,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "nba:espn:401910147": {
       "id": "nba:espn:401910147",
@@ -94248,7 +95903,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "128-107",
+      "brier": 0.200978,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "nba:espn:401910148": {
       "id": "nba:espn:401910148",
@@ -94270,7 +95928,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "106-114",
+      "brier": 0.518162,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "nba:espn:401910149": {
       "id": "nba:espn:401910149",
@@ -94462,7 +96123,10 @@
           "over": 0.5413621877280226
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-4",
+      "brier": 0.918536,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "premier:2026-12-19:Bournemouth:Coventry": {
       "id": "premier:2026-12-19:Bournemouth:Coventry",
@@ -94544,7 +96208,10 @@
           "over": 0.44985526443382984
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "1-1",
+      "brier": 1.109094,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "premier:2026-12-19:Leeds:Fulham": {
       "id": "premier:2026-12-19:Leeds:Fulham",
@@ -94626,7 +96293,10 @@
           "over": 0.568712073562657
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "3-0",
+      "brier": 0.5641280000000001,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "premier:2026-12-19:Man City:Hull": {
       "id": "premier:2026-12-19:Man City:Hull",
@@ -94708,7 +96378,10 @@
           "over": 0.5134700045944731
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-1",
+      "brier": 0.34416599999999997,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "premier:2026-12-19:Liverpool:Spurs": {
       "id": "premier:2026-12-19:Liverpool:Spurs",
@@ -94790,7 +96463,10 @@
           "over": 0.6176870557009356
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-1",
+      "brier": 0.47122500000000006,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "bundesliga:2026-12-19:1. FSV Mainz 05:1. FC Köln": {
       "id": "bundesliga:2026-12-19:1. FSV Mainz 05:1. FC Köln",
@@ -94872,7 +96548,10 @@
           "over": 0.6250442328598257
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "2-2",
+      "brier": 0.9443450000000001,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "bundesliga:2026-12-19:Bayer 04 Leverkusen:Eintracht Frankfurt": {
       "id": "bundesliga:2026-12-19:Bayer 04 Leverkusen:Eintracht Frankfurt",
@@ -94954,7 +96633,10 @@
           "over": 0.6139887475685545
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "4-1",
+      "brier": 0.228805,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "bundesliga:2026-12-19:FC Augsburg:SC Paderborn 07": {
       "id": "bundesliga:2026-12-19:FC Augsburg:SC Paderborn 07",
@@ -95036,7 +96718,10 @@
           "over": 0.544536256782888
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "3-2",
+      "brier": 0.37925600000000004,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "bundesliga:2026-12-19:SV 07 Elversberg:Hamburger SV": {
       "id": "bundesliga:2026-12-19:SV 07 Elversberg:Hamburger SV",
@@ -95118,7 +96803,10 @@
           "over": 0.6340460982019331
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "1-1",
+      "brier": 1.0484779999999998,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "bundesliga:2026-12-19:RB Leipzig:Borussia Dortmund": {
       "id": "bundesliga:2026-12-19:RB Leipzig:Borussia Dortmund",
@@ -95200,7 +96888,10 @@
           "over": 0.7078098676629642
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-0",
+      "brier": 0.23206900000000003,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "nba:espn:401910133": {
       "id": "nba:espn:401910133",
@@ -95522,7 +97213,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "108-119",
+      "brier": 0.357858,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "laliga:2026-12-19:Sevilla FC:R. Racing Club": {
       "id": "laliga:2026-12-19:Sevilla FC:R. Racing Club",
@@ -95599,7 +97293,10 @@
           "over": 0.9098880832670505
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "4-0",
+      "brier": 0.399654,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "laliga:2026-12-19:Valencia CF:RCD Espanyol de Barcelona": {
       "id": "laliga:2026-12-19:Valencia CF:RCD Espanyol de Barcelona",
@@ -95676,7 +97373,10 @@
           "over": 0.7521617663150827
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-2",
+      "brier": 0.6931860000000001,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "laliga:2026-12-19:CA Osasuna:Villarreal CF": {
       "id": "laliga:2026-12-19:CA Osasuna:Villarreal CF",
@@ -95753,7 +97453,10 @@
           "over": 0.7776982502956458
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-3",
+      "brier": 0.468363,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "laliga:2026-12-19:FC Barcelona:Real Sociedad": {
       "id": "laliga:2026-12-19:FC Barcelona:Real Sociedad",
@@ -95830,7 +97533,10 @@
           "over": 0.8961956223183803
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "3-0",
+      "brier": 0.06000799999999998,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "hypermotion:2026-12-19:CD Sabadell:Las Palmas": {
       "id": "hypermotion:2026-12-19:CD Sabadell:Las Palmas",
@@ -95876,7 +97582,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-1",
+      "brier": 0.804619,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "hypermotion:2026-12-19:Ceuta:Eibar": {
       "id": "hypermotion:2026-12-19:Ceuta:Eibar",
@@ -95922,7 +97631,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-2",
+      "brier": 0.32023799999999997,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "hypermotion:2026-12-19:Burgos:Girona": {
       "id": "hypermotion:2026-12-19:Burgos:Girona",
@@ -95968,7 +97680,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "3-1",
+      "brier": 0.6759919999999999,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "hypermotion:2026-12-19:Real Sociedad II:Córdoba": {
       "id": "hypermotion:2026-12-19:Real Sociedad II:Córdoba",
@@ -96014,7 +97729,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "D",
+      "actual": "2-2",
+      "brier": 1.1366180000000001,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "hypermotion:2026-12-19:Almería:Real Valladolid": {
       "id": "hypermotion:2026-12-19:Almería:Real Valladolid",
@@ -96060,7 +97778,10 @@
         }
       ],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-3",
+      "brier": 0.9551180000000001,
+      "gradedAt": "2026-12-20T05:14:53.950Z"
     },
     "bundesliga:2026-12-18:FC Bayern München:SV Werder Bremen": {
       "id": "bundesliga:2026-12-18:FC Bayern München:SV Werder Bremen",
