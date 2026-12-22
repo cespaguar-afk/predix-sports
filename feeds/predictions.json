@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-21T19:48:56.339Z",
+  "fetchedAt": "2026-12-22T00:45:58.590Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -84777,6 +84777,221 @@
       "markets": [],
       "outcome": null
     },
+    "copadelrey:espn:401945485": {
+      "id": "copadelrey:espn:401945485",
+      "league": "copadelrey",
+      "sport": "soccer",
+      "date": "2027-01-07",
+      "home": "Castellón",
+      "away": "Real Betis",
+      "isoTime": "2027-01-07T18:00Z",
+      "predictedAt": "2026-12-22T00:45:58.590Z",
+      "probabilities": {
+        "H": 0.543,
+        "D": 0.232,
+        "A": 0.225
+      },
+      "expectedHome": 1.79,
+      "expectedAway": 1.06,
+      "over25": 0.5431246277780749,
+      "btts": 0.5456586445801425,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.10980770461624685
+        },
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.10311092563407352
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.09818063275742746
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 9.7,
+          "threshold": 8.5,
+          "over": 0.629762476066868
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.7,
+          "threshold": 3.5,
+          "over": 0.686732282250777
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 25.2,
+          "threshold": 23.5,
+          "over": 0.622772221760244
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9,
+          "threshold": 7.5,
+          "over": 0.6804859596586856
+        },
+        {
+          "label": "Remates totales",
+          "expected": 26.3,
+          "threshold": 22.5,
+          "over": 0.7641528204331393
+        }
+      ],
+      "outcome": null
+    },
+    "copadelrey:espn:401945504": {
+      "id": "copadelrey:espn:401945504",
+      "league": "copadelrey",
+      "sport": "soccer",
+      "date": "2027-01-07",
+      "home": "Sporting Gijón",
+      "away": "Barcelona",
+      "isoTime": "2027-01-07T20:00Z",
+      "predictedAt": "2026-12-22T00:45:58.590Z",
+      "probabilities": {
+        "H": 0.429,
+        "D": 0.261,
+        "A": 0.31
+      },
+      "expectedHome": 1.43,
+      "expectedAway": 1.18,
+      "over25": 0.4842660336399499,
+      "btts": 0.5269550186479037,
+      "confidence": "baja",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.12402271232836144
+        },
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.10525520722622989
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.08882793678114756
+        }
+      ],
+      "markets": [],
+      "outcome": null
+    },
+    "copadelrey:espn:401945486": {
+      "id": "copadelrey:espn:401945486",
+      "league": "copadelrey",
+      "sport": "soccer",
+      "date": "2027-01-07",
+      "home": "Tenerife",
+      "away": "Sevilla",
+      "isoTime": "2027-01-07T19:00Z",
+      "predictedAt": "2026-12-22T00:45:58.590Z",
+      "probabilities": {
+        "H": 0.219,
+        "D": 0.232,
+        "A": 0.549
+      },
+      "expectedHome": 1.04,
+      "expectedAway": 1.79,
+      "over25": 0.5381525513601089,
+      "btts": 0.5391782386559041,
+      "confidence": "baja",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.10984358304833632
+        },
+        {
+          "home": 0,
+          "away": 1,
+          "p": 0.1054238356003876
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.09831734555698049
+        }
+      ],
+      "markets": [],
+      "outcome": null
+    },
+    "copadelrey:espn:401945505": {
+      "id": "copadelrey:espn:401945505",
+      "league": "copadelrey",
+      "sport": "soccer",
+      "date": "2027-01-07",
+      "home": "Valencia",
+      "away": "Alavés",
+      "isoTime": "2027-01-07T20:00Z",
+      "predictedAt": "2026-12-22T00:45:58.590Z",
+      "probabilities": {
+        "H": 0.351,
+        "D": 0.237,
+        "A": 0.412
+      },
+      "expectedHome": 1.49,
+      "expectedAway": 1.63,
+      "over25": 0.6025656942086777,
+      "btts": 0.6223609587079498,
+      "confidence": "baja",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.10734026922076326
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.08748291514833638
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.07982191230413062
+        }
+      ],
+      "markets": [],
+      "outcome": null
+    },
     "premier:2027-01-06:Crystal Palace:Chelsea": {
       "id": "premier:2027-01-06:Crystal Palace:Chelsea",
       "league": "premier",
@@ -85395,52 +85610,6 @@
       "markets": [],
       "outcome": null
     },
-    "copadelrey:espn:401945485": {
-      "id": "copadelrey:espn:401945485",
-      "league": "copadelrey",
-      "sport": "soccer",
-      "date": "2027-01-06",
-      "home": "Castellón",
-      "away": "Real Betis",
-      "isoTime": "2027-01-06T20:00Z",
-      "predictedAt": "2026-12-19T05:25:04.655Z",
-      "probabilities": {
-        "H": 0.567,
-        "D": 0.218,
-        "A": 0.215
-      },
-      "expectedHome": 1.95,
-      "expectedAway": 1.12,
-      "over25": 0.5943697578871356,
-      "btts": 0.5796673443075041,
-      "confidence": "media",
-      "headToHead": {
-        "count": 0,
-        "weight": 0,
-        "games": [],
-        "adjustmentHome": 0,
-        "adjustmentAway": 0
-      },
-      "scorelines": [
-        {
-          "home": 1,
-          "away": 1,
-          "p": 0.10110495957442805
-        },
-        {
-          "home": 2,
-          "away": 1,
-          "p": 0.09880767385731704
-        },
-        {
-          "home": 1,
-          "away": 0,
-          "p": 0.08988037672382311
-        }
-      ],
-      "markets": [],
-      "outcome": null
-    },
     "copadelrey:espn:401945482": {
       "id": "copadelrey:espn:401945482",
       "league": "copadelrey",
@@ -85491,20 +85660,20 @@
       "id": "copadelrey:espn:401945503",
       "league": "copadelrey",
       "sport": "soccer",
-      "date": "2027-01-06",
+      "date": "2027-01-05",
       "home": "Rayo Majadahonda",
       "away": "Atlético Madrid",
-      "isoTime": "2027-01-06T20:00Z",
-      "predictedAt": "2026-12-19T05:25:04.655Z",
+      "isoTime": "2027-01-05T20:00Z",
+      "predictedAt": "2026-12-22T00:45:58.590Z",
       "probabilities": {
-        "H": 0.29,
-        "D": 0.241,
-        "A": 0.468
+        "H": 0.292,
+        "D": 0.242,
+        "A": 0.466
       },
       "expectedHome": 1.26,
-      "expectedAway": 1.66,
-      "over25": 0.558438674976594,
-      "btts": 0.5798378258307227,
+      "expectedAway": 1.65,
+      "over25": 0.5562736008062323,
+      "btts": 0.5786367960095602,
       "confidence": "baja",
       "headToHead": {
         "count": 0,
@@ -85517,155 +85686,17 @@
         {
           "home": 1,
           "away": 1,
-          "p": 0.11280786051450854
+          "p": 0.11324805742509085
         },
         {
           "home": 1,
           "away": 2,
-          "p": 0.09368564547211826
+          "p": 0.09346798269113
         },
         {
           "home": 0,
           "away": 1,
-          "p": 0.08966491215184899
-        }
-      ],
-      "markets": [],
-      "outcome": null
-    },
-    "copadelrey:espn:401945504": {
-      "id": "copadelrey:espn:401945504",
-      "league": "copadelrey",
-      "sport": "soccer",
-      "date": "2027-01-06",
-      "home": "Sporting Gijón",
-      "away": "Barcelona",
-      "isoTime": "2027-01-06T20:00Z",
-      "predictedAt": "2026-12-19T05:25:04.655Z",
-      "probabilities": {
-        "H": 0.366,
-        "D": 0.263,
-        "A": 0.372
-      },
-      "expectedHome": 1.3,
-      "expectedAway": 1.32,
-      "over25": 0.486443585675164,
-      "btts": 0.5330443243449754,
-      "confidence": "baja",
-      "headToHead": {
-        "count": 0,
-        "weight": 0,
-        "games": [],
-        "adjustmentHome": 0,
-        "adjustmentAway": 0
-      },
-      "scorelines": [
-        {
-          "home": 1,
-          "away": 1,
-          "p": 0.12495008027500681
-        },
-        {
-          "home": 0,
-          "away": 1,
-          "p": 0.0958719996197726
-        },
-        {
-          "home": 1,
-          "away": 0,
-          "p": 0.09493572468095161
-        }
-      ],
-      "markets": [],
-      "outcome": null
-    },
-    "copadelrey:espn:401945486": {
-      "id": "copadelrey:espn:401945486",
-      "league": "copadelrey",
-      "sport": "soccer",
-      "date": "2027-01-06",
-      "home": "Tenerife",
-      "away": "Sevilla",
-      "isoTime": "2027-01-06T20:00Z",
-      "predictedAt": "2026-12-19T05:25:04.655Z",
-      "probabilities": {
-        "H": 0.216,
-        "D": 0.211,
-        "A": 0.572
-      },
-      "expectedHome": 1.19,
-      "expectedAway": 2.05,
-      "over25": 0.6286544461587943,
-      "btts": 0.6062675532763033,
-      "confidence": "baja",
-      "headToHead": {
-        "count": 0,
-        "weight": 0,
-        "games": [],
-        "adjustmentHome": 0,
-        "adjustmentAway": 0
-      },
-      "scorelines": [
-        {
-          "home": 1,
-          "away": 2,
-          "p": 0.09793021402848436
-        },
-        {
-          "home": 1,
-          "away": 1,
-          "p": 0.09546403623699824
-        },
-        {
-          "home": 0,
-          "away": 2,
-          "p": 0.08231757224205923
-        }
-      ],
-      "markets": [],
-      "outcome": null
-    },
-    "copadelrey:espn:401945505": {
-      "id": "copadelrey:espn:401945505",
-      "league": "copadelrey",
-      "sport": "soccer",
-      "date": "2027-01-06",
-      "home": "Valencia",
-      "away": "Alavés",
-      "isoTime": "2027-01-06T20:00Z",
-      "predictedAt": "2026-12-19T05:25:04.655Z",
-      "probabilities": {
-        "H": 0.348,
-        "D": 0.237,
-        "A": 0.415
-      },
-      "expectedHome": 1.48,
-      "expectedAway": 1.64,
-      "over25": 0.6039188708426723,
-      "btts": 0.6232154096049467,
-      "confidence": "baja",
-      "headToHead": {
-        "count": 0,
-        "weight": 0,
-        "games": [],
-        "adjustmentHome": 0,
-        "adjustmentAway": 0
-      },
-      "scorelines": [
-        {
-          "home": 1,
-          "away": 1,
-          "p": 0.10705810413847562
-        },
-        {
-          "home": 1,
-          "away": 2,
-          "p": 0.08775347121913064
-        },
-        {
-          "home": 2,
-          "away": 1,
-          "p": 0.0794486413262321
+          "p": 0.08995041064188364
         }
       ],
       "markets": [],
