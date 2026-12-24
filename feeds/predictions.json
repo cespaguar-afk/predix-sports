@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-24T00:19:35.066Z",
+  "fetchedAt": "2026-12-24T06:19:29.571Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -44139,6 +44139,176 @@
       "markets": [],
       "outcome": null
     },
+    "premier:2027-02-28:Aston Villa:Chelsea": {
+      "id": "premier:2027-02-28:Aston Villa:Chelsea",
+      "league": "premier",
+      "sport": "soccer",
+      "date": "2027-02-28",
+      "home": "Aston Villa",
+      "away": "Chelsea",
+      "isoTime": null,
+      "predictedAt": "2026-12-24T06:19:29.571Z",
+      "probabilities": {
+        "H": 0.723,
+        "D": 0.151,
+        "A": 0.126
+      },
+      "expectedHome": 2.82,
+      "expectedAway": 1.13,
+      "over25": 0.7540746928269999,
+      "btts": 0.6368776634993661,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-12-21",
+            "home": "Chelsea",
+            "away": "Aston Villa",
+            "homeScore": 0,
+            "awayScore": 2
+          }
+        ],
+        "adjustmentHome": -0.02,
+        "adjustmentAway": -0.03
+      },
+      "scorelines": [
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.08660396143782659
+        },
+        {
+          "home": 3,
+          "away": 1,
+          "p": 0.08129145655217056
+        },
+        {
+          "home": 2,
+          "away": 0,
+          "p": 0.07654545415553626
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.2,
+          "threshold": 8.5,
+          "over": 0.6881201761382041
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 5,
+          "threshold": 3.5,
+          "over": 0.7383259307866126
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 25.3,
+          "threshold": 23.5,
+          "over": 0.627956680262163
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9.3,
+          "threshold": 7.5,
+          "over": 0.714271942363019
+        },
+        {
+          "label": "Remates totales",
+          "expected": 27.9,
+          "threshold": 22.5,
+          "over": 0.8492922847596265
+        }
+      ],
+      "outcome": null
+    },
+    "premier:2027-02-28:Man Utd:Arsenal": {
+      "id": "premier:2027-02-28:Man Utd:Arsenal",
+      "league": "premier",
+      "sport": "soccer",
+      "date": "2027-02-28",
+      "home": "Man Utd",
+      "away": "Arsenal",
+      "isoTime": null,
+      "predictedAt": "2026-12-24T06:19:29.571Z",
+      "probabilities": {
+        "H": 0.206,
+        "D": 0.186,
+        "A": 0.608
+      },
+      "expectedHome": 1.4,
+      "expectedAway": 2.46,
+      "over25": 0.7411515207245866,
+      "btts": 0.6892630132920788,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-12-20",
+            "home": "Arsenal",
+            "away": "Man Utd",
+            "homeScore": 3,
+            "awayScore": 2
+          }
+        ],
+        "adjustmentHome": 0.02,
+        "adjustmentAway": 0.01
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.08919321841817425
+        },
+        {
+          "home": 1,
+          "away": 3,
+          "p": 0.07322829496346611
+        },
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.07242583135167568
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 9.9,
+          "threshold": 8.5,
+          "over": 0.6515940936822568
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.2,
+          "threshold": 3.5,
+          "over": 0.5983656194699445
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 23.7,
+          "threshold": 23.5,
+          "over": 0.5047759990135897
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 10.2,
+          "threshold": 7.5,
+          "over": 0.7945754665726857
+        },
+        {
+          "label": "Remates totales",
+          "expected": 28.9,
+          "threshold": 22.5,
+          "over": 0.8860435769972451
+        }
+      ],
+      "outcome": null
+    },
     "premier:2027-02-27:Aston Villa:Chelsea": {
       "id": "premier:2027-02-27:Aston Villa:Chelsea",
       "league": "premier",
@@ -47080,6 +47250,168 @@
       "markets": [],
       "outcome": null
     },
+    "premier:2027-02-26:Fulham:Leeds": {
+      "id": "premier:2027-02-26:Fulham:Leeds",
+      "league": "premier",
+      "sport": "soccer",
+      "date": "2027-02-26",
+      "home": "Fulham",
+      "away": "Leeds",
+      "isoTime": null,
+      "predictedAt": "2026-12-24T06:19:29.571Z",
+      "probabilities": {
+        "H": 0.171,
+        "D": 0.256,
+        "A": 0.573
+      },
+      "expectedHome": 0.71,
+      "expectedAway": 1.54,
+      "over25": 0.3916049984202429,
+      "btts": 0.4000322599685128,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-12-19",
+            "home": "Leeds",
+            "away": "Fulham",
+            "homeScore": 3,
+            "awayScore": 0
+          }
+        ],
+        "adjustmentHome": -0.02,
+        "adjustmentAway": 0.04
+      },
+      "scorelines": [
+        {
+          "home": 0,
+          "away": 1,
+          "p": 0.16200968687896417
+        },
+        {
+          "home": 0,
+          "away": 2,
+          "p": 0.12495453483480957
+        },
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.11518627950236063
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 9.2,
+          "threshold": 8.5,
+          "over": 0.5678611881839266
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 3.7,
+          "threshold": 3.5,
+          "over": 0.49867986828825406
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 22.4,
+          "threshold": 23.5,
+          "over": 0.3985132233154388
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 8.4,
+          "threshold": 7.5,
+          "over": 0.5980097582698696
+        },
+        {
+          "label": "Remates totales",
+          "expected": 25.8,
+          "threshold": 22.5,
+          "over": 0.7360036703320747
+        }
+      ],
+      "outcome": null
+    },
+    "premier:2027-02-22:Brighton:Spurs": {
+      "id": "premier:2027-02-22:Brighton:Spurs",
+      "league": "premier",
+      "sport": "soccer",
+      "date": "2027-02-22",
+      "home": "Brighton",
+      "away": "Spurs",
+      "isoTime": null,
+      "predictedAt": "2026-12-24T06:19:29.571Z",
+      "probabilities": {
+        "H": 0.546,
+        "D": 0.277,
+        "A": 0.177
+      },
+      "expectedHome": 1.39,
+      "expectedAway": 0.66,
+      "over25": 0.33712995967629317,
+      "btts": 0.36299484168253243,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.17885959414611596
+        },
+        {
+          "home": 0,
+          "away": 0,
+          "p": 0.1286037879269798
+        },
+        {
+          "home": 2,
+          "away": 0,
+          "p": 0.1243771856715349
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10,
+          "threshold": 8.5,
+          "over": 0.6700807107672127
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.2,
+          "threshold": 3.5,
+          "over": 0.6126751623765325
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 23.2,
+          "threshold": 23.5,
+          "over": 0.4635274472150682
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9,
+          "threshold": 7.5,
+          "over": 0.6786468636561533
+        },
+        {
+          "label": "Remates totales",
+          "expected": 28.4,
+          "threshold": 22.5,
+          "over": 0.8684256563724078
+        }
+      ],
+      "outcome": null
+    },
     "laliga:2027-02-21:Athletic Club:Celta": {
       "id": "laliga:2027-02-21:Athletic Club:Celta",
       "league": "laliga",
@@ -48580,6 +48912,160 @@
           "expected": 30.9,
           "threshold": 22.5,
           "over": 0.9404412510526097
+        }
+      ],
+      "outcome": null
+    },
+    "premier:2027-02-21:Liverpool:Hull": {
+      "id": "premier:2027-02-21:Liverpool:Hull",
+      "league": "premier",
+      "sport": "soccer",
+      "date": "2027-02-21",
+      "home": "Liverpool",
+      "away": "Hull",
+      "isoTime": null,
+      "predictedAt": "2026-12-24T06:19:29.571Z",
+      "probabilities": {
+        "H": 0.412,
+        "D": 0.28,
+        "A": 0.308
+      },
+      "expectedHome": 1.27,
+      "expectedAway": 1.06,
+      "over25": 0.411520865875236,
+      "btts": 0.46962636543991704,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.13098279648519884
+        },
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.1237778099498726
+        },
+        {
+          "home": 0,
+          "away": 1,
+          "p": 0.10310741220166848
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 11.2,
+          "threshold": 8.5,
+          "over": 0.7838860660781715
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.4,
+          "threshold": 3.5,
+          "over": 0.6459536800261931
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 22.7,
+          "threshold": 23.5,
+          "over": 0.4188593684147285
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9.7,
+          "threshold": 7.5,
+          "over": 0.7535262923371582
+        },
+        {
+          "label": "Remates totales",
+          "expected": 30.1,
+          "threshold": 22.5,
+          "over": 0.9226716574239615
+        }
+      ],
+      "outcome": null
+    },
+    "premier:2027-02-21:Nott'm Forest:Man Utd": {
+      "id": "premier:2027-02-21:Nott'm Forest:Man Utd",
+      "league": "premier",
+      "sport": "soccer",
+      "date": "2027-02-21",
+      "home": "Nott'm Forest",
+      "away": "Man Utd",
+      "isoTime": null,
+      "predictedAt": "2026-12-24T06:19:29.571Z",
+      "probabilities": {
+        "H": 0.637,
+        "D": 0.188,
+        "A": 0.175
+      },
+      "expectedHome": 2.33,
+      "expectedAway": 1.15,
+      "over25": 0.6756749983285457,
+      "btts": 0.617165584207639,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.0961530638316596
+        },
+        {
+          "home": 2,
+          "away": 0,
+          "p": 0.08354315832594833
+        },
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.08252262569911198
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 9.2,
+          "threshold": 8.5,
+          "over": 0.5714858102339765
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.1,
+          "threshold": 3.5,
+          "over": 0.5811789678032333
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 24.2,
+          "threshold": 23.5,
+          "over": 0.5392845760932232
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9.5,
+          "threshold": 7.5,
+          "over": 0.7287214872681214
+        },
+        {
+          "label": "Remates totales",
+          "expected": 28.6,
+          "threshold": 22.5,
+          "over": 0.8755485090629288
         }
       ],
       "outcome": null
@@ -56146,6 +56632,83 @@
       "markets": [],
       "outcome": null
     },
+    "premier:2027-02-11:Ipswich:Arsenal": {
+      "id": "premier:2027-02-11:Ipswich:Arsenal",
+      "league": "premier",
+      "sport": "soccer",
+      "date": "2027-02-11",
+      "home": "Ipswich",
+      "away": "Arsenal",
+      "isoTime": null,
+      "predictedAt": "2026-12-24T06:19:29.571Z",
+      "probabilities": {
+        "H": 0.123,
+        "D": 0.169,
+        "A": 0.707
+      },
+      "expectedHome": 0.92,
+      "expectedAway": 2.44,
+      "over25": 0.652851323645406,
+      "btts": 0.5498406977093043,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 0,
+          "away": 2,
+          "p": 0.10317866769382711
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.09515193483092327
+        },
+        {
+          "home": 0,
+          "away": 1,
+          "p": 0.08458296918716895
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 9.7,
+          "threshold": 8.5,
+          "over": 0.6282642002025121
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.3,
+          "threshold": 3.5,
+          "over": 0.6235289926130597
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 23.1,
+          "threshold": 23.5,
+          "over": 0.4490331606693392
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9,
+          "threshold": 7.5,
+          "over": 0.6762162343545011
+        },
+        {
+          "label": "Remates totales",
+          "expected": 27.5,
+          "threshold": 22.5,
+          "over": 0.8301010046786117
+        }
+      ],
+      "outcome": null
+    },
     "premier:2027-02-10:Aston Villa:Bournemouth": {
       "id": "premier:2027-02-10:Aston Villa:Bournemouth",
       "league": "premier",
@@ -57581,6 +58144,314 @@
       },
       "scorelines": [],
       "markets": [],
+      "outcome": null
+    },
+    "premier:2027-02-09:Aston Villa:Bournemouth": {
+      "id": "premier:2027-02-09:Aston Villa:Bournemouth",
+      "league": "premier",
+      "sport": "soccer",
+      "date": "2027-02-09",
+      "home": "Aston Villa",
+      "away": "Bournemouth",
+      "isoTime": null,
+      "predictedAt": "2026-12-24T06:19:29.571Z",
+      "probabilities": {
+        "H": 0.675,
+        "D": 0.182,
+        "A": 0.143
+      },
+      "expectedHome": 2.31,
+      "expectedAway": 0.97,
+      "over25": 0.6357880411620629,
+      "btts": 0.5578571302572041,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 2,
+          "away": 0,
+          "p": 0.10081661399187837
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.09736165839145908
+        },
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.08726587406097165
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.5,
+          "threshold": 8.5,
+          "over": 0.7243491648452263
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.2,
+          "threshold": 3.5,
+          "over": 0.5976557180780778
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 24.2,
+          "threshold": 23.5,
+          "over": 0.5409675139989911
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9.1,
+          "threshold": 7.5,
+          "over": 0.6898792097126821
+        },
+        {
+          "label": "Remates totales",
+          "expected": 28.5,
+          "threshold": 22.5,
+          "over": 0.8711717645306227
+        }
+      ],
+      "outcome": null
+    },
+    "premier:2027-02-09:Crystal Palace:Brentford": {
+      "id": "premier:2027-02-09:Crystal Palace:Brentford",
+      "league": "premier",
+      "sport": "soccer",
+      "date": "2027-02-09",
+      "home": "Crystal Palace",
+      "away": "Brentford",
+      "isoTime": null,
+      "predictedAt": "2026-12-24T06:19:29.571Z",
+      "probabilities": {
+        "H": 0.329,
+        "D": 0.216,
+        "A": 0.455
+      },
+      "expectedHome": 1.66,
+      "expectedAway": 1.97,
+      "over25": 0.7022059835109641,
+      "btts": 0.6966212142747313,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.08677767378226929
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.0854727632925797
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.07194849728449525
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.2,
+          "threshold": 8.5,
+          "over": 0.6932398107714909
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 3.9,
+          "threshold": 3.5,
+          "over": 0.5509449190922755
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 22.4,
+          "threshold": 23.5,
+          "over": 0.3953083475558167
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9.9,
+          "threshold": 7.5,
+          "over": 0.7693491146144233
+        },
+        {
+          "label": "Remates totales",
+          "expected": 29.2,
+          "threshold": 22.5,
+          "over": 0.8954669430146294
+        }
+      ],
+      "outcome": null
+    },
+    "premier:2027-02-09:Hull:Sunderland": {
+      "id": "premier:2027-02-09:Hull:Sunderland",
+      "league": "premier",
+      "sport": "soccer",
+      "date": "2027-02-09",
+      "home": "Hull",
+      "away": "Sunderland",
+      "isoTime": null,
+      "predictedAt": "2026-12-24T06:19:29.571Z",
+      "probabilities": {
+        "H": 0.558,
+        "D": 0.246,
+        "A": 0.196
+      },
+      "expectedHome": 1.64,
+      "expectedAway": 0.86,
+      "over25": 0.4549142673642733,
+      "btts": 0.46405737401580016,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.13499833411030354
+        },
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.11590416172586678
+        },
+        {
+          "home": 2,
+          "away": 0,
+          "p": 0.11046115230771457
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.1,
+          "threshold": 8.5,
+          "over": 0.6825466757000677
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.3,
+          "threshold": 3.5,
+          "over": 0.621400824521142
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 23.6,
+          "threshold": 23.5,
+          "over": 0.4978188555618629
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 8.8,
+          "threshold": 7.5,
+          "over": 0.6558224712618631
+        },
+        {
+          "label": "Remates totales",
+          "expected": 27.2,
+          "threshold": 22.5,
+          "over": 0.8141556512922852
+        }
+      ],
+      "outcome": null
+    },
+    "premier:2027-02-09:Man Utd:Brighton": {
+      "id": "premier:2027-02-09:Man Utd:Brighton",
+      "league": "premier",
+      "sport": "soccer",
+      "date": "2027-02-09",
+      "home": "Man Utd",
+      "away": "Brighton",
+      "isoTime": null,
+      "predictedAt": "2026-12-24T06:19:29.571Z",
+      "probabilities": {
+        "H": 0.177,
+        "D": 0.215,
+        "A": 0.608
+      },
+      "expectedHome": 0.94,
+      "expectedAway": 1.95,
+      "over25": 0.5517393483595194,
+      "btts": 0.5234776774481126,
+      "confidence": "media",
+      "headToHead": {
+        "count": 0,
+        "weight": 0,
+        "games": [],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 0,
+          "away": 1,
+          "p": 0.10819041323026454
+        },
+        {
+          "home": 0,
+          "away": 2,
+          "p": 0.10531644613730368
+        },
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.1020468758823747
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 9.8,
+          "threshold": 8.5,
+          "over": 0.6436253135631755
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4,
+          "threshold": 3.5,
+          "over": 0.5582787526787207
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 22.8,
+          "threshold": 23.5,
+          "over": 0.425412518909403
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 10,
+          "threshold": 7.5,
+          "over": 0.7783461165502709
+        },
+        {
+          "label": "Remates totales",
+          "expected": 29.6,
+          "threshold": 22.5,
+          "over": 0.9070693905201663
+        }
+      ],
       "outcome": null
     },
     "nba:espn:401910518": {
@@ -59295,6 +60166,261 @@
           "expected": 31.3,
           "threshold": 22.5,
           "over": 0.9471389232586825
+        }
+      ],
+      "outcome": null
+    },
+    "premier:2027-02-07:Everton:Newcastle": {
+      "id": "premier:2027-02-07:Everton:Newcastle",
+      "league": "premier",
+      "sport": "soccer",
+      "date": "2027-02-07",
+      "home": "Everton",
+      "away": "Newcastle",
+      "isoTime": null,
+      "predictedAt": "2026-12-24T06:19:29.571Z",
+      "probabilities": {
+        "H": 0.203,
+        "D": 0.231,
+        "A": 0.566
+      },
+      "expectedHome": 0.98,
+      "expectedAway": 1.8,
+      "over25": 0.5241713526292557,
+      "btts": 0.5202144319389007,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-02",
+            "home": "Newcastle",
+            "away": "Everton",
+            "homeScore": 0,
+            "awayScore": 1
+          }
+        ],
+        "adjustmentHome": 0,
+        "adjustmentAway": -0.05
+      },
+      "scorelines": [
+        {
+          "home": 0,
+          "away": 1,
+          "p": 0.11215543149445832
+        },
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.10963088271331448
+        },
+        {
+          "home": 0,
+          "away": 2,
+          "p": 0.10070816097917402
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.1,
+          "threshold": 8.5,
+          "over": 0.6740405548002044
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.4,
+          "threshold": 3.5,
+          "over": 0.6416877952956037
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 22.5,
+          "threshold": 23.5,
+          "over": 0.40037973333518784
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 8.7,
+          "threshold": 7.5,
+          "over": 0.6363959565747273
+        },
+        {
+          "label": "Remates totales",
+          "expected": 28.5,
+          "threshold": 22.5,
+          "over": 0.8726901654358249
+        }
+      ],
+      "outcome": null
+    },
+    "premier:2027-02-07:Fulham:Man City": {
+      "id": "premier:2027-02-07:Fulham:Man City",
+      "league": "premier",
+      "sport": "soccer",
+      "date": "2027-02-07",
+      "home": "Fulham",
+      "away": "Man City",
+      "isoTime": null,
+      "predictedAt": "2026-12-24T06:19:29.571Z",
+      "probabilities": {
+        "H": 0.284,
+        "D": 0.247,
+        "A": 0.468
+      },
+      "expectedHome": 1.19,
+      "expectedAway": 1.6,
+      "over25": 0.5282881831977169,
+      "btts": 0.5554920917982289,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-21",
+            "home": "Man City",
+            "away": "Fulham",
+            "homeScore": 1,
+            "awayScore": 1
+          }
+        ],
+        "adjustmentHome": 0,
+        "adjustmentAway": -0.02
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.11695008443847649
+        },
+        {
+          "home": 0,
+          "away": 1,
+          "p": 0.09818624131303398
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.09352705361193862
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.2,
+          "threshold": 8.5,
+          "over": 0.6882328129279174
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4,
+          "threshold": 3.5,
+          "over": 0.5615195025241639
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 22.9,
+          "threshold": 23.5,
+          "over": 0.43967401882015356
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 8.8,
+          "threshold": 7.5,
+          "over": 0.6499270200084933
+        },
+        {
+          "label": "Remates totales",
+          "expected": 26.4,
+          "threshold": 22.5,
+          "over": 0.7723488118510524
+        }
+      ],
+      "outcome": null
+    },
+    "premier:2027-02-07:Arsenal:Liverpool": {
+      "id": "premier:2027-02-07:Arsenal:Liverpool",
+      "league": "premier",
+      "sport": "soccer",
+      "date": "2027-02-07",
+      "home": "Arsenal",
+      "away": "Liverpool",
+      "isoTime": null,
+      "predictedAt": "2026-12-24T06:19:29.571Z",
+      "probabilities": {
+        "H": 0.506,
+        "D": 0.245,
+        "A": 0.249
+      },
+      "expectedHome": 1.65,
+      "expectedAway": 1.08,
+      "over25": 0.5139668497238702,
+      "btts": 0.5340156095465192,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-01",
+            "home": "Liverpool",
+            "away": "Arsenal",
+            "homeScore": 0,
+            "awayScore": 1
+          }
+        ],
+        "adjustmentHome": -0.02,
+        "adjustmentAway": -0.03
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.11624527276044752
+        },
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.10743163671007537
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.09584870464652755
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.5,
+          "threshold": 8.5,
+          "over": 0.7188126412348929
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 4.3,
+          "threshold": 3.5,
+          "over": 0.630278477427346
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 23.5,
+          "threshold": 23.5,
+          "over": 0.48526707856672613
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9.5,
+          "threshold": 7.5,
+          "over": 0.73011008949658
+        },
+        {
+          "label": "Remates totales",
+          "expected": 29.9,
+          "threshold": 22.5,
+          "over": 0.9154883522804467
         }
       ],
       "outcome": null
@@ -62439,6 +63565,91 @@
           "expected": 32.3,
           "threshold": 22.5,
           "over": 0.9641859145360784
+        }
+      ],
+      "outcome": null
+    },
+    "premier:2027-02-05:Leeds:Bournemouth": {
+      "id": "premier:2027-02-05:Leeds:Bournemouth",
+      "league": "premier",
+      "sport": "soccer",
+      "date": "2027-02-05",
+      "home": "Leeds",
+      "away": "Bournemouth",
+      "isoTime": null,
+      "predictedAt": "2026-12-24T06:19:29.571Z",
+      "probabilities": {
+        "H": 0.565,
+        "D": 0.255,
+        "A": 0.18
+      },
+      "expectedHome": 1.56,
+      "expectedAway": 0.75,
+      "over25": 0.4062703598840245,
+      "btts": 0.41731535145399434,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-31",
+            "home": "Bournemouth",
+            "away": "Leeds",
+            "homeScore": 2,
+            "awayScore": 0
+          }
+        ],
+        "adjustmentHome": -0.04,
+        "adjustmentAway": 0.03
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.1546527378591086
+        },
+        {
+          "home": 2,
+          "away": 0,
+          "p": 0.12032241152879522
+        },
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.11640397225688164
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 9.8,
+          "threshold": 8.5,
+          "over": 0.6386204849742128
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 3.5,
+          "threshold": 3.5,
+          "over": 0.4640692374805342
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 23,
+          "threshold": 23.5,
+          "over": 0.4483403215756202
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 8.5,
+          "threshold": 7.5,
+          "over": 0.6199134033005427
+        },
+        {
+          "label": "Remates totales",
+          "expected": 26.7,
+          "threshold": 22.5,
+          "over": 0.7892223502039086
         }
       ],
       "outcome": null
@@ -93155,7 +94366,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "129-102",
+      "brier": 0.504008,
+      "gradedAt": "2026-12-24T06:19:29.571Z"
     },
     "nba:espn:401910173": {
       "id": "nba:espn:401910173",
@@ -93177,7 +94391,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "114-129",
+      "brier": 0.786258,
+      "gradedAt": "2026-12-24T06:19:29.571Z"
     },
     "nba:espn:401910174": {
       "id": "nba:espn:401910174",
@@ -93199,7 +94416,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "112-125",
+      "brier": 0.43245,
+      "gradedAt": "2026-12-24T06:19:29.571Z"
     },
     "nba:espn:401910175": {
       "id": "nba:espn:401910175",
@@ -93221,7 +94441,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "107-104",
+      "brier": 0.30732800000000005,
+      "gradedAt": "2026-12-24T06:19:29.571Z"
     },
     "nba:espn:401910176": {
       "id": "nba:espn:401910176",
@@ -93243,7 +94466,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "90-94",
+      "brier": 0.37497800000000003,
+      "gradedAt": "2026-12-24T06:19:29.571Z"
     },
     "nba:espn:401910177": {
       "id": "nba:espn:401910177",
@@ -93265,7 +94491,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "110-143",
+      "brier": 0.763848,
+      "gradedAt": "2026-12-24T06:19:29.571Z"
     },
     "nba:espn:401910178": {
       "id": "nba:espn:401910178",
@@ -93287,7 +94516,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "114-127",
+      "brier": 0.9716180000000001,
+      "gradedAt": "2026-12-24T06:19:29.571Z"
     },
     "nba:espn:401910179": {
       "id": "nba:espn:401910179",
@@ -93309,7 +94541,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "97-124",
+      "brier": 0.45888199999999996,
+      "gradedAt": "2026-12-24T06:19:29.571Z"
     },
     "nba:espn:401910180": {
       "id": "nba:espn:401910180",
@@ -93331,7 +94566,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "141-104",
+      "brier": 0.349448,
+      "gradedAt": "2026-12-24T06:19:29.571Z"
     },
     "nba:espn:401910181": {
       "id": "nba:espn:401910181",
@@ -93353,7 +94591,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "96-104",
+      "brier": 0.26644999999999996,
+      "gradedAt": "2026-12-24T06:19:29.571Z"
     },
     "nba:espn:401910182": {
       "id": "nba:espn:401910182",
@@ -93375,7 +94616,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "98-108",
+      "brier": 0.34611200000000003,
+      "gradedAt": "2026-12-24T06:19:29.571Z"
     },
     "nba:espn:401910183": {
       "id": "nba:espn:401910183",
@@ -93397,7 +94641,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "82-111",
+      "brier": 0.5918720000000001,
+      "gradedAt": "2026-12-24T06:19:29.571Z"
     },
     "nba:espn:401910184": {
       "id": "nba:espn:401910184",
@@ -93419,7 +94666,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "110-132",
+      "brier": 0.6962,
+      "gradedAt": "2026-12-24T06:19:29.571Z"
     },
     "nba:espn:401910185": {
       "id": "nba:espn:401910185",
@@ -93441,7 +94691,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "111-117",
+      "brier": 0.34777800000000003,
+      "gradedAt": "2026-12-24T06:19:29.571Z"
     },
     "nba:espn:401910186": {
       "id": "nba:espn:401910186",
@@ -93463,7 +94716,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "114-109",
+      "brier": 0.682112,
+      "gradedAt": "2026-12-24T06:19:29.571Z"
     },
     "nba:espn:401910169": {
       "id": "nba:espn:401910169",
