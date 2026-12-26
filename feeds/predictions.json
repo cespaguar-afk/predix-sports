@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-26T05:50:25.560Z",
+  "fetchedAt": "2026-12-26T06:08:42.034Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -94168,7 +94168,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "107-114",
+      "brier": 0.6985619999999999,
+      "gradedAt": "2026-12-26T06:08:42.034Z"
     },
     "nba:espn:401909101": {
       "id": "nba:espn:401909101",
@@ -94190,7 +94193,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "108-116",
+      "brier": 0.763848,
+      "gradedAt": "2026-12-26T06:08:42.034Z"
     },
     "nba:espn:401910187": {
       "id": "nba:espn:401910187",
@@ -94300,7 +94306,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "91-93",
+      "brier": 0.5428820000000001,
+      "gradedAt": "2026-12-26T06:08:42.034Z"
     },
     "nba:espn:401909098": {
       "id": "nba:espn:401909098",
@@ -94322,7 +94331,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "131-85",
+      "brier": 0.229842,
+      "gradedAt": "2026-12-26T06:08:42.034Z"
     },
     "nba:espn:401909099": {
       "id": "nba:espn:401909099",
@@ -94344,7 +94356,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "104-126",
+      "brier": 0.78125,
+      "gradedAt": "2026-12-26T06:08:42.034Z"
     },
     "nba:espn:401910172": {
       "id": "nba:espn:401910172",
