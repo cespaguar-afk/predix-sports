@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-27T05:41:32.210Z",
+  "fetchedAt": "2026-12-27T05:57:09.995Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -93374,7 +93374,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "94-84",
+      "brier": 0.401408,
+      "gradedAt": "2026-12-27T05:57:09.995Z"
     },
     "nba:espn:401910192": {
       "id": "nba:espn:401910192",
@@ -93396,7 +93399,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "106-115",
+      "brier": 0.331298,
+      "gradedAt": "2026-12-27T05:57:09.995Z"
     },
     "nba:espn:401910193": {
       "id": "nba:espn:401910193",
@@ -93418,7 +93424,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "117-109",
+      "brier": 0.294912,
+      "gradedAt": "2026-12-27T05:57:09.995Z"
     },
     "nba:espn:401910194": {
       "id": "nba:espn:401910194",
@@ -93440,7 +93449,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "100-122",
+      "brier": 0.466578,
+      "gradedAt": "2026-12-27T05:57:09.995Z"
     },
     "nba:espn:401910195": {
       "id": "nba:espn:401910195",
@@ -93654,7 +93666,10 @@
           "over": 0.5057000702654295
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-0",
+      "brier": 0.47064200000000006,
+      "gradedAt": "2026-12-27T05:57:09.995Z"
     },
     "premier:2026-12-26:Everton:Sunderland": {
       "id": "premier:2026-12-26:Everton:Sunderland",
@@ -93736,7 +93751,10 @@
           "over": 0.4588158598015504
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-2",
+      "brier": 1.090293,
+      "gradedAt": "2026-12-27T05:57:09.995Z"
     },
     "premier:2026-12-26:Fulham:Brighton": {
       "id": "premier:2026-12-26:Fulham:Brighton",
@@ -93818,7 +93836,10 @@
           "over": 0.6083313661414821
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-4",
+      "brier": 0.355082,
+      "gradedAt": "2026-12-27T05:57:09.995Z"
     },
     "premier:2026-12-26:Ipswich:Brentford": {
       "id": "premier:2026-12-26:Ipswich:Brentford",
@@ -93900,7 +93921,10 @@
           "over": 0.47699410561233435
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "0-0",
+      "brier": 0.8574320000000001,
+      "gradedAt": "2026-12-27T05:57:09.995Z"
     },
     "premier:2026-12-26:Spurs:Bournemouth": {
       "id": "premier:2026-12-26:Spurs:Bournemouth",
@@ -93982,7 +94006,10 @@
           "over": 0.619916812532602
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "1-0",
+      "brier": 0.539214,
+      "gradedAt": "2026-12-27T05:57:09.995Z"
     },
     "premier:2026-12-26:Hull:Liverpool": {
       "id": "premier:2026-12-26:Hull:Liverpool",
@@ -94064,7 +94091,10 @@
           "over": 0.4857005799686819
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "1-1",
+      "brier": 0.7617260000000001,
+      "gradedAt": "2026-12-27T05:57:09.995Z"
     },
     "premier:2026-12-26:Newcastle:Man City": {
       "id": "premier:2026-12-26:Newcastle:Man City",
@@ -94146,7 +94176,10 @@
           "over": 0.5305652258736353
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-2",
+      "brier": 0.598538,
+      "gradedAt": "2026-12-27T05:57:09.995Z"
     },
     "nba:espn:401909100": {
       "id": "nba:espn:401909100",
@@ -94243,7 +94276,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "107-111",
+      "brier": 0.816642,
+      "gradedAt": "2026-12-27T05:57:09.995Z"
     },
     "nba:espn:401910189": {
       "id": "nba:espn:401910189",
@@ -94265,7 +94301,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "A",
+      "actual": "114-118",
+      "brier": 0.44745799999999997,
+      "gradedAt": "2026-12-27T05:57:09.995Z"
     },
     "nba:espn:401910190": {
       "id": "nba:espn:401910190",
@@ -94287,7 +94326,10 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
-      "outcome": null
+      "outcome": "H",
+      "actual": "113-110",
+      "brier": 0.262088,
+      "gradedAt": "2026-12-27T05:57:09.995Z"
     },
     "nba:espn:401909097": {
       "id": "nba:espn:401909097",
