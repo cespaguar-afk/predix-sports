@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "fetchedAt": "2026-12-31T17:53:26.937Z",
+  "fetchedAt": "2026-12-31T19:57:45.477Z",
   "description": "Pronósticos conservados ANTES del inicio de partidos",
   "snapshots": {
     "laliga:2027-05-30:Athletic Club:Rayo Vallecano": {
@@ -76945,6 +76945,91 @@
       ],
       "outcome": null
     },
+    "hypermotion:2027-01-18:Eibar:RC Celta Fortuna": {
+      "id": "hypermotion:2027-01-18:Eibar:RC Celta Fortuna",
+      "league": "hypermotion",
+      "sport": "soccer",
+      "date": "2027-01-18",
+      "home": "Eibar",
+      "away": "RC Celta Fortuna",
+      "isoTime": null,
+      "predictedAt": "2026-12-31T19:57:45.477Z",
+      "probabilities": {
+        "H": 0.604,
+        "D": 0.249,
+        "A": 0.147
+      },
+      "expectedHome": 1.59,
+      "expectedAway": 0.64,
+      "over25": 0.3832329838756364,
+      "btts": 0.3743755542883378,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-09-14",
+            "home": "RC Celta Fortuna",
+            "away": "Eibar",
+            "homeScore": 0,
+            "awayScore": 4
+          }
+        ],
+        "adjustmentHome": 0.06,
+        "adjustmentAway": -0.02
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.1718594592390575
+        },
+        {
+          "home": 2,
+          "away": 0,
+          "p": 0.1362719262285218
+        },
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.10936238203726618
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.2,
+          "threshold": 8.5,
+          "over": 0.685517846579909
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 5.2,
+          "threshold": 3.5,
+          "over": 0.756990318498903
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 26.6,
+          "threshold": 23.5,
+          "over": 0.7165363997790661
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 8.4,
+          "threshold": 7.5,
+          "over": 0.606311120114505
+        },
+        {
+          "label": "Remates totales",
+          "expected": 26.5,
+          "threshold": 22.5,
+          "over": 0.7759640822335757
+        }
+      ],
+      "outcome": null
+    },
     "laliga:2027-01-17:Atlético de Madrid:Real Sociedad": {
       "id": "laliga:2027-01-17:Atlético de Madrid:Real Sociedad",
       "league": "laliga",
@@ -80960,6 +81045,346 @@
       "markets": [],
       "outcome": null
     },
+    "hypermotion:2027-01-16:Real Valladolid:Ceuta": {
+      "id": "hypermotion:2027-01-16:Real Valladolid:Ceuta",
+      "league": "hypermotion",
+      "sport": "soccer",
+      "date": "2027-01-16",
+      "home": "Real Valladolid",
+      "away": "Ceuta",
+      "isoTime": null,
+      "predictedAt": "2026-12-31T19:57:45.477Z",
+      "probabilities": {
+        "H": 0.742,
+        "D": 0.152,
+        "A": 0.106
+      },
+      "expectedHome": 2.65,
+      "expectedAway": 0.91,
+      "over25": 0.6900701209127299,
+      "btts": 0.5567117524972388,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-09-20",
+            "home": "Ceuta",
+            "away": "Real Valladolid",
+            "homeScore": 1,
+            "awayScore": 1
+          }
+        ],
+        "adjustmentHome": -0.04,
+        "adjustmentAway": 0
+      },
+      "scorelines": [
+        {
+          "home": 2,
+          "away": 0,
+          "p": 0.09953062637309396
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.09101108495122383
+        },
+        {
+          "home": 3,
+          "away": 0,
+          "p": 0.08776695063101972
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.6,
+          "threshold": 8.5,
+          "over": 0.7336195229720655
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 5.6,
+          "threshold": 3.5,
+          "over": 0.8114924556517142
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 29.6,
+          "threshold": 23.5,
+          "over": 0.8724903902900363
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 9.4,
+          "threshold": 7.5,
+          "over": 0.7213549922371039
+        },
+        {
+          "label": "Remates totales",
+          "expected": 27.1,
+          "threshold": 22.5,
+          "over": 0.8102829408575754
+        }
+      ],
+      "outcome": null
+    },
+    "hypermotion:2027-01-16:Córdoba:CD Sabadell": {
+      "id": "hypermotion:2027-01-16:Córdoba:CD Sabadell",
+      "league": "hypermotion",
+      "sport": "soccer",
+      "date": "2027-01-16",
+      "home": "Córdoba",
+      "away": "CD Sabadell",
+      "isoTime": null,
+      "predictedAt": "2026-12-31T19:57:45.477Z",
+      "probabilities": {
+        "H": 0.572,
+        "D": 0.219,
+        "A": 0.21
+      },
+      "expectedHome": 1.94,
+      "expectedAway": 1.09,
+      "over25": 0.5844341166082773,
+      "btts": 0.5691607860960616,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-09-07",
+            "home": "CD Sabadell",
+            "away": "Córdoba",
+            "homeScore": 3,
+            "awayScore": 2
+          }
+        ],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0.05
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.10203632526723883
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.09909476356189782
+        },
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.09344967744933766
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10,
+          "threshold": 8.5,
+          "over": 0.661966828027044
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 5.2,
+          "threshold": 3.5,
+          "over": 0.7619865185520939
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 28.7,
+          "threshold": 23.5,
+          "over": 0.8346111657724303
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 8.8,
+          "threshold": 7.5,
+          "over": 0.6461610375857099
+        },
+        {
+          "label": "Remates totales",
+          "expected": 25.9,
+          "threshold": 22.5,
+          "over": 0.7415191036369045
+        }
+      ],
+      "outcome": null
+    },
+    "hypermotion:2027-01-16:Las Palmas:Girona": {
+      "id": "hypermotion:2027-01-16:Las Palmas:Girona",
+      "league": "hypermotion",
+      "sport": "soccer",
+      "date": "2027-01-16",
+      "home": "Las Palmas",
+      "away": "Girona",
+      "isoTime": null,
+      "predictedAt": "2026-12-31T19:57:45.477Z",
+      "probabilities": {
+        "H": 0.439,
+        "D": 0.242,
+        "A": 0.319
+      },
+      "expectedHome": 1.62,
+      "expectedAway": 1.35,
+      "over25": 0.5708395265177768,
+      "btts": 0.5947058809100232,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-08-29",
+            "home": "Girona",
+            "away": "Las Palmas",
+            "homeScore": 5,
+            "awayScore": 2
+          }
+        ],
+        "adjustmentHome": 0.01,
+        "adjustmentAway": 0.09
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.11205890086080503
+        },
+        {
+          "home": 2,
+          "away": 1,
+          "p": 0.09093134414831115
+        },
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.08297289782259692
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 9.1,
+          "threshold": 8.5,
+          "over": 0.5553392130953185
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 5.7,
+          "threshold": 3.5,
+          "over": 0.8219275471264762
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 28.9,
+          "threshold": 23.5,
+          "over": 0.8412031159173988
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 8.5,
+          "threshold": 7.5,
+          "over": 0.6203949267346087
+        },
+        {
+          "label": "Remates totales",
+          "expected": 26.2,
+          "threshold": 22.5,
+          "over": 0.7588252050755583
+        }
+      ],
+      "outcome": null
+    },
+    "hypermotion:2027-01-16:Eldense:Albacete": {
+      "id": "hypermotion:2027-01-16:Eldense:Albacete",
+      "league": "hypermotion",
+      "sport": "soccer",
+      "date": "2027-01-16",
+      "home": "Eldense",
+      "away": "Albacete",
+      "isoTime": null,
+      "predictedAt": "2026-12-31T19:57:45.477Z",
+      "probabilities": {
+        "H": 0.356,
+        "D": 0.253,
+        "A": 0.391
+      },
+      "expectedHome": 1.36,
+      "expectedAway": 1.43,
+      "over25": 0.5281011683221803,
+      "btts": 0.565335484687184,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-10-25",
+            "home": "Albacete",
+            "away": "Eldense",
+            "homeScore": 2,
+            "awayScore": 0
+          }
+        ],
+        "adjustmentHome": -0.03,
+        "adjustmentAway": 0.01
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.11944263194639465
+        },
+        {
+          "home": 0,
+          "away": 1,
+          "p": 0.08808365190874134
+        },
+        {
+          "home": 1,
+          "away": 2,
+          "p": 0.08562507315774198
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 10.2,
+          "threshold": 8.5,
+          "over": 0.6918095324565786
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 5.6,
+          "threshold": 3.5,
+          "over": 0.8059359056008433
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 28.1,
+          "threshold": 23.5,
+          "over": 0.8056666865870485
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 8.2,
+          "threshold": 7.5,
+          "over": 0.5762246387443333
+        },
+        {
+          "label": "Remates totales",
+          "expected": 26,
+          "threshold": 22.5,
+          "over": 0.7505108090957822
+        }
+      ],
+      "outcome": null
+    },
     "bundesliga:2027-01-15:VfB Stuttgart:1. FSV Mainz 05": {
       "id": "bundesliga:2027-01-15:VfB Stuttgart:1. FSV Mainz 05",
       "league": "bundesliga",
@@ -81298,6 +81723,91 @@
       "confidence": "media",
       "scorelines": [],
       "markets": [],
+      "outcome": null
+    },
+    "hypermotion:2027-01-15:Cádiz:Mallorca": {
+      "id": "hypermotion:2027-01-15:Cádiz:Mallorca",
+      "league": "hypermotion",
+      "sport": "soccer",
+      "date": "2027-01-15",
+      "home": "Cádiz",
+      "away": "Mallorca",
+      "isoTime": null,
+      "predictedAt": "2026-12-31T19:57:45.477Z",
+      "probabilities": {
+        "H": 0.359,
+        "D": 0.285,
+        "A": 0.356
+      },
+      "expectedHome": 1.14,
+      "expectedAway": 1.14,
+      "over25": 0.3979380873847958,
+      "btts": 0.46206082016045563,
+      "confidence": "media",
+      "headToHead": {
+        "count": 1,
+        "weight": 2.5,
+        "games": [
+          {
+            "date": "2026-11-02",
+            "home": "Mallorca",
+            "away": "Cádiz",
+            "homeScore": 2,
+            "awayScore": 1
+          }
+        ],
+        "adjustmentHome": 0,
+        "adjustmentAway": 0.02
+      },
+      "scorelines": [
+        {
+          "home": 1,
+          "away": 1,
+          "p": 0.1329714389813439
+        },
+        {
+          "home": 1,
+          "away": 0,
+          "p": 0.1170453674340003
+        },
+        {
+          "home": 0,
+          "away": 1,
+          "p": 0.11651359711797303
+        }
+      ],
+      "markets": [
+        {
+          "label": "Córners totales",
+          "expected": 9.7,
+          "threshold": 8.5,
+          "over": 0.6336231530629846
+        },
+        {
+          "label": "Tarjetas amarillas",
+          "expected": 5,
+          "threshold": 3.5,
+          "over": 0.7363487697589755
+        },
+        {
+          "label": "Faltas totales",
+          "expected": 27.2,
+          "threshold": 23.5,
+          "over": 0.7545736876502386
+        },
+        {
+          "label": "Remates a puerta",
+          "expected": 7.9,
+          "threshold": 7.5,
+          "over": 0.5302311123234862
+        },
+        {
+          "label": "Remates totales",
+          "expected": 26.6,
+          "threshold": 22.5,
+          "over": 0.7852450699793879
+        }
+      ],
       "outcome": null
     },
     "nba:espn:401910327": {
@@ -92507,7 +93017,10 @@
           "over": 0.4869877983020596
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-3",
+      "brier": 0.5262000000000001,
+      "gradedAt": "2026-12-31T19:57:45.477Z"
     },
     "premier:2026-12-30:Crystal Palace:Bournemouth": {
       "id": "premier:2026-12-30:Crystal Palace:Bournemouth",
@@ -92589,7 +93102,10 @@
           "over": 0.622500394367642
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-2",
+      "brier": 0.21125,
+      "gradedAt": "2026-12-31T19:57:45.477Z"
     },
     "premier:2026-12-30:Fulham:Arsenal": {
       "id": "premier:2026-12-30:Fulham:Arsenal",
@@ -92671,7 +93187,10 @@
           "over": 0.5630170081548977
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "1-2",
+      "brier": 0.527534,
+      "gradedAt": "2026-12-31T19:57:45.477Z"
     },
     "premier:2026-12-30:Man Utd:Sunderland": {
       "id": "premier:2026-12-30:Man Utd:Sunderland",
@@ -92753,7 +93272,10 @@
           "over": 0.5404984878463885
         }
       ],
-      "outcome": null
+      "outcome": "H",
+      "actual": "2-0",
+      "brier": 0.367758,
+      "gradedAt": "2026-12-31T19:57:45.477Z"
     },
     "premier:2026-12-30:Newcastle:Nott'm Forest": {
       "id": "premier:2026-12-30:Newcastle:Nott'm Forest",
@@ -92835,7 +93357,10 @@
           "over": 0.5223394727921451
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "2-2",
+      "brier": 0.79755,
+      "gradedAt": "2026-12-31T19:57:45.477Z"
     },
     "premier:2026-12-30:Aston Villa:Liverpool": {
       "id": "premier:2026-12-30:Aston Villa:Liverpool",
@@ -92917,7 +93442,10 @@
           "over": 0.440084405696859
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "2-5",
+      "brier": 0.5933120000000001,
+      "gradedAt": "2026-12-31T19:57:45.477Z"
     },
     "premier:2026-12-30:Ipswich:Chelsea": {
       "id": "premier:2026-12-30:Ipswich:Chelsea",
@@ -92999,7 +93527,10 @@
           "over": 0.4948770944661256
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-4",
+      "brier": 0.548192,
+      "gradedAt": "2026-12-31T19:57:45.477Z"
     },
     "nba:espn:401910211": {
       "id": "nba:espn:401910211",
@@ -93306,7 +93837,10 @@
           "over": 0.5491720640934264
         }
       ],
-      "outcome": null
+      "outcome": "A",
+      "actual": "0-5",
+      "brier": 0.710594,
+      "gradedAt": "2026-12-31T19:57:45.477Z"
     },
     "premier:2026-12-29:Spurs:Brighton": {
       "id": "premier:2026-12-29:Spurs:Brighton",
@@ -93388,7 +93922,10 @@
           "over": 0.7048394908085945
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "1-1",
+      "brier": 0.793681,
+      "gradedAt": "2026-12-31T19:57:45.477Z"
     },
     "premier:2026-12-29:Everton:Man City": {
       "id": "premier:2026-12-29:Everton:Man City",
@@ -93470,7 +94007,10 @@
           "over": 0.49496201778018856
         }
       ],
-      "outcome": null
+      "outcome": "D",
+      "actual": "0-0",
+      "brier": 0.866059,
+      "gradedAt": "2026-12-31T19:57:45.477Z"
     },
     "nba:espn:401910207": {
       "id": "nba:espn:401910207",
